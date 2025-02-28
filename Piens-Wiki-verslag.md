@@ -6,7 +6,7 @@ Welkom bij mijn _epische_ codedagboek! Alles wat ik de afgelopen weken heb gedaa
 
 ## Week 1 recap
 
-DeWe hebben de teams gevormd en zijn begonnen met het bedenken van ons concept. We schreven verschillende ideeën op en gingen op zoek naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft ons uiteindelijk gebracht naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
+We hebben de teams gevormd en zijn begonnen met het bedenken van ons concept. We schreven verschillende ideeën op en gingen op zoek naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft ons uiteindelijk gebracht naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
 
 Daarna bepaalden we samen wie onze doelgroep is en deden we onderzoek om het concept beter te begrijpen. Toen het concept duidelijk was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen, anderen gebruikten Figma. Ikzelf heb het ontwerp in Figma gemaakt en het eerste prototype gevisualiseerd.
 
