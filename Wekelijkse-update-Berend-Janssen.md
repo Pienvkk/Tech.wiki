@@ -22,3 +22,10 @@ Het installeren van nodje.js en alles wat daarbij kwam kijken was wel een avontu
 
 ## Week 3
 
+Deze week begon het allemaal wat interessanter te worden. Ten eerste moesten we onze teams samen gaan stellen en een concept bedenken waar we de komende 8 weken aan gaan werken. Ik ga mij vooral bezighouden met de backend, maar we hebben binnen het team afgesproken dat we elkaar goed up-to-date zullen houden en best met elkaar mogen bemoeien. We zijn uitgekomen op Formule 1 als onderwerp. Hiervoor hebben we via [Kaggle](https://www.kaggle.com/) een geschikte dataset kunnen vinden. Deze is best uitgebreid en bevat eigenlijk meer data dan we waarschijnlijk gaan gebruiken, wat alleen maar goed is. 
+
+Vervolgens moesten we vanaf nu ook werken met MongoDB voor de database, waar uiteraard weer wat installatie bij kwam kijken. Achteraf gezien had ik verwacht dat het wat lastiger zou zijn. Vanuit het online platform van MongoDB vind ik het best makkelijk werken.
+
+Het aanmaken van een gezamenlijke repository is ook best goed verlopen. Uitvogelen hoe alles precies werkte met tegelijkertijd committen, branches aanmaken, pull-request mergen en conlficts oplossen heeft eventjes geduurd, maar ik heb het idee dat ik nu wel door heb hoe het werkt en dat ik netjes kan werken zonder in de knoop te komen met mijn teamgenootjes.
+
+Deze week ben ik voor het eerst een beetje begonnen met echt backend coderen. Ik vind het voor nu best ingewikkeld, dat komt vooral omdat ik nog niet echt weet wat alles doet en wat allemaal mogelijk is, maar vooral ook leuk! Het aanmaken van de server en het installeren van alle nodige dingen voor de gezamenlijke website in PowerShell verliep erg soepel. Vanaf hier zijn we in de tweede les verder gegaan. Nadat Reuben de database had aangemaakt hebben we in de les samen het inloggen aan de praat weten te krijgen. Later heb ik ook toe kunnen voegen dat je via de website een account aan kan maken en dat die dan ook automatisch in de database terecht komt. Dit is uiteraard allemaal terug te zien in de commit-geschiedenis.
