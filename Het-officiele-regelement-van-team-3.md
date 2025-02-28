@@ -1,5 +1,7 @@
 # The first code bible (╯°□°）╯︵📖
 
+_Authors: Berend, Pien, Jaydey & Ruben (team3)_
+
 ## Ons codeer samenwerking(s) contract
 
 1. Engelse namen + hoofdletters toevoegen voor duidelijkheid.
@@ -19,7 +21,7 @@
 
 ### Week 1
 
-in de eerste week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We hebben verschillende ideeën opgeschreven en zijn op zoek gegaan naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft uiteindelijk geleid tot ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
+In de eerste week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We hebben verschillende ideeën opgeschreven en zijn op zoek gegaan naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft uiteindelijk geleid tot ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
 
 Na het bedenken van ons concept, hebben we gezamenlijk bepaald wie onze doelgroep is en hebben we onderzoek gedaan om het concept verder te begrijpen. Toen het concept eenmaal duidelijk was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen, anderen werkten met Figma. Ikzelf heb het ontwerp in Figma gemaakt en het eerste prototype gevisualiseerd.
 
@@ -32,6 +34,6 @@ Wat we vandaag (28/2/2025) hebben gedaan:
 3. Hi-fi scherm ontwerpen 
 
 
-<img src="https://github.com/user-attachments/assets/38ac601b-fb17-458e-94e1-223072b5e044" width="150" />
+<img src="https://github.com/user-attachments/assets/38ac601b-fb17-458e-94e1-223072b5e044" width="400" />
 
 
