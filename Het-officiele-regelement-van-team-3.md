@@ -15,7 +15,7 @@
 - Kom de afspraken na.
 - Als je iets niet optijd afkrijgt, optijd aan team laten weten.
 
-## ### Onze Epische Wekelijkse Progressie 
+## Onze Epische Wekelijkse Progressie 
 
 
 
