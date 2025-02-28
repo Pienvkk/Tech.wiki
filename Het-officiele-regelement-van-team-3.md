@@ -34,6 +34,6 @@ Wat we vandaag (28/2/2025) hebben gedaan:
 3. Hi-fi scherm ontwerpen 
 
 
-<img src="https://github.com/user-attachments/assets/38ac601b-fb17-458e-94e1-223072b5e044" width="400" />
+<img src="https://github.com/user-attachments/assets/38ac601b-fb17-458e-94e1-223072b5e044" width="500" />
 
 
