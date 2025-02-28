@@ -6,6 +6,13 @@ Welkom bij mijn _epische_ codedagboek! Alles wat ik de afgelopen weken heb gedaa
 
 Week 1
 
+Deze hebben we de teams gevormd en waren we begonnen met het bedenken van ons concept. Hierbij hadden we verschillende onderwerpen genoteerd en zijn we naar databases opzoek gegaan. De beschikbaarheid daarvan in combinatie met democratie en brainstormen heeft ons op ons uiteindelijk  gebracht op ons huidige concept formule 1 battle & match up website. Ook hadden we allemaal besloten dat we een origineel idee wilden zo hebben we al in de eerste periode de competentie samen ontwerpen veel gebruikt. Toen we we het concept hadden zijn we allemaal lofi schermen gaan maken. Sommige in schets & sommige in figma. Ik zelf heb het in figma gemaakt. 
+
+![image](https://github.com/user-attachments/assets/f268ab07-b449-4497-8c5f-b742d027a97d)
+![image](https://github.com/user-attachments/assets/3bc7322b-5ca1-4ca2-b812-82507f07d604)
+![image](https://github.com/user-attachments/assets/c2915138-1e8e-45e4-8d32-b3428484252d)
+![image](https://github.com/user-attachments/assets/b3864ea0-aed4-4124-8448-52053c187e32)
+
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
  3. Prototypen
