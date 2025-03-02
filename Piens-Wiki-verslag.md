@@ -4,7 +4,13 @@
 
 Welkom bij mijn _epische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Natuurlijk bouwen we met bloed, zweet, tranen, maar vooral veel informatie en skills aan onze website. Maar het draait niet alleen om code: ook de competenties die je als CMD-codeerder de king of the crown maken, komen aan bod—en die zijn niet alleen een aanwinst voor jezelf, maar ook voor het team. Alle competenties zijn stap voor stap per week verwerkt. Ben jij benieuwd hoe wij onze F1 battle instant hebben opgezet met onze andere skills? Lees dan snel verder!
 
-## Week 1 recap
+
+
+## Week 1 recap 
+
+## Week 2 recap
+
+## Week 3 recap
 
 We hebben de teams gevormd en zijn begonnen met het bedenken van ons concept. We schreven verschillende ideeën op en gingen op zoek naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft ons uiteindelijk gebracht naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
 
