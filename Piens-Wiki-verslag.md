@@ -42,7 +42,7 @@ Voor de feedback neem ik ons eerste concept, de verbeteringen die we willen make
 <img src="https://github.com/user-attachments/assets/c2915138-1e8e-45e4-8d32-b3428484252d" width="200" />
 <img src="https://github.com/user-attachments/assets/b3864ea0-aed4-4124-8448-52053c187e32" width="200" />
 
-**Visie bord  **
+**Visie bord**
 
 <img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="500">
 
