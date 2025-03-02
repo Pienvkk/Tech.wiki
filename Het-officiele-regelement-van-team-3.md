@@ -19,13 +19,15 @@ _Authors: Berend, Pien, Jaydey & Ruben (team3)_
 
 ## Onze Epische Wekelijkse Progressie 
 
-### Week 1
+### Week 3
 
 In de eerste week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We hebben verschillende ideeën opgeschreven en zijn op zoek gegaan naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft uiteindelijk geleid tot ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
 
 Na het bedenken van ons concept, hebben we gezamenlijk bepaald wie onze doelgroep is en hebben we onderzoek gedaan om het concept verder te begrijpen. Toen het concept eenmaal duidelijk was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen, anderen werkten met Figma. Ikzelf heb het ontwerp in Figma gemaakt en het eerste prototype gevisualiseerd.
 
 In de laatste les van deze week hebben we duidelijke afspraken in onze wiki gezet over hoe we samenwerken en werken aan de website, zodat alles georganiseerd en overzichtelijk blijft. Ook hebben taken gekoppeld en een verdeling gemaakt hoe we het gaan aanpakken komen de weken. We hebben voor de frontend: Jaydey en Pien & voor de de backend: Ruben en Berend. Dit word onze standaard verdeling maar zullen we gaan door wisselen zodat iedereen een stukje fronted & backend kan gaan doen. 
+
+Wat we meenemen naar week 4 is dat nu een duidelijk idee hebben van ons concept, stijl en uiteindelijke idee van onze matchmaking website. We gaan maandag in de les een nog betere taakverdeling maken met issues in Github maar hebben al een globale taakverdeling gemaakt. Door deze opbouw zijn we het allemaal duidelijk een over het algemeen idee en kunnen we duidelijk aan de slag. 
 
 Wat we vandaag (28/2/2025) hebben gedaan:
 
@@ -34,6 +36,16 @@ Wat we vandaag (28/2/2025) hebben gedaan:
 3. Hi-fi scherm ontwerpen 
 
 
-<img src="https://github.com/user-attachments/assets/38ac601b-fb17-458e-94e1-223072b5e044" width="700" />
+**Visie bord**
+
+<img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="500">
 
 
+**high-fi versie homepage**
+
+<img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
+
+
+
+
+### Week 4
