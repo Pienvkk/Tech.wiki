@@ -27,13 +27,16 @@ Ten slotte vond ik het handig dat de oefenopdrachten aansloten met het concept e
 
 ## Week 3 recap
 
-We hebben de teams gevormd en zijn begonnen met het bedenken van ons concept. We schreven verschillende ideeën op en gingen op zoek naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft ons uiteindelijk gebracht naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
+Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en democratische besluitvorming, heeft ons uiteindelijk geleid naar ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp.
 
-Daarna bepaalden we samen wie onze doelgroep is en deden we onderzoek om het concept beter te begrijpen. Toen het concept duidelijk was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen, anderen gebruikten Figma. Ikzelf heb het ontwerp in Figma gemaakt en het eerste prototype gevisualiseerd.
+Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan om het concept beter te begrijpen. Toen het concept helder was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen op papier, terwijl anderen gebruikmaakten van Figma. Zelf heb ik het ontwerp in Figma uitgewerkt en het eerste prototype gevisualiseerd.
 
-In de laatste les van deze week hebben we duidelijke afspraken in onze wiki gezet over hoe we samenwerken en werken aan de website, zodat alles georganiseerd en overzichtelijk blijft. Vandaag (vrijdagochtend) heb ik ook wat basisregels voor de CSS toegevoegd, zodat de code netjes en overzichtelijk blijft. Iedereen kan dit natuurlijk aanpassen als ze willen.
+In de laatste les van deze week hebben we onze werkwijze vastgelegd in onze wiki, zodat alles georganiseerd en overzichtelijk blijft. Daarnaast heb ik vrijdagochtend basisregels voor de CSS toegevoegd, zodat de code gestructureerd en leesbaar blijft. Uiteraard kunnen teamleden deze nog aanpassen indien nodig.
 
-Voor de feedback neem ik ons eerste concept, de verbeteringen die we willen maken, en de acties die we willen ondernemen mee. Feedback hierover zou heel waardevol zijn. Deze week kon ik helaas niet bij het feedback moment zijn maar hebben mijn teamgenoten dit wel bijgewoond hierin kregen we de tip om uit zoeken wat we echt willen uitwerken & wat we beter eerst kunnen laten wachten zodat het niet te veel word. Ook hebben mijn teamgenoten tips gevraagd voor het inlog formulier en hebben het aan de praat gekregen! ten slotte hebben we ook deze week een visie bord en een high-fi versie (homepage) van de website gemaakt. 
+Voor de feedbackronde heb ik ons eerste concept, de verbeterpunten en de vervolgstappen meegenomen. Helaas kon ik niet aanwezig zijn bij het feedbackmoment, maar mijn teamgenoten konden wel aanwezig zijn. Zij kregen onder andere de tip om beter te bepalen welke onderdelen we direct willen uitwerken en welke we beter later kunnen oppakken, zodat het project niet te groot wordt. Daarnaast hebben ze advies gevraagd over het inlogformulier, waarmee ze het uiteindelijk werkend hebben gekregen. Ten slotte hebben we deze week ook een visiebord en een high-fi versie van de homepage van de website gemaakt.
+
+Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herhalen, oefenen, samenwerken en doorzetten_. We hebben nu een duidelijk concept en kregen in de les van docent Ivo bevestiging dat we de quiz kunnen laten werken met JavaScript. Dit gaf ons een helder beeld van de vervolgstappen, en we zijn al begonnen met het bouwen van de website. Maandag gaan we de taakverdeling verder verfijnen en elkaar in GitHub koppelen aan specifieke issues, zodat de samenwerking nog efficiënter verloopt.
+
 
 **lo-fi**
 
@@ -47,7 +50,7 @@ Voor de feedback neem ik ons eerste concept, de verbeteringen die we willen make
 <img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="500">
 
 
-** high-fi versie homepage **
+**high-fi versie homepage **
 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
