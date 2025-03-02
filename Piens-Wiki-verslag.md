@@ -50,7 +50,7 @@ Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herha
 <img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="500">
 
 
-**high-fi versie homepage **
+**high-fi versie homepage**
 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
