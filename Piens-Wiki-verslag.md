@@ -8,7 +8,22 @@ Welkom bij mijn _epische_ codedagboek! Alles wat ik de afgelopen weken heb gedaa
 
 ## Week 1 recap 
 
+De eerste week stond vooral in het teken van het herhalen en oefenopdracht maken van JavaScript. Deze oefeningen hadden we ook gerkegen bij het vak inleiding programmeren. Maar bij het zelf toepassen merkte ik dat ik echt even moest oefenen en herhalen om er weer in te komen. Na het maken van verschillende opdrachten begon ik me er weer comfortabeler bij te voelen. Dit heeft me doen inzien dat het nuttig is om af en toe bewust te herhalen of oefeningen te maken, ook in andere talen. Om mezelf te helpen, heb ik een cheat sheet gemaakt met handige afkortingen en codevoorbeelden. Ook heb ik alle oefen opdrachten thuis afgemaakt, vooral omdat ik merkte dat ik dit voor mezelf nog even goed moest herhalen.
+
+Daarnaast kregen we een korte introductie in werken met GitHub. Dit bestond vooral uit het installeren van de juiste tools en het koppelen van ons account. Dit lukte niet altijd in een keer en gaat af en toe nog wel is te snel voor mij om te volgen. Gelukkig heb ik klasgenoten die me dan hierbij willen en kunnen helpen met wat extra uitleg, dit is fijn want hierdoor snap ik het met herhaling beter en is het me uiteindelijk gelukt!
+
+Tot slot moesten we vanaf deze week aantekeningen maken in Markdown. Dit was niet heel ingewikkeld, vooral omdat GitHub makkelijke afkortingen en tools heeft om dit toe te passen. Wat ik mee nam naar week 2 is dat ik goed blijf opletten en herhalen van de theorie. Ook dat het vragen van hulp en uitleg alleen meer hulpzaam en extra waardevol kan zijn om te leren en verder te komen vooral met een uitdagend vak als Tech!
+
 ## Week 2 recap
+
+Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js en .ejs templates. Ik merk dat ik de uitdagend vind en nog steeds de herharling, vragen en aantekningen nodig heb om het goed te volgen. Met wat extra uitleg videos op youtube kan ik het thuis op mijn eigen tempo herhalen en voelt de start van de volgende les goed.
+
+Het installeren van Node.js was in het begin nog wel een uitdaging, Ook hier heb ik als ik er niet uit kwam hulp gevraagd aan klas genoten. Deze les voelde alles nog heel nieuw in de command prompt dus was het nog soms puzzelen wat sommige commands betekenen maar ik merk dat ik ook wat heb aan me cheatcheet en de visuele uitleg in de lessen & het aller belangrijkst dat je het in praktijk mag uitvoeren. 
+
+Verder vond ik het werken met .ejs templates pittig maar merkte ik dat ik het concept en de bedoeling goed snapte. Hierdoor kon ik door oefenen achteraf en in de les meer grip krijgen. Deze les was het me nog niet helemaal gelukt om dit uit te voeren. 
+Ik weet van mezelf dat ik extra tijd nodig heb om dit soort onderdelen te begrijpen in vergelijking tot andere klasgenoten wat ik soms wel moeilijk kan vinden maar iedereen leert ook op zijn eigen tempo en door elkaar te helpen kan je dit ook met elkaar delen. Daarom kijk ik er naar uit om in teams te werken je gaat natuurlijk vooral zelf an de slag maar je kan elkaar helpen met bepaalde onderdelen & dit maakt het eindresultaat alleen maar sterker. 
+
+Ten slotte vond ik het handig dat de oefenopdrachten aansloten met het concept en website wat we meten gaan uitvoeren in week 3. We moesten een inlog formulier maken en achteraf koppelen aan de database. Deze oefen opdracht konden we meenemen naar week 3.Het is fijn dat dit aansluit! Ik neem dit en dezelfde doelen ook mee naar week 3 _(herhalen, oefenen, samenwerken & doorzetten)_
 
 ## Week 3 recap
 
@@ -18,14 +33,29 @@ Daarna bepaalden we samen wie onze doelgroep is en deden we onderzoek om het con
 
 In de laatste les van deze week hebben we duidelijke afspraken in onze wiki gezet over hoe we samenwerken en werken aan de website, zodat alles georganiseerd en overzichtelijk blijft. Vandaag (vrijdagochtend) heb ik ook wat basisregels voor de CSS toegevoegd, zodat de code netjes en overzichtelijk blijft. Iedereen kan dit natuurlijk aanpassen als ze willen.
 
-Voor de feedback neem ik ons eerste concept, de verbeteringen die we willen maken, en de acties die we willen ondernemen mee. Feedback hierover zou heel waardevol zijn.
+Voor de feedback neem ik ons eerste concept, de verbeteringen die we willen maken, en de acties die we willen ondernemen mee. Feedback hierover zou heel waardevol zijn. Deze week kon ik helaas niet bij het feedback moment zijn maar hebben mijn teamgenoten dit wel bijgewoond hierin kregen we de tip om uit zoeken wat we echt willen uitwerken & wat we beter eerst kunnen laten wachten zodat het niet te veel word. Ook hebben mijn teamgenoten tips gevraagd voor het inlog formulier en hebben het aan de praat gekregen! ten slotte hebben we ook deze week een visie bord en een high-fi versie (homepage) van de website gemaakt. 
+
+**lo-fi**
 
 <img src="https://github.com/user-attachments/assets/f268ab07-b449-4497-8c5f-b742d027a97d" width="200" />
 <img src="https://github.com/user-attachments/assets/3bc7322b-5ca1-4ca2-b812-82507f07d604" width="200" />
 <img src="https://github.com/user-attachments/assets/c2915138-1e8e-45e4-8d32-b3428484252d" width="200" />
 <img src="https://github.com/user-attachments/assets/b3864ea0-aed4-4124-8448-52053c187e32" width="200" />
 
-### feedback & wat neem ik mee naar week 2
+**Visie bord  **
+
+<img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="500">
+
+
+** high-fi versie homepage **
+
+<img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
+
+
+
+
+
+
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
