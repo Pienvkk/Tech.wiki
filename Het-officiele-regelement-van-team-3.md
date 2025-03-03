@@ -21,9 +21,13 @@ _Authors: Berend, Pien, Jaydey & Ruben (team3)_
 
 
 
-### Week 1
+### Week 1  Opfrissen en oefenen
 
-Week 1 van keuzevak Tech stond centraals herhaling. 
+De eerste week draaide vooral om het herhalen van JavaScript en het maken van oefenopdrachten. Veel van deze opdrachten hadden we al eerder gekregen bij inleiding programmeren, 
+
+We kregen ook een korte introductie in GitHub. Het installeren en koppelen van de juiste tools was soms even puzzelen, en niet alles lukte in één keer. Soms ging het tempo ook best snel, maar gelukkig konden we elkaar helpen!
+
+Verder moesten we aantekeningen maken in Markdown. Dit was niet super ingewikkeld, en had iedereen snel onder knie. Wij allemaal hebben de oefenopdrachten gemaakt en hadden na wat oefenen Javascript weer goed in het geheugen. Het was fijn dat dit langzaam opgebouwd wordt dit maakt het werk tempo van het keuzevak erg fijn en haalbaar.
 
 ### Week 2 
 
