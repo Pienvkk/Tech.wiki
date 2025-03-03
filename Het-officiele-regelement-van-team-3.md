@@ -22,6 +22,9 @@ _Authors: Berend, Pien, Jaydey & Ruben (team3)_
 
 
 ### Week 1
+
+Week 1 van keuzevak Tech stond centraals herhaling. 
+
 ### Week 2 
 
 ### Week 3
