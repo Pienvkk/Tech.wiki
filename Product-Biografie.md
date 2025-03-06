@@ -8,28 +8,28 @@ Samen ben je verantwoordelijk voor het geheel.
 
 ## Fase 1: Orienteren
 ### Gebruikersbelangen:
-Gebruikers moeten content kunnen selecteren / filteren / sorteren
-Gebruikers moeten aan elkaar gekoppeld kunnen worden
-Gebruikers moeten content te zien krijgen op basis van hun voorkeuren
+* Gebruikers moeten content kunnen selecteren / filteren / sorteren
+* Gebruikers moeten aan elkaar gekoppeld kunnen worden
+* Gebruikers moeten content te zien krijgen op basis van hun voorkeuren
 
 ### Technische eisen:
-Frontend: HTML, CSS, JavaScript
-Backend: API (MongoDB database), NodeJS, Express, EJS
+* Frontend: HTML, CSS, JavaScript
+* Backend: API (MongoDB database), NodeJS, Express, EJS
 
 ## Fase 2: Conceptualiseren
 ###Brainstorm verschillende concepten / ondewerpen voor onze matching website
-Matching website sport-evenementen
-Matching website voetbal-wedstrijden
-Matching website touristen (samen reizen?)
-Matching website locatie vissen
-Matching website vakantiebestemmingen
-Matching website concerten
-Matching website eten
-Matching website random feitjes (op basis van account?)
-Matching website Formule 1 quiz vs vrienden
-Matching website fitness (workouts/vooruitgang?)
-Matching website live sport updates
-Matching website Pokemon persoonlijkheids test
+* Matching website sport-evenementen
+* Matching website voetbal-wedstrijden
+* Matching website touristen (samen reizen?)
+* Matching website locatie vissen
+* Matching website vakantiebestemmingen
+* Matching website concerten
+* Matching website eten
+* Matching website random feitjes (op basis van account?)
+* Matching website Formule 1 quiz vs vrienden
+* Matching website fitness (workouts/vooruitgang?)
+* Matching website live sport updates
+* Matching website Pokemon persoonlijkheids test
 Wij hebben gestemd op onze favorieten en zijn uitgekomen op de Matching website voor Formule 1 fans
 
 ### Wat is de doelgroep?
@@ -42,12 +42,13 @@ Coureurs
 Racing teams
 Circuits
 Race-statistieken
-Interacties
-registratie/Account aanmaken: Gebruikers moeten een profiel aanmaken waarin ze hun voorkeuren kunnen aangeven (favoriete coureurs, teams, races).
-Koppelen van voorkeuren: Gebruikers kunnen voorkeuren instellen, zoals favoriete coureurs, teams, of specifieke circuits, en de website matcht ze met andere gebruikers die vergelijkbare voorkeuren hebben.
-Coureur Vergelijken: Gebruikers kunnen coureurs vergelijken op basis van prestaties in verschillende seizoenen, statistieken, en winratio’s.
-Berichten en Discussies: Gebruikers kunnen berichten sturen of discussiëren met anderen over bepaalde races of coureurs.
-evt extra 7. Leaderboard: Er kan een leaderboard zijn waar gebruikers kunnen zien hoe goed hun voorspellingen of match-making keuzes zijn in vergelijking met anderen.
+
+### Interacties
+* Registratie/Account aanmaken: Gebruikers moeten een profiel aanmaken waarin ze hun voorkeuren kunnen aangeven (favoriete coureurs, teams, races).
+* Koppelen van voorkeuren: Gebruikers kunnen voorkeuren instellen, zoals favoriete coureurs, teams, of specifieke circuits, en de website matcht ze met andere gebruikers die vergelijkbare voorkeuren hebben.
+* Coureur Vergelijken: Gebruikers kunnen coureurs vergelijken op basis van prestaties in verschillende seizoenen, statistieken, en winratio’s.
+* Berichten en Discussies: Gebruikers kunnen berichten sturen of discussiëren met anderen over bepaalde races of coureurs. 
+* Leaderboard: Er kan een leaderboard zijn waar gebruikers kunnen zien hoe goed hun voorspellingen of match-making keuzes zijn in vergelijking met anderen.
 
 ### Hoe is de look en feel?
 De look en feel van de website moet snel, energiek, en professioneel aanvoelen, passend bij de dynamiek van Formule 1.
@@ -103,3 +104,25 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 * Wanneer ik de statistieken van een recente Formule 1 wedstrijd wil bekijken wil ik dit overzichtelijk kunnen doen.
 
 * Wanneer ik wil discussiëren met anderen over recente Formule 1 gebeurtenissen wil ik dit kunnen doen met mensen die op het zelfde kennis niveau zitten als ik.
+
+### Schetsen:
+
+
+### Requirements list (a.d.h.v. Job stories):
+
+### Componenten matching website:
+* Account aanmaken -> voorkeuren instellen
+* Inloggen
+* Vrienden toevoegen
+* Data archief 
+* Quiz (op basis van voorkeuren / level ?)
+* Community posts maken
+
+### Verdeling componenten per teamlid:
+Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend. 
+
+* Jaydey: Vormgeving alles, filteren & sorteren, 1e versie quiz
+* Pien: Vormgeving alles, filteren & sorteren, 1e versie quiz
+
+* Reuben: Inloggen, voorkeuren instellen, community posts
+* Berend: Inloggen, account aanmaken, data archief
