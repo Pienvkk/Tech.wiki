@@ -7,16 +7,17 @@ Ieder teamlid is verantwoordelijk voor een component van de website.
 Samen ben je verantwoordelijk voor het geheel.
 
 ## Fase 1: Orienteren
-Gebruikersbelangen:
+### Gebruikersbelangen:
 Gebruikers moeten content kunnen selecteren / filteren / sorteren
 Gebruikers moeten aan elkaar gekoppeld kunnen worden
 Gebruikers moeten content te zien krijgen op basis van hun voorkeuren
-Technische eisen:
+
+### Technische eisen:
 Frontend: HTML, CSS, JavaScript
 Backend: API (MongoDB database), NodeJS, Express, EJS
 
 ## Fase 2: Conceptualiseren
-Brainstorm verschillende concepten / ondewerpen voor onze matching website
+###Brainstorm verschillende concepten / ondewerpen voor onze matching website
 Matching website sport-evenementen
 Matching website voetbal-wedstrijden
 Matching website touristen (samen reizen?)
@@ -31,10 +32,10 @@ Matching website live sport updates
 Matching website Pokemon persoonlijkheids test
 Wij hebben gestemd op onze favorieten en zijn uitgekomen op de Matching website voor Formule 1 fans
 
-## Wat is de doelgroep?
+### Wat is de doelgroep?
 16-45 jaar, aangezien deze groep doorgaans actief is op sociale media en geïnteresseerd is in digitale platforms.
 
-Intresse(s)
+### Intresse(s)
 Formule 1
 Motorsport
 Coureurs
@@ -48,15 +49,15 @@ Coureur Vergelijken: Gebruikers kunnen coureurs vergelijken op basis van prestat
 Berichten en Discussies: Gebruikers kunnen berichten sturen of discussiëren met anderen over bepaalde races of coureurs.
 evt extra 7. Leaderboard: Er kan een leaderboard zijn waar gebruikers kunnen zien hoe goed hun voorspellingen of match-making keuzes zijn in vergelijking met anderen.
 
-## Hoe is de look en feel?
+### Hoe is de look en feel?
 De look en feel van de website moet snel, energiek, en professioneel aanvoelen, passend bij de dynamiek van Formule 1.
 
-Design: Strakke, moderne lay-out met veel visuele elementen zoals beelden van coureurs, auto’s, en racecircuits. Kleurenschema: Gebruik van een dynamisch kleurenpalet, geïnspireerd door F1 (bijv. zwart, wit, rood, en metallic tinten).
+### Design: Strakke, moderne lay-out met veel visuele elementen zoals beelden van coureurs, auto’s, en racecircuits. Kleurenschema: Gebruik van een dynamisch kleurenpalet, geïnspireerd door F1 (bijv. zwart, wit, rood, en metallic tinten).
 
-## Ons gekozen concept
+### Ons gekozen concept
 De website stelt gebruikers in staat om Formule 1-coureurs met elkaar te vergelijken, hun voorkeuren aan te geven, en ze te matchen met andere fans die vergelijkbare interesses delen. Gebruikers kunnen bijvoorbeeld een specifieke coureur selecteren en zien wie hun favoriete coureur is, maar ook andere fans vinden die dezelfde coureur als favoriet hebben. Bovendien kunnen ze hun meningen delen en discussiepunten op basis van prestaties, historische gegevens en voorspellingen van toekomstige races.
 
-## Job Stories
+### Job Stories
 vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 
 * Wanneer ik Formule 1-fan ben, wil ik mijn favoriete coureur vergelijken met anderen, zodat ik kan zien hoe goed mijn keuze is in vergelijking met andere fans.
