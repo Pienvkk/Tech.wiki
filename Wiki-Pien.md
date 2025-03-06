@@ -55,10 +55,11 @@ Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herha
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
 
+## Week 4 recap
 
+De eerste les deze week ging over lijstjes maken als fronted (filteren en sorteren). Hiervoor hebben we _list.js_ geïnstalleerd. Hierbij hebben we eerst een oefenopdracht moeten maken die ik zelf nog vrij lastig vond om te volgen. De oefenopdracht heb ik met behulp van mijn klasgenoten weten uit te voeren. 
 
-
-
+De laatste les ging grotendeels over security. Het beveiligen van informatie van de gebruiker. 
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
