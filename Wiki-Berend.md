@@ -11,8 +11,6 @@ We kregen deze week ook een kleine introductie betreft werken met Github. Dit wa
 
 Tot slot moesten we vanaf deze week aantekeningen maken door middel van MarkDown. Dit stelde ook niet veel voor, in Github hoef je geeneens zelf de juiste teken in te typen, ze staan gewoon klaar in een GUI.
 
-### Competenties:
-
 
 
 ## Week 2
