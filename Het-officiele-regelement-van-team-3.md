@@ -31,7 +31,7 @@ Verder moesten we aantekeningen maken in Markdown. Dit was niet super ingewikkel
 
 ### Week 2 
 
-Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js
+Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js. Het installeren van Node.js was in het begin nog wel een uitdaging, maar door samen te werken en te blijven experimenteren is het gelukt.
 
 ### Week 3
 
