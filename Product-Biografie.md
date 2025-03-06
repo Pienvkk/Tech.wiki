@@ -1,7 +1,7 @@
 # Project Tech - F1 Quiz Battle
 Teamleden: Reuben Reuben auf dem Brinke, Jaydey Faasen, Berend Jansen, Pien van kalkeren klas: Tech 1
 
-## De opdracht
+## De opdracht:
 Je ontwerpt en ontwikkelt in een team van 4 een matching website waar bezoekers een account kunnen aanmaken en content kunnen selecteren / filteren / sorteren om tot een match te komen.
 Ieder teamlid is verantwoordelijk voor een component van de website.
 Samen ben je verantwoordelijk voor het geheel.
@@ -17,7 +17,7 @@ Samen ben je verantwoordelijk voor het geheel.
 * Backend: API (MongoDB database), NodeJS, Express, EJS
 
 ## Fase 2: Conceptualiseren
-### Brainstorm verschillende concepten / ondewerpen voor onze matching website
+### Brainstorm verschillende concepten / ondewerpen voor onze matching website:
 * Matching website sport-evenementen
 * Matching website voetbal-wedstrijden
 * Matching website touristen (samen reizen?)
@@ -35,7 +35,7 @@ Wij hebben gestemd op onze favorieten en zijn uitgekomen op de Matching website 
 ### Wat is de doelgroep?
 16-45 jaar, aangezien deze groep doorgaans actief is op sociale media en geïnteresseerd is in digitale platforms.
 
-### Intresse(s)
+### Intresse(s):
 Formule 1
 Motorsport
 Coureurs
@@ -43,7 +43,7 @@ Racing teams
 Circuits
 Race-statistieken
 
-### Interacties
+### Interacties:
 * Registratie/Account aanmaken: Gebruikers moeten een profiel aanmaken waarin ze hun voorkeuren kunnen aangeven (favoriete coureurs, teams, races).
 * Koppelen van voorkeuren: Gebruikers kunnen voorkeuren instellen, zoals favoriete coureurs, teams, of specifieke circuits, en de website matcht ze met andere gebruikers die vergelijkbare voorkeuren hebben.
 * Coureur Vergelijken: Gebruikers kunnen coureurs vergelijken op basis van prestaties in verschillende seizoenen, statistieken, en winratio’s.
@@ -53,12 +53,13 @@ Race-statistieken
 ### Hoe is de look en feel?
 De look en feel van de website moet snel, energiek, en professioneel aanvoelen, passend bij de dynamiek van Formule 1.
 
-### Design: Strakke, moderne lay-out met veel visuele elementen zoals beelden van coureurs, auto’s, en racecircuits. Kleurenschema: Gebruik van een dynamisch kleurenpalet, geïnspireerd door F1 (bijv. zwart, wit, rood, en metallic tinten).
+### Design: 
+Strakke, moderne lay-out met veel visuele elementen zoals beelden van coureurs, auto’s, en racecircuits. Kleurenschema: Gebruik van een dynamisch kleurenpalet, geïnspireerd door F1 (bijv. zwart, wit, rood, en metallic tinten).
 
-### Ons gekozen concept
+### Ons gekozen concept:
 De website stelt gebruikers in staat om Formule 1-coureurs met elkaar te vergelijken, hun voorkeuren aan te geven, en ze te matchen met andere fans die vergelijkbare interesses delen. Gebruikers kunnen bijvoorbeeld een specifieke coureur selecteren en zien wie hun favoriete coureur is, maar ook andere fans vinden die dezelfde coureur als favoriet hebben. Bovendien kunnen ze hun meningen delen en discussiepunten op basis van prestaties, historische gegevens en voorspellingen van toekomstige races.
 
-### Job Stories
+### Job Stories:
 vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 
 * Wanneer ik Formule 1-fan ben, wil ik mijn favoriete coureur vergelijken met anderen, zodat ik kan zien hoe goed mijn keuze is in vergelijking met andere fans.
