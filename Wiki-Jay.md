@@ -1,6 +1,7 @@
 # Welkom
 
 ## week 1
+deze week zijn we begonnen met blok tech, tijdens de eerste les hebben we ons 
 
 ## week 2
 
