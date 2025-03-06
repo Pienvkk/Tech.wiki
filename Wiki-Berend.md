@@ -24,8 +24,6 @@ Ik heb het gevoel dat de theorie ondertussen wel een beetje binnen aan het komen
 
 Het installeren van nodje.js en alles wat daarbij kwam kijken was wel een avontuur. Ik had nog nooit echt dingen gedaan in de command prompt / powershell behalve testen of mijn wifi het wel deed. Ik kan mij herinneren dat ik hier en daar wel even achter mijn oor aan het krabben was maar over het algemeen is de installatie wel soepeltjes verlopen. Ondertussen heb ik wel het idee dat ik enigszins weet wat ik aan het doen ben. Tot slot vond ik het werken met .ejs templates erg fijn, misschien zelfs wel fijner dan normale HTML. Ik heb altijd het idee dat ik best snel het overzicht verlies met alle verschillende secties in HTML-paginas die allemaal wel of niet vaker terugkomen op andere paginas, maar op deze manier met templates kan je het eigenlijk alleen maar overzichtelijk doen.
 
-### Competenties:
-
 
 
 ## Week 3
@@ -39,3 +37,30 @@ Het aanmaken van een gezamenlijke repository is ook best goed verlopen. Uitvogel
 Deze week ben ik voor het eerst een beetje begonnen met echt backend coderen. Ik vind het voor nu best ingewikkeld, dat komt vooral omdat ik nog niet echt weet wat alles doet en wat allemaal mogelijk is, maar vooral ook leuk! Het aanmaken van de server en het installeren van alle nodige dingen voor de gezamenlijke website in PowerShell verliep erg soepel. Vanaf hier zijn we in de tweede les verder gegaan. Nadat Reuben de database had aangemaakt hebben we in de les samen het inloggen aan de praat weten te krijgen. Later heb ik ook toe kunnen voegen dat je via de website een account aan kan maken en dat die dan ook automatisch in de database terecht komt. Dit is uiteraard allemaal terug te zien in de commit-geschiedenis.
 
 ### Competenties:
+* Oriënteren en begrijpen
+* Conceptualiseren & verbeelden
+* Prototypen
+* Evalueren
+* Samen ontwerpen
+* Georganiseerd ontwerpen
+* Professioneel ontwerpen
+* Vakkundig ontwerpen
+
+
+
+## Week 4
+Deze week ging de eerste les over het organiseren van lijsten door middel van list.js. Hierbij kwam een uitleg die goed te volgen was, gevolgd door vier oefenopdrachten. Deze gingen over layouts aanpassen, filteren, zoeken en sorteren. Dit heb ik in een eerder project al wel een klein beetje toegepast dus ging het gelukkig niet al te lastig, dat gezegd hebbende heb ik wel een half uur lopen zoeken naar een overbodige punt (.) wat een beetje tegenviel. In ons groepje gaat het frontend duo zich vooral bezig houden met het zoek / filter / sorteer aspect van de pagina's waarop dat nodig gaat zijn, maar alsnog is het handig om te weten, ook om een beetje te helpen als dat nodig gaat zijn.
+
+De tweede les bevatte niet al te veel theorie. Er was een korte uitleg over security en hoe je daarvoor kon zorgen op jouw webserver. Vervolgens is er ook nog een beetje verteld over linters, session en mutler. Session waren wij al een beetje bekend mee omdat we dit zelf al onderzocht hadden voor het inloggen bij aangemaakte accounts. Linters was ik nog niet bekend mee maar klinkt erg nuttig! Mutler hebben we die les nog proberen toe te passen omdat we toen toevallig bezig waren met de community pagina, en hiervoor moeten gebruikers foto's kunnen uploaden.
+
+Deze week ben ik vooral bezig geweest met de 'archief-pagina'. Hierop willen wij de belangrijkste informatie van vier categorieën (coureurs, teams, circuits en kampioenschappen) beschikbaar stellen voor gebruikers en hun hierin laten zoeken, filteren en sorteren. Dus de relevante data vanuit de database oproepen en netjes in een lijst op de webpagina tonen. Dit is gelukt.
+
+### Competenties:
+* Oriënteren en begrijpen
+* Conceptualiseren & verbeelden
+* Prototypen
+* Evalueren
+* Samen ontwerpen
+* Georganiseerd ontwerpen
+* Professioneel ontwerpen
+* Vakkundig ontwerpen
