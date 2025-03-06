@@ -17,7 +17,7 @@ Samen ben je verantwoordelijk voor het geheel.
 * Backend: API (MongoDB database), NodeJS, Express, EJS
 
 ## Fase 2: Conceptualiseren
-###Brainstorm verschillende concepten / ondewerpen voor onze matching website
+### Brainstorm verschillende concepten / ondewerpen voor onze matching website
 * Matching website sport-evenementen
 * Matching website voetbal-wedstrijden
 * Matching website touristen (samen reizen?)
