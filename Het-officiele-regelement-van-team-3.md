@@ -31,6 +31,8 @@ Verder moesten we aantekeningen maken in Markdown. Dit was niet super ingewikkel
 
 ### Week 2 
 
+Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js
+
 ### Week 3
 
 In de eerste week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We hebben verschillende ideeën opgeschreven en zijn op zoek gegaan naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft uiteindelijk geleid tot ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
