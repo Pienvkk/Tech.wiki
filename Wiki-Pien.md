@@ -86,7 +86,7 @@ tips die we hebben gekregen om goed te beveiligen:
    Zorg ervoor dat alle softwarecomponenten regelmatig worden bijgewerkt om kwetsbaarheden te voorkomen.
 
 2. **Gebruik NPM audit**  
-   Voer regelmatig een `npm audit` uit om overbodige pakketten te detecteren en beveiligingsproblemen in de backend op te sporen.
+   Voer regelmatig een npm audit uit om overbodige pakketten te detecteren en beveiligingsproblemen in de backend op te sporen.
 
 3. **Voer NPM update uit**  
    Werk afhankelijkheden bij naar de nieuwste stabiele versies om compatibiliteit en beveiliging te garanderen.
@@ -97,8 +97,8 @@ tips die we hebben gekregen om goed te beveiligen:
 5. **Controleer alle variabelen**  
    Controleer en valideer alle invoer van buitenaf extra zorgvuldig. Gebruik een extensie zoals _(XSS)_ om schadelijke invoer te filteren en beveiligde code te behouden.
 
-6. **Gebruik validator.js**  
-   Implementeer `validator.js` om invoer te valideren en ongewenste of gevaarlijke invoer te blokkeren.
+6. **Gebruik validator.js** 
+   Implementeer validator.js om invoer te valideren en ongewenste of gevaarlijke invoer te blokkeren.
 
 7. **Gebruik Helmet voor Express**  
    `helmet` helpt bij het beveiligen van Express-applicaties door HTTP-headers correct in te stellen.
