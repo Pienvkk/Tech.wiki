@@ -37,7 +37,12 @@ Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan o
 
 **Visual:** We hebben gewerkt aan de visuele identiteit van de website, waaronder het visiebord en de high-fi versie van de homepage.
 
+**gebruikersonderzoek:**
+
 **Interactie:** We hebben nagedacht over de gebruikerservaring en hoe de interactie met de website zo intuïtief mogelijk kan worden vormgegeven.
+
+### gebruikersonderzoek & doelgroep verdieping
+_hier komt gebruikersonderzoek_
 
 
 ### les & feedback
