@@ -1,14 +1,14 @@
 # Welkom :)
 
 ### Competenties:
-Oriënteren en begrijpen
-Conceptualiseren & verbeelden
-Prototypen
-Evalueren
-Samen ontwerpen
-Georganiseerd ontwerpen
-Professioneel ontwerpen
-Vakkundig ontwerpen
+- Oriënteren en begrijpen
+- Conceptualiseren & verbeelden
+- Prototypen
+- Evalueren
+- Samen ontwerpen
+- Georganiseerd ontwerpen
+- Professioneel ontwerpen
+- Vakkundig ontwerpen
 
 
 ## week 1
