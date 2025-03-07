@@ -101,10 +101,10 @@ tips die we hebben gekregen om goed te beveiligen:
    Implementeer validator.js om invoer te valideren en ongewenste of gevaarlijke invoer te blokkeren.
 
 7. **Gebruik Helmet voor Express**  
-   `helmet` helpt bij het beveiligen van Express-applicaties door HTTP-headers correct in te stellen.
+   helmet helpt bij het beveiligen van Express-applicaties door HTTP-headers correct in te stellen.
 
 8. **Gebruik bcryptjs**  
-   `bcryptjs` versleutelt wachtwoorden door een willekeurige hash te genereren, waardoor privégegevens worden beschermd.
+   bcryptjs versleutelt wachtwoorden door een willekeurige hash te genereren, waardoor privégegevens worden beschermd.
 
 9. **Gebruik linters**  
    Linters helpen bij het opsporen van fouten en inconsistenties in de code, wat bijdraagt aan de veiligheid en leesbaarheid van het project.
@@ -112,7 +112,7 @@ tips die we hebben gekregen om goed te beveiligen:
 Door deze richtlijnen te volgen zorgen we voor een veilige softwareomgeving.
 
 
-Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd iun MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
+Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd in MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
