@@ -27,7 +27,7 @@ Ten slotte vond ik het handig dat de oefenopdrachten aansloten met het concept e
 
 ## Week 3 recap
 
-Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en het daarna democratisch stemmen op Ideeën en concepten, heeft ons uiteindelijk geleid naar ons concept:_ de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp & dus het bedenken van een origineel concept voor onze matching website.
+Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en het daarna democratisch stemmen op Ideeën en concepten, heeft ons uiteindelijk geleid naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp & dus het bedenken van een origineel concept voor onze matching website.
 
 Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan om het concept beter te begrijpen. Toen het concept helder was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen op papier, terwijl anderen gebruikmaakten van Figma. Zelf heb ik het ontwerp in Figma uitgewerkt en het eerste prototype gevisualiseerd.
 
