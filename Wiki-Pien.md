@@ -27,15 +27,26 @@ Ten slotte vond ik het handig dat de oefenopdrachten aansloten met het concept e
 
 ## Week 3 recap
 
-Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en democratische besluitvorming, heeft ons uiteindelijk geleid naar ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp.
+Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en het daarna democratisch stemmen op Ideeën en concepten, heeft ons uiteindelijk geleid naar ons concept:_ de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp & dus het bedenken van een origineel concept voor onze matching website.
 
 Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan om het concept beter te begrijpen. Toen het concept helder was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen op papier, terwijl anderen gebruikmaakten van Figma. Zelf heb ik het ontwerp in Figma uitgewerkt en het eerste prototype gevisualiseerd.
+
+## We hebben ons deze week verdiept in verschillende onderwerpen:
+
+**Technisch:** We hebben onderzocht hoe we de quiz kunnen laten werken met JavaScript en hoe we de inlog functionaliteit correct kunnen implementeren. Ook hebben we verschillende mogelijkheden bedacht om functies te laten werken. Bij de quiz zijn we met de makkelijkste uitwerking begonnen.
+
+**Visual: **We hebben gewerkt aan de visuele identiteit van de website, waaronder het visiebord en de high-fi versie van de homepage.
+
+**Interactie:** We hebben nagedacht over de gebruikerservaring en hoe de interactie met de website zo intuïtief mogelijk kan worden vormgegeven.
+
+
+### les & feedback
 
 In de laatste les van deze week hebben we onze werkwijze vastgelegd in onze wiki, zodat alles georganiseerd en overzichtelijk blijft. Daarnaast heb ik vrijdagochtend basisregels voor de CSS toegevoegd, zodat de code gestructureerd en leesbaar blijft. Uiteraard kunnen teamleden deze nog aanpassen indien nodig.
 
 Voor de feedbackronde heb ik ons eerste concept, de verbeterpunten en de vervolgstappen meegenomen. Helaas kon ik niet aanwezig zijn bij het feedbackmoment, maar mijn teamgenoten konden wel aanwezig zijn. Zij kregen onder andere de tip om beter te bepalen welke onderdelen we direct willen uitwerken en welke we beter later kunnen oppakken, zodat het project niet te groot wordt. Daarnaast hebben ze advies gevraagd over het inlogformulier, waarmee ze het uiteindelijk werkend hebben gekregen. Ten slotte hebben we deze week ook een visiebord en een high-fi versie van de homepage van de website gemaakt.
 
-Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herhalen, oefenen, samenwerken en doorzetten_. We hebben nu een duidelijk concept en kregen in de les van docent Ivo bevestiging dat we de quiz kunnen laten werken met JavaScript. Dit gaf ons een helder beeld van de vervolgstappen, en we zijn al begonnen met het bouwen van de website. Maandag gaan we de taakverdeling verder verfijnen en elkaar in GitHub koppelen aan specifieke issues, zodat de samenwerking nog efficiënter verloopt.
+Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herhalen, oefenen, samenwerken en doorzetten._ We hebben nu een duidelijk concept en kregen in de les van docent Ivo bevestiging dat we de quiz kunnen laten werken met JavaScript. Dit gaf ons een helder beeld van de volgende stappen, en we zijn al begonnen met het bouwen van de website. Maandag gaan we de taakverdeling verder verfijnen en elkaar in GitHub koppelen aan specifieke issues, zodat de samenwerking nog efficiënter verloopt.
 
 
 **lo-fi**
