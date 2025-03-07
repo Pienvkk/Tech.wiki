@@ -79,6 +79,7 @@ De laatste les ging grotendeels over security. Het beveiligen van informatie van
 
 tips die we hebben gekregen om goed te beveiligen: 
 
+
 _1. Houdt je software up to date_
 _2. NPM audit (vind overbodige informatie/problemen in de backend)_
 _3. NPM update (Nieuwste versie)_
