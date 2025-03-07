@@ -79,15 +79,15 @@ De laatste les ging grotendeels over security. Het beveiligen van informatie van
 
 tips die we hebben gekregen om goed te beveiligen: 
 
-1. Houdt je software up to date
-2. NPM audit (vind overbodige informatie/problemen in de backend)
-3. NPM update (Nieuwste versie)
-4. Gebruik een bestaand protocol/template 
-5. Controleer alle veriabelen dus alles van buitenaf extra check doe je met de extensie _(xss)_ verwijderd beveiligde code. 
-6. validator.js
-7. helmet express
-8. Bycrypotojs _(geeft een random code in plaats van een prive wachtwoord)_.
-9. Linters _(spoort fouten op in code)_
+_1. Houdt je software up to date_
+_2. NPM audit (vind overbodige informatie/problemen in de backend)_
+_3. NPM update (Nieuwste versie)_
+_4. Gebruik een bestaand protocol/template _
+_5. Controleer alle veriabelen dus alles van buitenaf extra check doe je met de extensie _(xss)_ verwijderd beveiligde code. _
+_6. validator.js_
+_7. helmet express_
+_8. Bycrypotojs _(geeft een random code in plaats van een prive wachtwoord)_._
+_9. Linters _(spoort fouten op in code)__
 
 verder zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd iun MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
