@@ -2,7 +2,7 @@
 
 ## Welkom!
 
-Welkom bij mijn _epische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Natuurlijk bouwen we met bloed, zweet, tranen, maar vooral veel informatie en skills aan onze website. Maar het draait niet alleen om code: ook de competenties die je als CMD-codeerder de king of the crown maken, komen aan bod—en die zijn niet alleen een aanwinst voor jezelf, maar ook voor het team. Alle competenties zijn stap voor stap per week verwerkt. Ben jij benieuwd hoe wij onze F1 battle instant hebben opgezet met onze andere skills? Lees dan snel verder!
+Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Het draaide afgelopen weken niet alleen om code ook de competenties die je als CMD-codeerder _de king of the crown _ maken, komen aan bod—en die zijn niet alleen een aanwinst voor jezelf, maar ook voor het team. Alle competenties zijn stap voor stap per week verwerkt. Ben jij benieuwd hoe wij onze F1 battle instant hebben opgezet met onze andere skills? Lees dan snel verder!
 
 
 
