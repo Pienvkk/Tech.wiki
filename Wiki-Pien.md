@@ -35,7 +35,7 @@ Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan o
 
 **Technisch:** We hebben onderzocht hoe we de quiz kunnen laten werken met JavaScript en hoe we de inlog functionaliteit correct kunnen implementeren. Ook hebben we verschillende mogelijkheden bedacht om functies te laten werken. Bij de quiz zijn we met de makkelijkste uitwerking begonnen.
 
-**Visual: **We hebben gewerkt aan de visuele identiteit van de website, waaronder het visiebord en de high-fi versie van de homepage.
+**Visual:** We hebben gewerkt aan de visuele identiteit van de website, waaronder het visiebord en de high-fi versie van de homepage.
 
 **Interactie:** We hebben nagedacht over de gebruikerservaring en hoe de interactie met de website zo intuïtief mogelijk kan worden vormgegeven.
 
