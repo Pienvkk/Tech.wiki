@@ -1,5 +1,16 @@
 # Welkom :)
 
+### Competenties:
+Oriënteren en begrijpen
+Conceptualiseren & verbeelden
+Prototypen
+Evalueren
+Samen ontwerpen
+Georganiseerd ontwerpen
+Professioneel ontwerpen
+Vakkundig ontwerpen
+
+
 ## week 1
 deze week zijn we begonnen met blok tech, tijdens de eerste les hebben we ons gericht op een recap van Javascript, en moesten we kleine opdrachtjes maken om onze kennis ervan op te frissen. Dit was soms nog een beetje lastig in het begin omdat we het al een tijdje niet meer echt hadden gebruikt, maar toen ik het eenmaal doorhad ging het wel prima.
 
@@ -16,7 +27,6 @@ Deze week hebben we tijdens de eerste les van de week teams gevormd, ik kon hela
 Tijdens onze 2e, en laatste les van de week, zijn we aan de slag gegaan met het bedenken van onze afspraken, Ik heb deze in een Wiki gezet, en worden waarschijnlijk wekelijks aangevuld. Daarnaast heb ik samen met Pien in Figma gewerkt om ons idee van de website nog duidelijker te krijgen. Ook ben ik nog begonnen met het maken van een stijlblad zodat onze stijl voor ieder teamlid duidelijk is en dat we deze voor de hele website kunnen toepassen. 
 
 ### schetsen hieronder
-
 
 
 ## week 4
