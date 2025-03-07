@@ -79,18 +79,40 @@ De laatste les ging grotendeels over security. Het beveiligen van informatie van
 
 tips die we hebben gekregen om goed te beveiligen: 
 
+### Beveiligingsrichtlijnen
 
-_1. Houdt je software up to date_
-_2. NPM audit (vind overbodige informatie/problemen in de backend)_
-_3. NPM update (Nieuwste versie)_
-_4. Gebruik een bestaand protocol/template _
-_5. Controleer alle veriabelen dus alles van buitenaf extra check doe je met de extensie _(xss)_ verwijderd beveiligde code. _
-_6. validator.js_
-_7. helmet express_
-_8. Bycrypotojs _(geeft een random code in plaats van een prive wachtwoord)_._
-_9. Linters _(spoort fouten op in code)__
 
-verder zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd iun MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
+1. **Houd je software up-to-date**  
+   Zorg ervoor dat alle softwarecomponenten regelmatig worden bijgewerkt om kwetsbaarheden te voorkomen.
+
+2. **Gebruik NPM audit**  
+   Voer regelmatig een `npm audit` uit om overbodige pakketten te detecteren en beveiligingsproblemen in de backend op te sporen.
+
+3. **Voer NPM update uit**  
+   Werk afhankelijkheden bij naar de nieuwste stabiele versies om compatibiliteit en beveiliging te garanderen.
+
+4. **Gebruik een bestaand protocol of template**  
+   Maak gebruik van bewezen protocollen en templates om consistentie en veiligheid te waarborgen.
+
+5. **Controleer alle variabelen**  
+   Controleer en valideer alle invoer van buitenaf extra zorgvuldig. Gebruik een extensie zoals _(XSS)_ om schadelijke invoer te filteren en beveiligde code te behouden.
+
+6. **Gebruik validator.js**  
+   Implementeer `validator.js` om invoer te valideren en ongewenste of gevaarlijke invoer te blokkeren.
+
+7. **Gebruik Helmet voor Express**  
+   `helmet` helpt bij het beveiligen van Express-applicaties door HTTP-headers correct in te stellen.
+
+8. **Gebruik bcryptjs**  
+   `bcryptjs` versleutelt wachtwoorden door een willekeurige hash te genereren, waardoor privégegevens worden beschermd.
+
+9. **Gebruik linters**  
+   Linters helpen bij het opsporen van fouten en inconsistenties in de code, wat bijdraagt aan de veiligheid en leesbaarheid van het project.
+
+Door deze richtlijnen te volgen zorgen we voor een veilige softwareomgeving.
+
+
+Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd iun MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
