@@ -73,9 +73,23 @@ Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herha
 
 ## Week 4 recap
 
-De eerste les deze week ging over lijstjes maken als fronted (filteren en sorteren). Hiervoor hebben we _list.js_ geïnstalleerd. Hierbij hebben we eerst een oefenopdracht moeten maken die ik zelf nog vrij lastig vond om te volgen. De oefenopdracht heb ik met behulp van mijn klasgenoten weten uit te voeren. 
+De eerste les deze week ging over lijstjes maken als fronted (_filteren en sorteren)_. Hiervoor hebben we _list.js_ geïnstalleerd. Hierbij hebben we eerst een oefenopdracht moeten maken die ik zelf nog vrij lastig vond om te volgen. De oefenopdracht heb ik met behulp van mijn klasgenoten weten uit te voeren. 
 
-De laatste les ging grotendeels over security. Het beveiligen van informatie van de gebruiker. 
+De laatste les ging grotendeels over security. Het beveiligen van informatie van de gebruiker. Door het gebruiken van https word je website al grotendeels beveiligd maar we krijgen ook een voorbeeld te zien in de les dat je makkelijk informatie af kan luisteren door webshark en bijvoorbeeld een pineapple station _(een apparaat dat een netwerk is en mensen kan afluisteren als je connect).. In de backend moet dit goed beveiligd worden maar ook in de frontend kan je hier rekening mee houden. Door bijvoorbeeld geen onnodige informatie te gebruiken. 
+
+tips die we hebben gekregen om goed te beveiligen: 
+
+1. Houdt je software up to date
+2. NPM audit (vind overbodige informatie/problemen in de backend)
+3. NPM update (Nieuwste versie)
+4. Gebruik een bestaand protocol/template 
+5. Controleer alle veriabelen dus alles van buitenaf extra check doe je met de extensie _(xss)_ verwijderd beveiligde code. 
+6. validator.js
+7. helmet express
+8. Bycrypotojs _(geeft een random code in plaats van een prive wachtwoord)_.
+9. Linters _(spoort fouten op in code)_
+
+verder zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd iun MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
