@@ -9,4 +9,5 @@ In week 2 introduceerde de docenten ons aan Node.js en .ejs, dit was wel even wa
 
 
 ### Week 3
+Week 3 begonnen we te werken met MongoDB, ik merkte al aardig snel dat dit in de eindopdracht misschien mijn taak zou worden dus ben ik er meteen mee aan de slag gegaan. Ik heb een database opgezet en heb er gelijk geprobeerd een dataset in te zetten. Na een beetje priegelen is dat mij gelukt. De volgende stap was om de database te connecten met onze server, dit was aardig simple met de connection string die mongoDB automatisch aanmaakt. We hebben er ook voor gezorgd dat deze string uit de .env komt en niet rechtstreeks uit de server.js zodat deze niet op github komt.
 
