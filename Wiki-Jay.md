@@ -1,20 +1,25 @@
-# Welkom
+# Welkom :)
 
 ## week 1
-deze week zijn we begonnen met blok tech, tijdens de eerste les hebben we ons 
+deze week zijn we begonnen met blok tech, tijdens de eerste les hebben we ons gericht op een recap van Javascript, en moesten we kleine opdrachtjes maken om onze kennis ervan op te frissen. Dit was soms nog een beetje lastig in het begin omdat we het al een tijdje niet meer echt hadden gebruikt, maar toen ik het eenmaal doorhad ging het wel prima.
+
+Tijdens de rest van de week ging het allemaal redelijk rustig en hebben we uitleg gekregen over github, we moesten dingen linken en regelen en dat ging eigenlijk wel prima. ook moesten we oefenen met markdown maar dat vond ik erg prima om te doen
 
 ## week 2
+Deze week zijn we begonnen met meer nieuwe theorie, we hebben het over node.js en ejs gehad. Ik vond dit in het begin nog een beetje lastig te begrijpen, ik wist niet precies wat alles inhield en hoe het werkte. Tijdens het oefenen met de opdrachten werd het allemaal wel een stuk meer duidelijk. Ik had ook nog nooit eerder met de terminal van mijn laptop gewerkt, dus ik vond dat wel erg interessant. In het begin was dat wel een beetje wennen, ook met het downloaden en met navigeren door al mijn files etc heen. Ik vond het vooral erg interessant en in het begin een beetje moeilijk om de ejs bestanden te begrijpen, het is wel erg logisch en handig om een soort template te maken voor bijvoorbeeld producten, ipv voor elke een nieuwe html pagina aanmaken. 
+
+Tijdens de lesopdracht met het maken van de formulieren en de server starten vond ik het vooral in het begin lastig, nadat klasgenoten me hebben geholpen was het wel een stuk makkelijker en begreep ik het eigenlijk ook wel. 
 
 ## week 3
 Deze week hebben we tijdens de eerste les van de week teams gevormd, ik kon helaas niet die dag bij de les zijn, maar ik ben ingedeeld met Pien, Berend en Reuben. Via whatsapp hebben we contact gehad, want ze hadden wel een paar ideetjes voor een concept. Na het stemmen zijn we op F1 uitgekomen als thema, en hebben we nagedacht over onze doelgroep en onderzoek gedaan. Thuis heb ik nog papieren schetsjes gemaakt, en 5 jobstories bedacht.  
 
-Tijdens onze 2e, en laatste les van de week, zijn we aan de slag gegaan met het bedenken van onze afspraken, Ik heb deze in een Wiki gezet, en worden waarschijnlijk wekelijks aangevuld. Daarnaast heb ik samen met Pien nog wat in Figma gewerkt om ons idee van de website nog duidelijker te krijgen. Ook ben ik nog begonnen met het maken van een stijlblad zodat onze stijl voor ieder teamlid duidelijk is. 
+Tijdens onze 2e, en laatste les van de week, zijn we aan de slag gegaan met het bedenken van onze afspraken, Ik heb deze in een Wiki gezet, en worden waarschijnlijk wekelijks aangevuld. Daarnaast heb ik samen met Pien in Figma gewerkt om ons idee van de website nog duidelijker te krijgen. Ook ben ik nog begonnen met het maken van een stijlblad zodat onze stijl voor ieder teamlid duidelijk is en dat we deze voor de hele website kunnen toepassen. 
 
 ### schetsen hieronder
 
 
 
 ## week 4
-Deze week zijn we voornamelijk bezig geweest het werken aan onze code, ik ben samen met Pien vol op het front-end gedeelte gaan focussen en we hebben de quiz pagina gemaakt met vragen. Dit hebben we gedaan tijdens de eerste les van de week. 
+Tijdens de eerste les van de week zijn we voornamelijk bezig geweest het werken aan onze code, ik ben samen met Pien op het front-end gedeelte gaan focussen en we hebben de quiz pagina gemaakt met 5 vragen. We hebben tijdelijk 5 vragen op de pagina gezet, zodat we later aan de slag kunnen om meer backend eraan toe te voegen, we willen een database maken voor de vragen zodat we deze kunnen genereren met behulp van ai, zodat er voor iedereen een quiz gegenereerd kan worden.  
 
-tijdens de 2e les van de week hebben we ons vooral gericht op het aanmaken van een database van de quiz vragen, we hebben op MongoDB een data base aangemaakt met wat vragen, en daarna zijn we druk bezig geweest met het connecten van de database met onze server.js
+tijdens de 2e les van de week hebben we ons vooral gericht op het aanmaken van een database van de quiz vragen, samen met Pien hebben we op MongoDB een database aangemaakt met wat vragen, en daarna zijn we druk bezig geweest met het connecten van de database met onze server.js. we zijn vooral aan het kijken hoe we dit kunnen bereiken en hoe dit het beste kunnen doen. Tijdens deze les hebben we ook uitleg gehad over security en Linters. 
