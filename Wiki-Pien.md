@@ -14,7 +14,7 @@ Daarnaast kregen we een korte introductie in werken met GitHub. Dit bestond voor
 
 Tot slot moesten we vanaf deze week aantekeningen maken in Markdown. Dit was niet heel ingewikkeld, vooral omdat GitHub makkelijke afkortingen en tools heeft om dit toe te passen. Wat ik mee nam naar week 2 is dat ik goed blijf opletten en herhalen van de theorie. Ook dat het vragen van hulp en uitleg alleen meer hulpzaam en extra waardevol kan zijn om te leren en verder te komen vooral met een uitdagend vak als Tech!
 
-## Week 2 recap
+## Week 2 recap Oriënteren en begrijpen
 
 Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js en .ejs templates. Ik merk dat ik de uitdagend vind en nog steeds de herharling, vragen en aantekeningen nodig heb om het goed te volgen. Met wat extra uitleg videos op youtube kan ik het thuis op mijn eigen tempo herhalen en voelt de start van de volgende les goed.
 
@@ -31,7 +31,7 @@ voorbeeld video die ik heb gebruikt om me extra verdiepen in node.js en java:
 
 Deze video's vind ik fijn hij is duidelijk en maakt het voor mij net wat logischer. 
 
-## Week 3 recap 
+## Week 3 recap Oriënteren en begrijpen
 
 Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en het daarna democratisch stemmen op Ideeën en concepten, heeft ons uiteindelijk geleid naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp & dus het bedenken van een origineel concept voor onze matching website.
 
