@@ -6,7 +6,7 @@ Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb
 
 
 
-## Week 1 recap 
+## Week 1 recap Oriënteren en begrijpen
 
 De eerste week stond vooral in het teken van het herhalen en oefenopdracht maken van JavaScript. Deze oefeningen hadden we ook gerkregen bij het vak inleiding programmeren. Maar bij het zelf toepassen merkte ik dat ik echt even moest oefenen en herhalen om er weer in te komen. Na het maken van verschillende opdrachten begon ik me er weer comfortabeler bij te voelen. Dit heeft me doen inzien dat het nuttig is om af en toe bewust te herhalen of oefeningen te maken, ook in andere talen. Om mezelf te helpen, heb ik een cheat sheet gemaakt met handige afkortingen en codevoorbeelden. Ook heb ik alle oefen opdrachten thuis afgemaakt, vooral omdat ik merkte dat ik dit voor mezelf nog even goed moest herhalen.
 
@@ -31,7 +31,7 @@ voorbeeld video die ik heb gebruikt om me extra verdiepen in node.js en java:
 
 Deze video's vind ik fijn hij is duidelijk en maakt het voor mij net wat logischer. 
 
-## Week 3 recap
+## Week 3 recap 
 
 Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We noteerden verschillende ideeën en onderzochten geschikte databases. De beschikbaarheid van die databases, in combinatie met brainstormsessies en het daarna democratisch stemmen op Ideeën en concepten, heeft ons uiteindelijk geleid naar ons concept: _de Formule 1 Battle & Match-up website._ We wilden allemaal iets origineels maken en hebben daarom vanaf het begin nauw samengewerkt aan het ontwerp & dus het bedenken van een origineel concept voor onze matching website.
 
@@ -77,7 +77,7 @@ Voor week 4 neem ik dezelfde aandachtspunten mee als de voorgaande weken: _herha
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
 
-## Week 4 recap
+## Week 4 recap Verbeelden en conceptualiseren
 
 De eerste les deze week ging over lijstjes maken als fronted (_filteren en sorteren)_. Hiervoor hebben we _list.js_ geïnstalleerd. Hierbij hebben we eerst een oefenopdracht moeten maken die ik zelf nog vrij lastig vond om te volgen. De oefenopdracht heb ik met behulp van mijn klasgenoten weten uit te voeren. 
 
@@ -110,7 +110,7 @@ Uiteindelijk heb ik _chat-gpt_ geraadpleegd om de dubbele fout te vinden. Hij ga
 
 Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functie waarbij de goede vragen ook reageren in een functie die bijvoorbeeld een xp balk laten vullen of punten geven. 
 
-## week 5 
+## week 5 Prototypen en uitwerken
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
