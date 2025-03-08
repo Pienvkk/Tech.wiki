@@ -90,8 +90,8 @@ Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van 
 
 We hadden ons technische probleem voorgelegd bij onze docent Sonja. Die legde ons uit dat er een herhalende element zat in onze server waarbij het 2x aan het oproepen waren. Hierdoor begon en eindige de server al gelijk in het begin. Hierdoor werkte onze code niet. Door de eerste oproepingen weg te halen is het ons gelukt de server aan de praat te krijgen. 
 
-<img src="https://github.com/user-attachments/assets/ef53ca85-188e-4623-bac8-f6aaa2f74198" width="200" height="300"/>
-<img src="https://github.com/user-attachments/assets/84334802-e601-4135-9158-fc27a2ec5df0" width="200" height="300"/>
+<img src="https://github.com/user-attachments/assets/ef53ca85-188e-4623-bac8-f6aaa2f74198" width="400" height="300"/>
+<img src="https://github.com/user-attachments/assets/84334802-e601-4135-9158-fc27a2ec5df0" width="400" height="300"/>
 
 
 
