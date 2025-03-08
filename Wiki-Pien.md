@@ -93,7 +93,7 @@ We hadden ons technische probleem voorgelegd bij onze docent Sonja. Die legde on
 
 Deze code stond dus dubbel in het begin van onze code _(deze hebben we weg gehaald)_
 
-<img src="https://github.com/user-attachments/assets/4b742b0e-31fe-4cbb-ab7c-283af76b9859" width="100" height="100"/>
+<img src="https://github.com/user-attachments/assets/4b742b0e-31fe-4cbb-ab7c-283af76b9859" width="100" height="50"/>
 
 
 
