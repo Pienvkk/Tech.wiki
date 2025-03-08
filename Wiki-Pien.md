@@ -38,6 +38,7 @@ Deze week hebben we de teams gevormd en zijn we begonnen met het bedenken van on
 Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan om het concept beter te begrijpen. Toen het concept helder was, begonnen we met het maken van low-fi schermen. Sommigen maakten schetsen op papier, terwijl anderen gebruikmaakten van Figma. Zelf heb ik het ontwerp in Figma uitgewerkt en het eerste prototype gevisualiseerd. 
 
 **Werkwijze**
+
 Vanaf deze week gingen we echt veel namen en verschillende afbeeldingen toevoegen in het document. Daarom hebben we in de image map verschillende mapjes aangemaakt waardoor het per functie of webpagina geordend word. Ook hebben we duidelijke namen gegeven aan alle pagina's en functies.
 
 ## We hebben ons deze week verdiept in verschillende onderwerpen:
