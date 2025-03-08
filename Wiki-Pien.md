@@ -83,13 +83,15 @@ De eerste les deze week ging over lijstjes maken als fronted (_filteren en sorte
 
 De laatste les ging grotendeels over security. Het beveiligen van informatie van de gebruiker. Door het gebruiken van https word je website al grotendeels beveiligd maar we krijgen ook een voorbeeld te zien in de les dat je makkelijk informatie af kan luisteren door webshark en bijvoorbeeld een pineapple station _(een apparaat dat een netwerk is en mensen kan afluisteren als je connect).. In de backend moet dit goed beveiligd worden maar ook in de frontend kan je hier rekening mee houden. Door bijvoorbeeld geen onnodige informatie te gebruiken. 
 
-
-Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd in MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hebben we nog moeite en gaan we dus ook navragen in het feedback moment. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
+Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. 
+We hebben een datalijst toegevoegd in MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hebben we nog moeite en gaan we dus ook navragen in het feedback moment. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
 ### Feedback moment week 4 
 
 We hadden ons technische probleem voorgelegd bij onze docent Sonja. Die legde ons uit dat er een herhalende element zat in onze server waarbij het 2x aan het oproepen waren. Hierdoor begon en eindige de server al gelijk in het begin. Hierdoor werkte onze code niet. Door de eerste oproepingen weg te halen is het ons gelukt de server aan de praat te krijgen. 
 
+**Tools voor vinden van de oplossing **
+Uiteindelijk heb ik _chat-gpt_ geraadpleegd om de dubbele fout te vinden. Hij gaf hier een oplossing voor dit was erg fijn. Dit heeft ons geholpen het uiteindelijk te laten werken. Ook met samenwerking waarin teamgenoten: Ruben en Berend ons nog extra tips gaven hebben we de database weten te koppelen in de code. Zei hadden dit al eerder gedaan dus zo konden wij de tips gebruiken om op weg te komen. verder hebben we alle functies logische namen gegeven zodat het duidelijk te herkennen is. 
 
 **Deze code stond dus dubbel in het begin van onze code _(deze hebben we weg gehaald)_**
 
