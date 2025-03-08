@@ -2,13 +2,13 @@
 
 ## Welkom!
 
-Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Het draaide afgelopen weken niet alleen om code ook de competenties die je als CMD-codeerder _de king of the crown _ maken, komen aan bod—en die zijn niet alleen een aanwinst voor jezelf, maar ook voor het team. Alle competenties zijn stap voor stap per week verwerkt. Ben jij benieuwd hoe wij onze F1 battle instant hebben opgezet met onze andere skills? Lees dan snel verder!
+Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Het draaide afgelopen weken niet alleen om code ook de competenties die je als CMD-codeerder _de king of the crown _ maken, komen aan bod—en die zijn niet alleen een aanwinst voor jezelf, maar ook voor het team. Alle competenties zijn stap voor stap per week verwerkt. Natuurlijk is het proces met coderen up & down en deze roadyrip heb ik vastgelegd. Ben jij benieuwd hoe wij onze F1 battle instant hebben opgezet met onze andere skills? Lees dan snel verder!
 
 
 
 ## Week 1 recap 
 
-De eerste week stond vooral in het teken van het herhalen en oefenopdracht maken van JavaScript. Deze oefeningen hadden we ook gerkegen bij het vak inleiding programmeren. Maar bij het zelf toepassen merkte ik dat ik echt even moest oefenen en herhalen om er weer in te komen. Na het maken van verschillende opdrachten begon ik me er weer comfortabeler bij te voelen. Dit heeft me doen inzien dat het nuttig is om af en toe bewust te herhalen of oefeningen te maken, ook in andere talen. Om mezelf te helpen, heb ik een cheat sheet gemaakt met handige afkortingen en codevoorbeelden. Ook heb ik alle oefen opdrachten thuis afgemaakt, vooral omdat ik merkte dat ik dit voor mezelf nog even goed moest herhalen.
+De eerste week stond vooral in het teken van het herhalen en oefenopdracht maken van JavaScript. Deze oefeningen hadden we ook gerkregen bij het vak inleiding programmeren. Maar bij het zelf toepassen merkte ik dat ik echt even moest oefenen en herhalen om er weer in te komen. Na het maken van verschillende opdrachten begon ik me er weer comfortabeler bij te voelen. Dit heeft me doen inzien dat het nuttig is om af en toe bewust te herhalen of oefeningen te maken, ook in andere talen. Om mezelf te helpen, heb ik een cheat sheet gemaakt met handige afkortingen en codevoorbeelden. Ook heb ik alle oefen opdrachten thuis afgemaakt, vooral omdat ik merkte dat ik dit voor mezelf nog even goed moest herhalen.
 
 Daarnaast kregen we een korte introductie in werken met GitHub. Dit bestond vooral uit het installeren van de juiste tools en het koppelen van ons account. Dit lukte niet altijd in een keer en gaat af en toe nog wel is te snel voor mij om te volgen. Gelukkig heb ik klasgenoten die me dan hierbij willen en kunnen helpen met wat extra uitleg, dit is fijn want hierdoor snap ik het met herhaling beter en is het me uiteindelijk gelukt!
 
@@ -16,7 +16,7 @@ Tot slot moesten we vanaf deze week aantekeningen maken in Markdown. Dit was nie
 
 ## Week 2 recap
 
-Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js en .ejs templates. Ik merk dat ik de uitdagend vind en nog steeds de herharling, vragen en aantekningen nodig heb om het goed te volgen. Met wat extra uitleg videos op youtube kan ik het thuis op mijn eigen tempo herhalen en voelt de start van de volgende les goed.
+Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js en .ejs templates. Ik merk dat ik de uitdagend vind en nog steeds de herharling, vragen en aantekeningen nodig heb om het goed te volgen. Met wat extra uitleg videos op youtube kan ik het thuis op mijn eigen tempo herhalen en voelt de start van de volgende les goed.
 
 Het installeren van Node.js was in het begin nog wel een uitdaging, Ook hier heb ik als ik er niet uit kwam hulp gevraagd aan klas genoten. Deze les voelde alles nog heel nieuw in de command prompt dus was het nog soms puzzelen wat sommige commands betekenen maar ik merk dat ik ook wat heb aan me cheatcheet en de visuele uitleg in de lessen & het aller belangrijkst dat je het in praktijk mag uitvoeren. 
 
@@ -24,6 +24,12 @@ Verder vond ik het werken met .ejs templates pittig maar merkte ik dat ik het co
 Ik weet van mezelf dat ik extra tijd nodig heb om dit soort onderdelen te begrijpen in vergelijking tot andere klasgenoten wat ik soms wel moeilijk kan vinden maar iedereen leert ook op zijn eigen tempo en door elkaar te helpen kan je dit ook met elkaar delen. Daarom kijk ik er naar uit om in teams te werken je gaat natuurlijk vooral zelf an de slag maar je kan elkaar helpen met bepaalde onderdelen & dit maakt het eindresultaat alleen maar sterker. 
 
 Ten slotte vond ik het handig dat de oefenopdrachten aansloten met het concept en website wat we meten gaan uitvoeren in week 3. We moesten een inlog formulier maken en achteraf koppelen aan de database. Deze oefen opdracht konden we meenemen naar week 3.Het is fijn dat dit aansluit! Ik neem dit en dezelfde doelen ook mee naar week 3 _(herhalen, oefenen, samenwerken & doorzetten)_
+
+voorbeeld video die ik heb gebruikt om me extra verdiepen in node.js en java:
+
+[The code train (javascript en node.js)](https://youtu.be/wxbQP1LMZsw?si=2max_MXBhOUmxlFj)
+
+Deze video's vind ik fijn hij is duidelijk en maakt het voor mij net wat logischer. 
 
 ## Week 3 recap
 
@@ -45,7 +51,7 @@ Daarna hebben we gezamenlijk bepaald wie onze doelgroep is en onderzoek gedaan o
 _hier komt gebruikersonderzoek_
 
 
-### les & feedback
+### les & feedback moment week 3 
 
 In de laatste les van deze week hebben we onze werkwijze vastgelegd in onze wiki, zodat alles georganiseerd en overzichtelijk blijft. Daarnaast heb ik vrijdagochtend basisregels voor de CSS toegevoegd, zodat de code gestructureerd en leesbaar blijft. Uiteraard kunnen teamleden deze nog aanpassen indien nodig.
 
@@ -77,42 +83,16 @@ De eerste les deze week ging over lijstjes maken als fronted (_filteren en sorte
 
 De laatste les ging grotendeels over security. Het beveiligen van informatie van de gebruiker. Door het gebruiken van https word je website al grotendeels beveiligd maar we krijgen ook een voorbeeld te zien in de les dat je makkelijk informatie af kan luisteren door webshark en bijvoorbeeld een pineapple station _(een apparaat dat een netwerk is en mensen kan afluisteren als je connect).. In de backend moet dit goed beveiligd worden maar ook in de frontend kan je hier rekening mee houden. Door bijvoorbeeld geen onnodige informatie te gebruiken. 
 
-tips die we hebben gekregen om goed te beveiligen: 
 
-### Beveiligingsrichtlijnen
+Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd in MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hebben we nog moeite en gaan we dus ook navragen in het feedback moment. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
+### Feedback moment week 4 
 
-1. **Houd je software up-to-date**  
-   Zorg ervoor dat alle softwarecomponenten regelmatig worden bijgewerkt om kwetsbaarheden te voorkomen.
+We hadden ons technische probleem voorgelegd bij onze docent Sonja. Die legde ons uit dat er een herhalende element zat in onze server waarbij het 2x aan het oproepen waren. Hierdoor begon en eindige de server al gelijk in het begin. Hierdoor werkte onze code niet. Door de eerste oproepingen weg te halen is het ons gelukt de server aan de praat te krijgen. 
 
-2. **Gebruik NPM audit**  
-   Voer regelmatig een npm audit uit om overbodige pakketten te detecteren en beveiligingsproblemen in de backend op te sporen.
+<img src="https://github.com/user-attachments/assets/ef53ca85-188e-4623-bac8-f6aaa2f74198)" width="200" height="300"/>
+<img src="https://github.com/user-attachments/assets/84334802-e601-4135-9158-fc27a2ec5df0)" width="200" height="300"/>
 
-3. **Voer NPM update uit**  
-   Werk afhankelijkheden bij naar de nieuwste stabiele versies om compatibiliteit en beveiliging te garanderen.
-
-4. **Gebruik een bestaand protocol of template**  
-   Maak gebruik van bewezen protocollen en templates om consistentie en veiligheid te waarborgen.
-
-5. **Controleer alle variabelen**  
-   Controleer en valideer alle invoer van buitenaf extra zorgvuldig. Gebruik een extensie zoals _(XSS)_ om schadelijke invoer te filteren en beveiligde code te behouden.
-
-6. **Gebruik validator.js** 
-   Implementeer validator.js om invoer te valideren en ongewenste of gevaarlijke invoer te blokkeren.
-
-7. **Gebruik Helmet voor Express**  
-   helmet helpt bij het beveiligen van Express-applicaties door HTTP-headers correct in te stellen.
-
-8. **Gebruik bcryptjs**  
-   bcryptjs versleutelt wachtwoorden door een willekeurige hash te genereren, waardoor privégegevens worden beschermd.
-
-9. **Gebruik linters**  
-   Linters helpen bij het opsporen van fouten en inconsistenties in de code, wat bijdraagt aan de veiligheid en leesbaarheid van het project.
-
-Door deze richtlijnen te volgen zorgen we voor een veilige softwareomgeving.
-
-
-Ten slotte zijn Jaydey en ik begonnen met het uitwerken van de visuele kant van de website en nu de quiz. We hebben een datalijst toegevoegd in MongoDB waarbij we de goede antwoorden hebben toegevoegd en vragen. Zo kunnen we de goede antwoorden terugvragen en misschien ook wel de vragen zelf. Met oproepen van de database in VSC hadden we nog wat moeite maar hier zijn we nog mee aan de slag. Door samen te werken zijn we op verschillende vakken al verder gekomen zoals in de Database. Als het gelukt is dit te laten werken is stap 2 vragen laten genereren met een ai systeem in mongoDB. 
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
