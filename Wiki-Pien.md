@@ -108,6 +108,7 @@ We hadden ons technische probleem voorgelegd bij onze docent Sonja. Die legde on
 
 Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functie waarbij de goede vragen ook reageren in een functie die bijvoorbeeld een xp balk laten vullen of punten geven. 
 
+## week 5 
 
  1. Oriënteren en begrijpen
  2. Conceptualiseren & verbeelden
