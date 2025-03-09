@@ -102,7 +102,7 @@ Met hulp van ChatGPT en teamgenoten Ruben en Berend koppelden we de database goe
 
 <img src="https://github.com/user-attachments/assets/84334802-e601-4135-9158-fc27a2ec5df0" width="500" height="300"/>
 
-### wat we menemen naar volgende week 
+### Wat we meenemen naar volgende week 
 
 Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functie waarbij de goede vragen ook reageren in een functie die bijvoorbeeld een xp balk laten vullen of punten geven. 
 
