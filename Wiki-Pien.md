@@ -7,11 +7,13 @@ Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb
 
 ## Week 1 recap Oriënteren en begrijpen
 
-De eerste week draaide vooral om JavaScript herhalen en oefenopdrachten maken. Hoewel we deze opdrachten eerder hadden gehad bij Inleiding Programmeren, merkte ik dat ik veel moest herhalen om het goed te kunnen begrijpen. Na meerdere opdrachten voelde ik me er comfortabeler bij maar merkte nog steeds moeite. Nu weet ik van mezelf dat herhalen van opdracht mij enorm kan helpen, ook in andere talen. Daarom heb ik een cheat sheet gemaakt met handige codevoorbeelden en thuis alle oefeningen afgemaakt.
+### JavaScript herhalen en oefenen
 
-We kregen ook een introductie in GitHub, vooral het installeren en koppelen van ons account. Dit ging niet altijd in één keer en soms ging het te snel, maar met hulp van klasgenoten lukte het uiteindelijk.
+De eerste week stond in het teken van JavaScript herhalen en oefenopdrachten maken. Javascript hebben we al eerder gehad bij inleiding programmeren maar ik had ik nog wel veel herhaling nodig. Na meerdere opdrachten begon ik het al wat veter te  snappen, maar na wat doorzetten en herhalen viel het kwartje. Omdat deze methode voor me werkt heb ik daarom een cheat sheet gemaakt en heb ik thuis de oefen opdrachten afgerond.
 
-Daarnaast begonnen we met aantekeningen in Markdown. Dit was eenvoudig dankzij de handige tools van GitHub. Wat ik meeneem naar week 2: _goed opletten, herhalen en hulp vragen waar nodig._
+### GitHub en Markdown
+
+We kregen een introductie in GitHub en het koppelen van ons account. Dit ging de 1e paar keer niet zo soepel, maar met hulp van klasgenoten lukte het. Ook begonnen we met Markdown voor aantekeningen, wat dankzij GitHub eenvoudig was. Mijn focus voor week 2: opletten, herhalen en hulp vragen.
 
 ## Week 2 recap Oriënteren en begrijpen
 
