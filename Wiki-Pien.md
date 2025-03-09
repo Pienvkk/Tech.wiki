@@ -70,23 +70,13 @@ Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben 
 
 ## Week 4 recap Verbeelden en conceptualiseren
 
-Deze week begonnen we met lijstjes maken in de frontend (filteren en sorteren) met list.js. De oefenopdracht vond ik lastig, maar met hulp van klasgenoten is het gelukt.
-
-Later ging de les over security, vooral het beveiligen van gebruikersinformatie. HTTPS helpt al, maar we zagen ook hoe makkelijk data af te luisteren is via tools als Wireshark en Pineapple Station. Zowel de backend als frontend moeten hierop letten, bijvoorbeeld door geen onnodige informatie op te slaan.
-
-Jaydey en ik werkten aan de visuele kant van de website en de quiz. We voegden een datalijst toe in MongoDB met vragen en juiste antwoorden, zodat we deze kunnen ophalen. Het oproepen van de database in VSC lukt nog niet helemaal, dus dat vragen we na tijdens het feedbackmoment. Zodra dit werkt, willen we stap 2 aanpakken: vragen genereren met AI in MongoDB. Door samenwerking zijn we al verder gekomen, vooral in de database!
-
-### Feedback moment week 4 - Verbeelden en Conceptualiseren
-
 Deze week werkten we met list.js voor filteren en sorteren in de frontend. De oefenopdracht was lastig, maar met hulp van klasgenoten is het gelukt. We leerden ook over security en het beveiligen van gebruikersdata, vooral het belang van HTTPS en het vermijden van onnodige informatie in de backend en frontend.
 
 Jaydey en ik werkten aan de quiz en voegden een datalijst in MongoDB toe. Het ophalen van de database lukte nog niet, maar we willen dit oplossen tijdens het feedbackmoment.
 
-Feedback Moment Week 4
+### Feedback Moment Week 4
 
-Docent Sonja hielp ons het probleem met de server op te lossen: dubbele oproepen veroorzaakten dat de server meteen begon en eindigde. We verwijderden de dubbele code en het werkte.
-
-Met hulp van ChatGPT en teamgenoten Ruben en Berend koppelden we de database goed en gaven we functies logische namen.
+Docent Sonja hielp ons het probleem met de server op te lossen: dubbele oproepen veroorzaakten dat de server meteen begon en eindigde. We verwijderden de dubbele code en het werkte. Met hulp van ChatGPT en teamgenoten Ruben en Berend koppelden we de database goed en gaven we functies logische namen.
 
 **Deze code stond dus dubbel in het begin van onze code _(deze hebben we weg gehaald)_**
 
