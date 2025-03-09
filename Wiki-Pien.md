@@ -70,9 +70,9 @@ Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben 
 
 ## Week 4 recap Verbeelden en conceptualiseren
 
-Deze week werkten we met list.js voor filteren en sorteren in de frontend. De oefenopdracht was lastig, maar met hulp van klasgenoten is het gelukt. We leerden ook over security en het beveiligen van gebruikersdata, vooral het belang van HTTPS en het vermijden van onnodige informatie in de backend en frontend.
+Deze week werkten we met list.js voor filteren en sorteren in de frontend. De oefenopdracht was lastig, maar met hulp van klasgenoten is het gelukt. We leerden ook over security en het beveiligen van gebruikersdata, vooral het belang van HTTPS en het vermijden van onnodige informatie in de backend en frontend. De volgende websites hebben we gebruikt om een opzet proberen te zoeken: MDN en MONGODB Helaas konden we hier niet veel nuttige informatie vinden op dit vlak dus zijn we chat-gpt gaan vragen om hulp. Ook dit was een behoorlijke uitdaging. 
 
-Jaydey en ik werkten aan de quiz en voegden een datalijst in MongoDB toe. Het ophalen van de database lukte nog niet, maar we willen dit oplossen tijdens het feedbackmoment.
+Uiteindelijk hebben Jaydey en ik  aan de quiz verder gewerkt en voegden een datalijst in MongoDB toe. Het ophalen van de database lukte nog niet, maar we willen dit oplossen tijdens het feedbackmoment.
 
 ### Feedback Moment Week 4
 
