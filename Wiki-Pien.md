@@ -98,6 +98,24 @@ Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functi
 
 ## week 5 Prototypen en uitwerken
 
+Deze week heb ik verder gewerkt aan de quizpagina. De database heb ik geprobeerd te koppelen aan de quizpagina. Eerst wilde de pagina helemaal niet meer laden maar later is de pagina wel gaan laden. De vragen worden nog niet gegenereerd. Hier ga ik nog feedback op vragen om hopelijk dit wel werkend te krijgen. Hieronder staan een paar voorbeelden van code waar ik tegenaan ben gelopen en wat ik op dit moment heb. 
+
+Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina.
+
+
+
+
+Prototypeontwikkeling
+
+Documentatie
+
+
+Ontwerpen
+Code
+Onderzoek
+Feedback die je hebt gevraagd en ontvangen
+Etc.
+
 
 
 
