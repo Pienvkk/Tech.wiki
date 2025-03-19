@@ -102,8 +102,6 @@ Deze week heb ik verder gewerkt aan de quizpagina. De database heb ik geprobeerd
 
 Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina. De vragen laden wel in de console met deze code maar verder merk ik dat ik her erg gecompliceerd vind en an het zoeken ben naar de juiste oplossing. 
 
-<img src="https://github.com/user-attachments/assets/b6b7dd42-c4a3-43f6-bf7f-bd90fdb27693" width="400" height="300"/>
-
 
 ## week 6 prototype en uitwerken 
 
@@ -111,7 +109,7 @@ Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support 
 
 Deze week was de uitdaging voor mij op de website: De quiz vragen genereren en de (zoek, filter en sorteer) functie uitwerken op de archief pagina. In het begin van de week wilde dit niet lukken, ik had een stuk gecompliceerd stuk code in mijn project gezet maar merkte dat ik het zelf niet zo goed begreep. Dit hebben we weg gehaald en versimpeld. Uiteindelijk was de oplossing een eenvoudige duidelijke aanvraag van de data in het EJS bestand. Mijn docent Sonja had me de tip gegeven me nog is te verdiepen in het EJS materiaal en te beginnen met iets simpels, dit was een handige tip!
 
-
+<img src="https://github.com/user-attachments/assets/c857071b-822c-43ea-b368-0673a8127c25" width="400" height="300"/>
 
 **Zoekfunctie**
 
