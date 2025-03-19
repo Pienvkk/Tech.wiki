@@ -100,14 +100,30 @@ Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functi
 
 Deze week heb ik verder gewerkt aan de quizpagina. De database heb ik geprobeerd te koppelen aan de quizpagina. Eerst wilde de pagina helemaal niet meer laden maar later is de pagina wel gaan laden. De vragen worden nog niet gegenereerd. Hier ga ik nog feedback op vragen om hopelijk dit wel werkend te krijgen. Hieronder staan een paar voorbeelden van code waar ik tegenaan ben gelopen en wat ik op dit moment heb. 
 
-Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina.
+Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina. De vragen laden wel in de console met deze code maar verder merk ik dat ik her erg gecompliceerd vind en an het zoeken ben naar de juiste oplossing. 
+
+<img src="https://github.com/user-attachments/assets/b6b7dd42-c4a3-43f6-bf7f-bd90fdb27693" width="400" height="300"/>
+
+
+## week 6 prototype en uitwerken 
+
+**Quizfunctie**
+
+Deze week was de uitdaging voor mij op de website: De quiz vragen genereren en de (zoek, filter en sorteer) functie uitwerken op de archief pagina. In het begin van de week wilde dit niet lukken, ik had een stuk gecompliceerd stuk code in mijn project gezet maar merkte dat ik het zelf niet zo goed begreep. Dit hebben we weg gehaald en versimpeld. Uiteindelijk was de oplossing een eenvoudige duidelijke aanvraag van de data in het EJS bestand. Mijn docent Sonja had me de tip gegeven me nog is te verdiepen in het EJS materiaal en te beginnen met iets simpels, dit was een handige tip!
+
+
+<img src="https://github.com/user-attachments/assets/38067be8-4180-4c34-b2ba-326c1190b9ca" width="400" height="300"/>
+
+
+**Zoekfunctie**
+
+Omdat ik het anders wilde aanpakken en niet te snel gebruik wil maken van chat-gpt als extra aanvulling van me eigen code heb ik nu als iker niet uit uit kwam een toturial opgezocht. Deze heeft me uiteindelijk geholpen om een werkende zoekbalk te maken. Deze manier werkte beter omdat ik de theorie van de code ook nu begreep. 
+
+[youtube toturial zoekbalk](https://www.youtube.com/watch?v=TlP5WIxVirU)
 
 
 
-
-Prototypeontwikkeling
-
-Documentatie
+## week 7
 
 
 Ontwerpen
