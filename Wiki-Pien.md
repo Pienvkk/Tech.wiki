@@ -112,8 +112,6 @@ Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support 
 Deze week was de uitdaging voor mij op de website: De quiz vragen genereren en de (zoek, filter en sorteer) functie uitwerken op de archief pagina. In het begin van de week wilde dit niet lukken, ik had een stuk gecompliceerd stuk code in mijn project gezet maar merkte dat ik het zelf niet zo goed begreep. Dit hebben we weg gehaald en versimpeld. Uiteindelijk was de oplossing een eenvoudige duidelijke aanvraag van de data in het EJS bestand. Mijn docent Sonja had me de tip gegeven me nog is te verdiepen in het EJS materiaal en te beginnen met iets simpels, dit was een handige tip!
 
 
-<img src="https://github.com/user-attachments/assets/38067be8-4180-4c34-b2ba-326c1190b9ca" width="400" height="300"/>
-
 
 **Zoekfunctie**
 
