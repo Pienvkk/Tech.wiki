@@ -9,11 +9,12 @@ Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb
 
 ### JavaScript herhalen en oefenen
 
-De eerste week stond in het teken van JavaScript herhalen en oefenopdrachten maken. Javascript hebben we al eerder gehad bij inleiding programmeren maar ik had ik nog wel veel herhaling nodig. Na meerdere opdrachten begon ik het al wat veter te  snappen, maar na wat doorzetten en herhalen viel het kwartje. Omdat deze methode voor me werkt heb ik daarom een cheat sheet gemaakt en heb ik thuis de oefen opdrachten afgerond.
+De eerste week hebben we Javascript herhaald. Hoewel we dit al eerder hadden behandeld, had ik nog veel herhaling nodig. Door oefenopdrachten en doorzettingsvermogen begon ik het beter te begrijpen. Daarom heb ik een cheat sheet gemaakt en thuis extra oefeningen afgerond.
 
 ### GitHub en Markdown
 
-We kregen een introductie in GitHub en het koppelen van ons account. Dit ging de 1e paar keer niet zo soepel, maar met hulp van klasgenoten lukte het. Ook begonnen we met Markdown voor aantekeningen, wat dankzij GitHub eenvoudig was. Mijn focus voor week 2: opletten, herhalen en hulp vragen.
+We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in het begin niet soepel, maar met hulp van klasgenoten lukte het. Markdown voor aantekeningen bleek handig dankzij GitHub. Mijn focus voor week 2: _opletten, herhalen en hulp vragen_.
+
 
 ## Week 2 recap Oriënteren en begrijpen
 
@@ -107,24 +108,22 @@ Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support 
 
 **Quizfunctie**
 
-Deze week was de uitdaging voor mij op de website: De quiz vragen genereren en de (zoek, filter en sorteer) functie uitwerken op de archief pagina. In het begin van de week wilde dit niet lukken, ik had een stuk gecompliceerd stuk code in mijn project gezet met behulp van AI. maar merkte dat ik het zelf niet zo goed begreep. Dit hebben we weg gehaald en versimpeld. Uiteindelijk was de oplossing een eenvoudige duidelijke aanvraag van de data in het EJS bestand. Mijn docent Sonja had me de tip gegeven me nog is te verdiepen in het EJS materiaal en te beginnen met iets simpels, dit was een handige tip! 
+Deze week werkte ik aan de quizvragen en de zoek-, filter- en sorteerfunctie op de archiefpagina. In eerste instantie gebruikte ik AI iets sneller omdat ik merkte dat ik tegen een hoop obstakels liep, maar ik begreep de code niet goed. Vervolgens heb ik de tip gekregen van mijn docent om de EJS templates nog is te doorkijken. En eenvoudig te begonnen. Dit was een goede tip!
 
-We hebben het gehad over AI zelf tijdens de les de impact. Het is handig om mezelf te blijven uitdagen alles zelf te proberen en bij uiterste nood dan AI te gebruiken of op een andere manier als hulp middel te gebruiken. 
+**Belangrijke les:** AI is nuttig, maar het is belangrijk om zelf de code te begrijpen en eerst zelfstandig oplossingen te zoeken.
 
 <img src="https://github.com/user-attachments/assets/c857071b-822c-43ea-b368-0673a8127c25" width="400" height="300"/>
 
 **Zoekfunctie**
 
-Omdat ik het anders wilde aanpakken en niet te snel gebruik wil maken van chat-gpt als extra aanvulling van me eigen code heb ik nu als iker niet uit uit kwam een toturial opgezocht. Deze heeft me uiteindelijk geholpen om een werkende zoekbalk te maken. Deze manier werkte beter omdat ik de theorie van de code ook nu begreep. 
+In plaats van direct AI te gebruiken, keek ik een tutorial om een werkende zoekbalk te maken. Dit hielp me om de theorie achter de code beter te begrijpen.
 
 [youtube toturial zoekbalk](https://www.youtube.com/watch?v=TlP5WIxVirU)
 
 
 **Duurzaamheid, filters & sorteren en nieuwe pagina**
 
-Om duurzaamheid na te streven (data te verkleinen) en de webpagina sneller te laten laden zijn heb ik (lazy loading) toegevoegd aan de afbeeldingen met de tag in html en code in de java die we hebben gekregen van onze docent Ivo tijdens de les. De volgende stap hiervoor is de afbeeldingen verkleinen. 
-
-Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast liep dit kwam uiteindelijk doordat de juiste javascript niet onderaan de andere pagina stond. Ook was ik in het begin omdat je met de tag in html alleen in het html tag te zien krijgt maar dit is juist de bedoeling omdat je hem dan ka aanroepen en laat laden met javascript. 
+Om de website efficiënter te maken, heb ik lazy loading voor afbeeldingen met HTML en JavaScript in de website verwerkt. Eerst werkte het niet, maar na aanpassingen aan de scriptvolgorde lukte het wel. De volgende stap is het verkleinen van afbeeldingen.
 
 **voorbeeld van dat de lazy load het nog niet deed het niet deed:**
 
@@ -134,10 +133,13 @@ Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast
 
 <img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400">
 
-Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. En natuurlijk wil ik de web pagina duurzamer maker door afbeeldingen enzovoort te verkleinen. Met het team hebben we goed kunnen overleggen en hebben we inmiddels een goede balans met de front en backend taken. We. helpen elkaar waar dat kan en nodig is. 
-
-
 **feedback uit week 6 die ik meeneem**
+
+**Voor week 7:**
+
+De sorteerfunctionaliteit van de archiefpagina afronden en de website optimaliseren door afbeeldingen te verkleinen. Ons team werkt nu efficiënt samen en we helpen elkaar waar nodig!
+
+
 
 
 ## week 7
