@@ -130,9 +130,9 @@ Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast
 
 <img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="200/>
 
-*Javascript code waarmee de afbeeldingen geladen worden:**
+**Javascript code waarmee de afbeeldingen geladen worden:**
 
-<img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400" height="300"/>
+<img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400" height="200/>
 
 
 Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. 
