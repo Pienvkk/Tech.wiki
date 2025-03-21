@@ -134,10 +134,10 @@ Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast
 
 <img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400">
 
+Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. En natuurlijk wil ik de web pagina duurzamer maker door afbeeldingen enzovoort te verkleinen. Met het team hebben we goed kunnen overleggen en hebben we inmiddels een goede balans met de front en backend taken. We. helpen elkaar waar dat kan en nodig is. 
 
-Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. 
 
-
+**feedback uit week 6 die ik meeneem**
 
 
 ## week 7
