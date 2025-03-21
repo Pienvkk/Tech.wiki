@@ -107,7 +107,9 @@ Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support 
 
 **Quizfunctie**
 
-Deze week was de uitdaging voor mij op de website: De quiz vragen genereren en de (zoek, filter en sorteer) functie uitwerken op de archief pagina. In het begin van de week wilde dit niet lukken, ik had een stuk gecompliceerd stuk code in mijn project gezet maar merkte dat ik het zelf niet zo goed begreep. Dit hebben we weg gehaald en versimpeld. Uiteindelijk was de oplossing een eenvoudige duidelijke aanvraag van de data in het EJS bestand. Mijn docent Sonja had me de tip gegeven me nog is te verdiepen in het EJS materiaal en te beginnen met iets simpels, dit was een handige tip!
+Deze week was de uitdaging voor mij op de website: De quiz vragen genereren en de (zoek, filter en sorteer) functie uitwerken op de archief pagina. In het begin van de week wilde dit niet lukken, ik had een stuk gecompliceerd stuk code in mijn project gezet met behulp van AI. maar merkte dat ik het zelf niet zo goed begreep. Dit hebben we weg gehaald en versimpeld. Uiteindelijk was de oplossing een eenvoudige duidelijke aanvraag van de data in het EJS bestand. Mijn docent Sonja had me de tip gegeven me nog is te verdiepen in het EJS materiaal en te beginnen met iets simpels, dit was een handige tip! 
+
+We hebben het gehad over AI zelf tijdens de les de impact. Het is handig om mezelf te blijven uitdagen alles zelf te proberen en bij uiterste nood dan AI te gebruiken of op een andere manier als hulp middel te gebruiken. 
 
 <img src="https://github.com/user-attachments/assets/c857071b-822c-43ea-b368-0673a8127c25" width="400" height="300"/>
 
@@ -126,11 +128,11 @@ Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast
 
 **voorbeeld van dat de lazy load het nog niet deed het niet deed:**
 
-<img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="300"/>
+<img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="200/>
 
 *Javascript code waarmee de afbeeldingen geladen worden:**
 
-<img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="300"/>
+<img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400" height="300"/>
 
 
 Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. 
