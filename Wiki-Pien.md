@@ -132,7 +132,7 @@ Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast
 
 **Javascript code waarmee de afbeeldingen geladen worden:**
 
-<img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400" height="200/>
+![](https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823)
 
 
 Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. 
