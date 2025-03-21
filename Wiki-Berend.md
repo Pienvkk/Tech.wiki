@@ -62,3 +62,27 @@ Deze week ben ik vooral bezig geweest met de 'archief-pagina'. Hierop willen wij
 * Georganiseerd ontwerpen
 * Professioneel ontwerpen
 * Vakkundig ontwerpen
+
+## Week 5
+Deze week was qua theorie vooral herhaling met een paar nieuwe onderwerpen. De herhaling ging met name over code-onderwerpen uit vorige vakken als keyframe animaties en responsive design met vh, vw, % en rem + media queries. De nieuwe onderwerpen waren geen verplichtte dingen, maar wel handige optionale functionaliteiten als drag & drop, multer voor afbeeldingen opslaan, sessions (maar die hadden we al een tijdje geimplementeerd) en handige libraries als swiper voor carousellen.
+
+Ik ben deze week vooral verder gegaan met de archiefpagina. In de database die wij gekozen hebben stond niet alle benodigde informatie om dit overzichtelijk weer te kunnen geven, dus heb ik mij bezig gehouden met het geod zetten hiervan. Toen dit eenmaal een beetje oke was heb ik het op de pagina weten te krijgen. Het enige wat nog gedaan moet worden is het laten weergeven van de arrays met de volledige leaderboards van coureurs en constructors bij ieder seizoen. Verder ben ik begonnen met de profiel-pagina, maar hier heb ik nog niet al te veel mee gedaan. 
+
+Waar ik het meeste tijd aan heb besteed deze week was het netter maken van onze bestaande code en het begrijpen van stukjes code die ik nog niet helemaal doorhad. Voorheen hadden we bijvoorbeeld voor iedere pagina meerdere routes in de server.js waardoor pagina's ook meerdere keren gerenderd werden. Ook hadden we bijvoorbeeld dat in iedere functie voor iedere pagina telkens opnieuw constantes aangemaakt werden voor het koppelen van de gebruikers. Dit soort dingen zijn nu allemaal een stuk efficienter gemaakt door het aanmaken van globale functies. 
+
+### Competenties:
+* Oriënteren en begrijpen
+* Conceptualiseren & verbeelden
+* Prototypen
+* Evalueren
+* Samen ontwerpen
+* Georganiseerd ontwerpen
+* Professioneel ontwerpen
+* Vakkundig ontwerpen
+
+## Week 6
+Deze week hebben we een gesprek gehad over het gebruiken van AI voor coderen, en dat het allemaal nog erg onduidelijk is hoe we daarmee om moeten / mogen gaan. Mijn eigen conclusie hieruit was dat je best AI mag gebruiken, maar niet om code voor je te laten schrijven en dat vervolgens 1 op 1 kopieren. Ik vind het zelf fijn om te gebruiken wanneer ik niet weet hoe ik zou moeten beginnen, of als ik ergens op vastloop, zodat AI me dan uit kan leggen hoe het precies werkt en hoe ik het zelf toe zou kunnen passen. 
+
+Verder hebben we het een beetje over performance gehad. Dus hoe je je website zo efficient mogelijk kan laten draaien. Het antwoord hierop is gewoon door alles zo klein mogelijk te houden. Dus geen overbodig grote afbeeldingen, code comprimeren, etc.
+
+Ik ben deze week vooral met de quiz-pagina bezig geweest. Eerst met het in beeld krijgen van de quiz-vragen die in de database stonden en vervolgens direct met de uitbreiding op de quiz-functie. Hiervoor heb ik wat aanpassingen gemaakt in de user-database en de user-preferences pagina zodat uiteindelijk vragen gegenereerd kunnen gaan worden op basis van deze voorkeuren.  
