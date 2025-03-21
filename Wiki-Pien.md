@@ -118,6 +118,25 @@ Omdat ik het anders wilde aanpakken en niet te snel gebruik wil maken van chat-g
 [youtube toturial zoekbalk](https://www.youtube.com/watch?v=TlP5WIxVirU)
 
 
+**Duurzaamheid, filters & sorteren en nieuwe pagina**
+
+Om duurzaamheid na te streven (data te verkleinen) en de webpagina sneller te laten laden zijn heb ik (lazy loading) toegevoegd aan de afbeeldingen met de tag in html en code in de java die we hebben gekregen van onze docent Ivo tijdens de les. De volgende stap hiervoor is de afbeeldingen verkleinen. 
+
+Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast liep dit kwam uiteindelijk doordat de juiste javascript niet onderaan de andere pagina stond. Ook was ik in het begin omdat je met de tag in html alleen in het html tag te zien krijgt maar dit is juist de bedoeling omdat je hem dan ka aanroepen en laat laden met javascript. 
+
+**voorbeeld van dat de lazy load het nog niet deed het niet deed:**
+
+<img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="300"/>
+
+*Javascript code waarmee de afbeeldingen geladen worden:**
+
+<img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="300"/>
+
+
+Voor volgende week wil ik de sorteer mogelijkheden van de archief pagina afmaken dus het alfabetisch en chronologisch laden. 
+
+
+
 
 ## week 7
 
