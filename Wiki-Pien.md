@@ -128,7 +128,7 @@ Bij het logo wilde de lazy loading het op de pagina's niet doen waardoor ik vast
 
 **voorbeeld van dat de lazy load het nog niet deed het niet deed:**
 
-<img src="https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6" width="400" height="200/>
+![](https://github.com/user-attachments/assets/1a3fffc3-e981-40f4-889f-7a928238c0e6)
 
 **Javascript code waarmee de afbeeldingen geladen worden:**
 
