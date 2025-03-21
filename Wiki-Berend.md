@@ -86,3 +86,13 @@ Deze week hebben we een gesprek gehad over het gebruiken van AI voor coderen, en
 Verder hebben we het een beetje over performance gehad. Dus hoe je je website zo efficient mogelijk kan laten draaien. Het antwoord hierop is gewoon door alles zo klein mogelijk te houden. Dus geen overbodig grote afbeeldingen, code comprimeren, etc.
 
 Ik ben deze week vooral met de quiz-pagina bezig geweest. Eerst met het in beeld krijgen van de quiz-vragen die in de database stonden en vervolgens direct met de uitbreiding op de quiz-functie. Hiervoor heb ik wat aanpassingen gemaakt in de user-database en de user-preferences pagina zodat uiteindelijk vragen gegenereerd kunnen gaan worden op basis van deze voorkeuren.  
+
+### Competenties:
+* Oriënteren en begrijpen
+* Conceptualiseren & verbeelden
+* Prototypen
+* Evalueren
+* Samen ontwerpen
+* Georganiseerd ontwerpen
+* Professioneel ontwerpen
+* Vakkundig ontwerpen
