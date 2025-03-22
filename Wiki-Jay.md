@@ -26,10 +26,16 @@ Deze week hebben we tijdens de eerste les van de week teams gevormd, ik kon hela
 
 Tijdens onze 2e, en laatste les van de week, zijn we aan de slag gegaan met het bedenken van onze afspraken, Ik heb deze in een Wiki gezet, en worden waarschijnlijk wekelijks aangevuld. Daarnaast heb ik samen met Pien in Figma gewerkt om ons idee van de website nog duidelijker te krijgen. Ook ben ik nog begonnen met het maken van een stijlblad zodat onze stijl voor ieder teamlid duidelijk is en dat we deze voor de hele website kunnen toepassen. 
 
-### schetsen hieronder
 
 
 ## week 4
 Tijdens de eerste les van de week zijn we voornamelijk bezig geweest het werken aan onze code, ik ben samen met Pien op het front-end gedeelte gaan focussen en we hebben de quiz pagina gemaakt met 5 vragen. We hebben tijdelijk 5 vragen op de pagina gezet, zodat we later aan de slag kunnen om meer backend eraan toe te voegen, we willen een database maken voor de vragen zodat we deze kunnen genereren met behulp van ai, zodat er voor iedereen een quiz gegenereerd kan worden.  
 
 tijdens de 2e les van de week hebben we ons vooral gericht op het aanmaken van een database van de quiz vragen, samen met Pien hebben we op MongoDB een database aangemaakt met wat vragen, en daarna zijn we druk bezig geweest met het connecten van de database met onze server.js. we zijn vooral aan het kijken hoe we dit kunnen bereiken en hoe dit het beste kunnen doen. Tijdens deze les hebben we ook uitleg gehad over security en Linters. 
+
+## week 5
+Deze week hebben we uitleg gehad over swiper, tijdens de eerste les heb ik de les opdracht geprobeerd te maken, maar ik snapte het in eerste instantie nog niet helemaal goed. Ik heb op de website van swiper gekeken en daar naar de verschillende variaties gekeken, en naar de code en hoe die in elkaar zaten. Tijdens deze les ben ik ook vooral bezig geweest met het maken van de kaartjes voor de carousel op onze homepage. 
+
+tijdens de 2e les van deze week heb ik me gericht op het maken van de carousel in onze code, dit duurde wel even omdat ik het niet helemaal begreep, maar na veel opzoeken is het uit eindelijk gelukt, en heb ik de code een klein beetje aangepast naar het idee wat we hadden. 
+
+## week 6
