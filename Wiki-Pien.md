@@ -135,13 +135,9 @@ Om de website efficiënter te maken, heb ik lazy loading voor afbeeldingen met H
 
 **feedback uit week 6 die ik meeneem**
 
-Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is efficiënter en rade onze docent aan. Hiermee ben ik gaan experimenteren.  Met de list.js website en een extra check  op het laatst van chat.gpt heb ik het geprobeerd op te lossen. Hier kwam ik desanks niet uit. De volgende stap is aan mijn teamgenoten vragen of me docent. Verder heb ik de opmaak van de archief en help pagina veranderd.
-
-<img width="500" alt="6B8E1B68-DCCE-41F8-A1D1-04A08CF40868" src="https://github.com/user-attachments/assets/18816fce-9eb2-4074-bd0e-f0c512eddcde" />
+Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is efficiënter en rade onze docent aan.
 
 [listjs](https://listjs.com/docs/search-sort/)
-
-[w3 schools tip (les opdracht)](https://www.w3schools.com/jsref/jsref_sort.asp)
 
 **Voor week 7:**
 
@@ -149,10 +145,19 @@ De sorteerfunctionaliteit van de archiefpagina afronden en de website optimalise
 
 
 
-
 ## week 7
 
-Deze
+Hiermee ben ik gaan experimenteren. Met de list.js website en een extra check  op het laatst van chat.gpt heb ik het geprobeerd op te lossen. Hier kwam ik desondanks niet uit. De volgende stap is aan mijn teamgenoten vragen of me docent. Verder heb ik de opmaak van de archief en help pagina veranderd.
+
+<img width="500" alt="6B8E1B68-DCCE-41F8-A1D1-04A08CF40868" src="https://github.com/user-attachments/assets/18816fce-9eb2-4074-bd0e-f0c512eddcde" />
+
+Op het internet vond ik deze voorbeelden en ben ik dus achter gekomen dat het slim is om nog is naar de lesopdrachten te kijken die ik heb gemaakt.
+
+[w3 schools tip (les opdracht)](https://www.w3schools.com/jsref/jsref_sort.asp)
+
+
+
+
 
 Ontwerpen
 Code
