@@ -47,4 +47,5 @@ tijdens de 2e les van deze week heb ik me gericht op het maken van de carousel i
 
 ![image](https://github.com/user-attachments/assets/f08b499a-96c8-4eb7-a004-2c35d55e229f)
 
+Deze week ben ik opnieuw bezig geweest met de stijling van de friends pagina, de code die ik voorgaande week had geschreven was helaas weg dus ik heb het even opnieuw gedaan. Ik heb ook meteen de filters gestijld. daarnaast heb ik ook met Pien allerlei dingen geprobeerd om met List.js en werkende sorteer functie te maken. Het was nog meer ingewikkeld dan ik orgineel had verwacht. 
 
