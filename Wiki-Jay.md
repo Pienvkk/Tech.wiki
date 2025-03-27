@@ -39,3 +39,6 @@ Deze week hebben we uitleg gehad over swiper, tijdens de eerste les heb ik de le
 tijdens de 2e les van deze week heb ik me gericht op het maken van de carousel in onze code, dit duurde wel even omdat ik het niet helemaal begreep, maar na veel opzoeken is het uit eindelijk gelukt, en heb ik de code een klein beetje aangepast naar het idee wat we hadden. 
 
 ## week 6
+
+## week 7
+![image](https://github.com/user-attachments/assets/758855e4-768c-43fc-91fc-dabe9d7026d9)
