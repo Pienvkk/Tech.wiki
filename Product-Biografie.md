@@ -14,10 +14,31 @@ Samen ben je verantwoordelijk voor het geheel.
 
 ### Fase 1: Gebruikersonderzoek
 
+Interview 1 - Jip 19 jaar oud - De Casual Fan
 
+**1.⁠ ⁠Wat spreekt je het meeste aan in een Formule 1-community?**
+De gezelligheid en de vibe van andere fans. Het is leuk om met mensen te praten over de laatste race of geruchten.
 
+**2.⁠ ⁠Wat zijn voor jou de belangrijkste functies van een Formule 1-website?**
+Nieuws, race-informatie en af en toe wat leuke achtergrondverhalen over de coureurs.
 
+**3.⁠ ⁠Hoe zou je de ideale manier beschrijven om met andere Formule 1-fans te communiceren?**
+Gewoon lekker via social media, reacties op posts of via een simpele chat. Het moet makkelijk zijn!
 
+**4.⁠ ⁠Welke specifieke voorkeuren zou je willen instellen in je profiel?**
+Misschien gewoon mijn favoriete team en coureur, en de races die ik niet wil missen.
+
+**5.⁠ ⁠Wat is voor jou de belangrijkste reden om een Formule 1-fan te volgen?**
+Ik volg vooral voor de spanning van de races en de rivaliteit tussen de coureurs.
+
+**6.⁠ ⁠Hoe zie je de interactie met andere gebruikers?**
+Meestal gewoon leuke gesprekken, soms wat felle discussies, maar alles is altijd goed bedoeld.
+
+**7.⁠ ⁠Hoe aantrekkelijk zou je het vinden om een Formule 1-quiz te spelen tegen andere fans?**
+Zeker leuk! Vooral als het lekker kort en makkelijk is.
+
+**8.⁠ ⁠Zou je het leuk vinden om jouw quiz-resultaten te vergelijken met anderen op een leaderboard?**
+Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte van andere fans.
 
 
 ### Technische eisen:
