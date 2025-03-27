@@ -14,7 +14,7 @@ Samen ben je verantwoordelijk voor het geheel.
 
 ### Fase 1: Gebruikersonderzoek
 
-Interview 1 - Jip 19 jaar oud - De Casual Fan
+_**Interview 1 - Jip 19 jaar oud - De Casual Fan**_
 
 **1.⁠ ⁠Wat spreekt je het meeste aan in een Formule 1-community?**
 De gezelligheid en de vibe van andere fans. Het is leuk om met mensen te praten over de laatste race of geruchten.
