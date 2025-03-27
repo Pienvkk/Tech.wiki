@@ -40,6 +40,9 @@ Zeker leuk! Vooral als het lekker kort en makkelijk is.
 **8.⁠ ⁠Zou je het leuk vinden om jouw quiz-resultaten te vergelijken met anderen op een leaderboard?**
 Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte van andere fans.
 
+**persona**
+! width:500 [image](https://github.com/user-attachments/assets/934c1328-e11b-4d16-85ab-db8d6ac1026b)
+
 
 ### Technische eisen:
 * Frontend: HTML, CSS, JavaScript
