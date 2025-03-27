@@ -12,6 +12,14 @@ Samen ben je verantwoordelijk voor het geheel.
 * Gebruikers moeten aan elkaar gekoppeld kunnen worden
 * Gebruikers moeten content te zien krijgen op basis van hun voorkeuren
 
+### Fase 1: Gebruikersonderzoek
+
+
+
+
+
+
+
 ### Technische eisen:
 * Frontend: HTML, CSS, JavaScript
 * Backend: API (MongoDB database), NodeJS, Express, EJS
