@@ -41,6 +41,7 @@ Zeker leuk! Vooral als het lekker kort en makkelijk is.
 Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte van andere fans.
 
 **persona**
+
 <img src="https://github.com/user-attachments/assets/934c1328-e11b-4d16-85ab-db8d6ac1026b" width="500">
 
 
