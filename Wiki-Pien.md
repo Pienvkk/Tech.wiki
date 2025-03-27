@@ -15,6 +15,11 @@ De eerste week hebben we Javascript herhaald. Hoewel we dit al eerder hadden beh
 
 We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in het begin niet soepel, maar met hulp van klasgenoten lukte het. Markdown voor aantekeningen bleek handig dankzij GitHub. Mijn focus voor week 2: _opletten, herhalen en hulp vragen_.
 
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
 
 ## Week 2 recap Oriënteren en begrijpen
 
@@ -35,6 +40,13 @@ De opdrachten sloten goed aan op week 3. We bouwden een inlogformulier en koppel
 [The code train (javascript en node.js)](https://youtu.be/wxbQP1LMZsw?si=2max_MXBhOUmxlFj)
 
 Deze video's vind ik fijn hij is duidelijk en maakt het voor mij net wat logischer. 
+
+
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
 
 ## Week 3 recap Oriënteren en begrijpen
 
@@ -69,6 +81,12 @@ Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
 
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
+
 ## Week 4 recap Verbeelden en conceptualiseren
 
 Deze week werkten we met list.js voor filteren en sorteren in de frontend. De oefenopdracht was lastig, maar met hulp van klasgenoten is het gelukt. We leerden ook over security en het beveiligen van gebruikersdata, vooral het belang van HTTPS en het vermijden van onnodige informatie in de backend en frontend. De volgende websites hebben we gebruikt om een opzet proberen te zoeken: MDN en MONGODB Helaas konden we hier niet veel nuttige informatie vinden op dit vlak dus zijn we chat-gpt gaan vragen om hulp. Ook dit was een behoorlijke uitdaging. 
@@ -97,11 +115,25 @@ Docent Sonja hielp ons het probleem met de server op te lossen: dubbele oproepen
 
 Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functie waarbij de goede vragen ook reageren in een functie die bijvoorbeeld een xp balk laten vullen of punten geven. 
 
+
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
+
 ## week 5 Prototypen en uitwerken
 
 Deze week heb ik verder gewerkt aan de quizpagina. De database heb ik geprobeerd te koppelen aan de quizpagina. Eerst wilde de pagina helemaal niet meer laden maar later is de pagina wel gaan laden. De vragen worden nog niet gegenereerd. Hier ga ik nog feedback op vragen om hopelijk dit wel werkend te krijgen. Hieronder staan een paar voorbeelden van code waar ik tegenaan ben gelopen en wat ik op dit moment heb. 
 
 Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina. De vragen laden wel in de console met deze code maar verder merk ik dat ik her erg gecompliceerd vind en an het zoeken ben naar de juiste oplossing. 
+
+
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
 
 
 ## week 6 prototype en uitwerken 
@@ -139,6 +171,13 @@ Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is
 
 [listjs](https://listjs.com/docs/search-sort/)
 
+
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
+
 **Voor week 7:**
 
 De sorteerfunctionaliteit van de archiefpagina afronden en de website optimaliseren door afbeeldingen te verkleinen. Ons team werkt nu efficiënt samen en we helpen elkaar waar nodig !
@@ -157,6 +196,11 @@ Op het internet vond ik deze voorbeelden en ben ik dus achter gekomen dat het sl
 
 
 
+### competenties 
+
+**Oriënteren en begrijpen:**
+
+(opdracht)
 
 
 Ontwerpen
