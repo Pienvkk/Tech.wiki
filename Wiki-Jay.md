@@ -45,3 +45,6 @@ tijdens de 2e les van deze week heb ik me gericht op het maken van de carousel i
 
 ![image](https://github.com/user-attachments/assets/c53e70ca-84be-4062-971d-8ace73dc6e99)
 
+![image](https://github.com/user-attachments/assets/f08b499a-96c8-4eb7-a004-2c35d55e229f)
+
+
