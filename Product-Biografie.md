@@ -135,3 +135,6 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 
 * Reuben: Inloggen, voorkeuren instellen, community posts
 * Berend: Inloggen, account aanmaken, data archief
+
+
+## fase 4 Prototypen en uitwerken
