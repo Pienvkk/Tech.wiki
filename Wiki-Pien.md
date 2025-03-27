@@ -195,6 +195,11 @@ Op het internet vond ik deze voorbeelden en ben ik dus achter gekomen dat het sl
 [w3 schools tip (les opdracht)](https://www.w3schools.com/jsref/jsref_sort.asp)
 
 
+2de les:
+- verder gewerkt aan list.js wilde niet werken
+- Linkje onderaan html
+- check op installatie
+- value?
 
 ### competenties 
 
