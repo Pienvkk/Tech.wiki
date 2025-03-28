@@ -40,6 +40,11 @@ Wij zijn begonnen met het bedenken van een aantal ideeen waarvan wij dachten dat
 
 * Conceptualiseren & verbeelden:
 Toen we eenmaal een duidelijk beeld hadden van wat voor site wij wilden gaan maken zijn we na gaan denken over de look & feel en hebben we wat schetsen en vervolgens ook wireframes en designs richting de hi-fi gemaakt. 
+
+* Samen ontwerpen
+* Georganiseerd ontwerpen
+* Professioneel ontwerpen
+* Vakkundig ontwerpen
     
 
 ## Week 4
@@ -50,10 +55,8 @@ De tweede les bevatte niet al te veel theorie. Er was een korte uitleg over secu
 Deze week ben ik vooral bezig geweest met de 'archief-pagina'. Hierop willen wij de belangrijkste informatie van vier categorieën (coureurs, teams, circuits en kampioenschappen) beschikbaar stellen voor gebruikers en hun hierin laten zoeken, filteren en sorteren. Dus de relevante data vanuit de database oproepen en netjes in een lijst op de webpagina tonen. Dit is gelukt.
 
 ### Competenties:
-* Oriënteren en begrijpen
-* Conceptualiseren & verbeelden
 * Prototypen
-* Evalueren
+
 * Samen ontwerpen
 * Georganiseerd ontwerpen
 * Professioneel ontwerpen
@@ -67,10 +70,9 @@ Ik ben deze week vooral verder gegaan met de archiefpagina. In de database die w
 Waar ik het meeste tijd aan heb besteed deze week was het netter maken van onze bestaande code en het begrijpen van stukjes code die ik nog niet helemaal doorhad. Voorheen hadden we bijvoorbeeld voor iedere pagina meerdere routes in de server.js waardoor pagina's ook meerdere keren gerenderd werden. Ook hadden we bijvoorbeeld dat in iedere functie voor iedere pagina telkens opnieuw constantes aangemaakt werden voor het koppelen van de gebruikers. Dit soort dingen zijn nu allemaal een stuk efficienter gemaakt door het aanmaken van globale functies. 
 
 ### Competenties:
-* Oriënteren en begrijpen
-* Conceptualiseren & verbeelden
 * Prototypen
 * Evalueren
+
 * Samen ontwerpen
 * Georganiseerd ontwerpen
 * Professioneel ontwerpen
@@ -84,10 +86,9 @@ Verder hebben we het een beetje over performance gehad. Dus hoe je je website zo
 Ik ben deze week vooral met de quiz-pagina bezig geweest.  Wij waren van plan eerst een zeer simpele versie van de quiz te maken om later op uit te breiden. Hier is Pien mee begonnen en hier ben ik uiteindelijk mee gaan helpen. Dit hebben we toen samen aan de praat gekregen. Hierna ben ik begonnen met de uitbreiding op de quiz-functie. Hiervoor heb ik wat aanpassingen gemaakt in de user-database en de user-preferences pagina zodat uiteindelijk vragen gegenereerd kunnen gaan worden op basis van deze voorkeuren.  
 
 ### Competenties:
-* Oriënteren en begrijpen
-* Conceptualiseren & verbeelden
 * Prototypen
 * Evalueren
+
 * Samen ontwerpen
 * Georganiseerd ontwerpen
 * Professioneel ontwerpen
@@ -105,10 +106,9 @@ In de les is nog uitleg gegeven over het finaliseren van het project en het aanp
 Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz-pagina. 
 
 ### Competenties:
-* Oriënteren en begrijpen
-* Conceptualiseren & verbeelden
 * Prototypen
 * Evalueren
+
 * Samen ontwerpen
 * Georganiseerd ontwerpen
 * Professioneel ontwerpen
