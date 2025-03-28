@@ -35,16 +35,12 @@ Het aanmaken van een gezamenlijke repository is ook best goed verlopen. Uitvogel
 Deze week ben ik voor het eerst een beetje begonnen met echt backend coderen. Ik vind het voor nu best ingewikkeld, dat komt vooral omdat ik nog niet echt weet wat alles doet en wat allemaal mogelijk is, maar vooral ook leuk! Het aanmaken van de server en het installeren van alle nodige dingen voor de gezamenlijke website in PowerShell verliep erg soepel. Vanaf hier zijn we in de tweede les verder gegaan. Nadat Reuben de database had aangemaakt hebben we in de les samen het inloggen aan de praat weten te krijgen. Later heb ik ook toe kunnen voegen dat je via de website een account aan kan maken en dat die dan ook automatisch in de database terecht komt. Dit is uiteraard allemaal terug te zien in de commit-geschiedenis.
 
 ### Competenties:
-* Oriënteren en begrijpen
-* Conceptualiseren & verbeelden
-* Prototypen
-* Evalueren
-* Samen ontwerpen
-* Georganiseerd ontwerpen
-* Professioneel ontwerpen
-* Vakkundig ontwerpen
+* Oriënteren en begrijpen:
+Wij zijn begonnen met het bedenken van een aantal ideeen waarvan wij dachten dat het leuke projecten zouden kunnen worden. Uiteindelijk zijn we belandt op een F1 fan/quiz website. Wij denken dat hierbij genoeg front- & backend komt kijken om onze tijd met dit project nuttig en uitdagend te vullen. Om goed na te denken over wat voor functies we allemaal op de site willen hebben we heel wat job stories gemaakt en vanuit hier nagedacht over de belangrijkste aspecten.
 
-
+* Conceptualiseren & verbeelden:
+Toen we eenmaal een duidelijk beeld hadden van wat voor site wij wilden gaan maken zijn we na gaan denken over de look & feel en hebben we wat schetsen en vervolgens ook wireframes en designs richting de hi-fi gemaakt. 
+    
 
 ## Week 4
 Deze week ging de eerste les over het organiseren van lijsten door middel van list.js. Hierbij kwam een uitleg die goed te volgen was, gevolgd door vier oefenopdrachten. Deze gingen over layouts aanpassen, filteren, zoeken en sorteren. Dit heb ik in een eerder project al wel een klein beetje toegepast dus ging het gelukkig niet al te lastig, dat gezegd hebbende heb ik wel een half uur lopen zoeken naar een overbodige punt (.) wat een beetje tegenviel. In ons groepje gaat het frontend duo zich vooral bezig houden met het zoek / filter / sorteer aspect van de pagina's waarop dat nodig gaat zijn, maar alsnog is het handig om te weten, ook om een beetje te helpen als dat nodig gaat zijn.
@@ -104,7 +100,9 @@ Deze week was geen theorie. Aan het begin van de week heb ik mee bezig gehouden 
 <img src="https://github.com/user-attachments/assets/666e39c0-6ddc-4f21-b8eb-39cd4c0a261d" width="400">
 <img src="https://github.com/user-attachments/assets/d89fc16f-b640-46f1-9667-7cbbd532902b" width="400">
 
-Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz-pagina. Maar vooral het denkwerk, het coderen was ik deze week nog niet echt aan toegekomen op wat kleine 'voorbereidende' dingetjes na.
+In de les is nog uitleg gegeven over het finaliseren van het project en het aanpakken van de evaluatie. Het prototype moet als zip, de productbiografie als pdf of ook gewoon als tekstbestandje in een zip. Verder moeten ieder teamlid een reflectieverslag schrijven en inleveren waaruit blijkt wat dat teamlid voor werkzaamheden heeft uitgevoerd gezien vanuit de CMD-competenties.
+
+Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz-pagina. 
 
 ### Competenties:
 * Oriënteren en begrijpen
@@ -117,7 +115,3 @@ Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz
 * Vakkundig ontwerpen
 
 ## Week 8
-
-In de les is uitleg gegeven over het finaliseren van het project en het aanpakken van de evaluatie. Het prototype moet als zip, de productbiografie als pdf of ook gewoon als tekstbestandje in een zip. Verder moeten ieder teamlid een reflectieverslag schrijven en inleveren waaruit blijkt wat dat teamlid voor werkzaamheden heeft uitgevoerd gezien vanuit de CMD-competenties.
-
-Zelf ben ik deze week verder gegaan met het de grote quiz-missie.
