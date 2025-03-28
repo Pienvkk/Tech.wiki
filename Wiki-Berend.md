@@ -85,7 +85,7 @@ Deze week hebben we een gesprek gehad over het gebruiken van AI voor coderen, en
 
 Verder hebben we het een beetje over performance gehad. Dus hoe je je website zo efficient mogelijk kan laten draaien. Het antwoord hierop is gewoon door alles zo klein mogelijk te houden. Dus geen overbodig grote afbeeldingen, code comprimeren, etc.
 
-Ik ben deze week vooral met de quiz-pagina bezig geweest. Eerst met het in beeld krijgen van de quiz-vragen die in de database stonden en vervolgens direct met de uitbreiding op de quiz-functie. Hiervoor heb ik wat aanpassingen gemaakt in de user-database en de user-preferences pagina zodat uiteindelijk vragen gegenereerd kunnen gaan worden op basis van deze voorkeuren.  
+Ik ben deze week vooral met de quiz-pagina bezig geweest.  Wij waren van plan eerst een zeer simpele versie van de quiz te maken om later op uit te breiden. Hier is Pien mee begonnen en hier ben ik uiteindelijk mee gaan helpen. Dit hebben we toen samen aan de praat gekregen. Hierna ben ik begonnen met de uitbreiding op de quiz-functie. Hiervoor heb ik wat aanpassingen gemaakt in de user-database en de user-preferences pagina zodat uiteindelijk vragen gegenereerd kunnen gaan worden op basis van deze voorkeuren.  
 
 ### Competenties:
 * Oriënteren en begrijpen
@@ -96,3 +96,30 @@ Ik ben deze week vooral met de quiz-pagina bezig geweest. Eerst met het in beeld
 * Georganiseerd ontwerpen
 * Professioneel ontwerpen
 * Vakkundig ontwerpen
+
+## Week 7
+
+Deze week was geen theorie. Aan het begin van de week heb ik mee bezig gehouden met het opnieuw coderen van de archief-pagina. Origineel had ik dit samen met ChatGPT gemaakt op een manier die ik zelf niet helemaal 100% begreep. Na wat overleg heb ik toen besloten het opnieuw te doen op een logischere manier, zonder gebruik van AI. Hier heb ik in de les met Sonja over nagedacht. De uitdaging zat hem in het verzamelen van data uit vier verschillende collecties naar een webpagina. Dit is uiteindelijk gelukt door een lege array te vullen met data van een collectie. Uit welke collectie die data dan wordt gehaald wordt bepaald door een if-else statement die kijkt naar de url. De url veranderd op basis van welke categorie de gebruiker selecteerd op de archief-pagina.
+
+
+![Archief-ejs](https://github.com/user-attachments/assets/d89fc16f-b640-46f1-9667-7cbbd532902b)
+![Archief-server](https://github.com/user-attachments/assets/666e39c0-6ddc-4f21-b8eb-39cd4c0a261d)
+
+<img src="https://github.com/user-attachments/assets/d89fc16f-b640-46f1-9667-7cbbd532902b" width="400">
+
+
+### Competenties:
+* Oriënteren en begrijpen
+* Conceptualiseren & verbeelden
+* Prototypen
+* Evalueren
+* Samen ontwerpen
+* Georganiseerd ontwerpen
+* Professioneel ontwerpen
+* Vakkundig ontwerpen
+
+## Week 8
+
+In de les is uitleg gegeven over het finaliseren van het project en het aanpakken van de evaluatie. Het prototype moet als zip, de productbiografie als pdf of ook gewoon als tekstbestandje in een zip. Verder moeten ieder teamlid een reflectieverslag schrijven en inleveren waaruit blijkt wat dat teamlid voor werkzaamheden heeft uitgevoerd gezien vanuit de CMD-competenties.
+
+Zelf ben ik deze week verder gegaan met het de grote quiz-missie.
