@@ -15,7 +15,7 @@ De eerste week hebben we Javascript herhaald. Hoewel we dit al eerder hadden beh
 
 We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in het begin niet soepel, maar met hulp van klasgenoten lukte het. Markdown voor aantekeningen bleek handig dankzij GitHub. Mijn focus voor week 2: _opletten, herhalen en hulp vragen_.
 
-### competenties 
+## competenties 
 
 ### Oriënteren en begrijpen & samenwerken
 
@@ -43,7 +43,7 @@ De opdrachten sloten goed aan op week 3. We bouwden een inlogformulier en koppel
 [The code train (javascript en node.js)](https://youtu.be/wxbQP1LMZsw?si=2max_MXBhOUmxlFj)
 
 
-### competenties 
+## competenties 
 
 ### Oriënteren en begrijpen:
 
@@ -86,9 +86,9 @@ Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
 
-### competenties  
+## competenties  
 
-Conceptualiseren & Verbeelden en Oriënteren en begrijpen
+### Conceptualiseren & Verbeelden en Oriënteren en begrijpen
 
 **Conceptontwikkeling:** we hebben een concept bedacht, Job stories gemaakt en uitgewerkt voor de F1 Battle.
 
