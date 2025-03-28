@@ -39,6 +39,7 @@ Deze week hebben we uitleg gehad over swiper, tijdens de eerste les heb ik de le
 tijdens de 2e les van deze week heb ik me gericht op het maken van de carousel in onze code, dit duurde wel even omdat ik het niet helemaal begreep, maar na veel opzoeken is het uit eindelijk gelukt, en heb ik de code een klein beetje aangepast naar het idee wat we hadden. 
 
 ## week 6
+deze week ben ik aan de slag geweest met de vrienden pagina. ik heb deze aangemaakt en gestijld met css. ik heb ook naar de carousel gekeken de ik vorige week had gemaakt, tijdens de les heb ik ook met ivo gesproken over het gebruik van swiper. Hij zei dat ik swiper mocht gebruiken op de manier die ik nu heb toegepast, maar dat het ook mogelijk is om een eigen carousel te maken. Ik zit er aan te denken om mezelf uit te dagen en het zelf te proberen evt, met een tutorial of erbij.  Tijdens onze feedback gesprekken hebben we besproken waar iedereen mee bezig is geweest, er was helaas niet genoeg tijd om mijn werk te bespreken. 
 
 ## week 7
 ![image](https://github.com/user-attachments/assets/758855e4-768c-43fc-91fc-dabe9d7026d9)
