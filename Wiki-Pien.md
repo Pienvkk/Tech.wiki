@@ -1,4 +1,4 @@
-# Het _(Meest informatieve)_ Codedagboek van **Pien**
+# De CodeWiki van **Pien**
 
 ## Welkom!
 
