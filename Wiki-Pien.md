@@ -53,7 +53,7 @@ De opdrachten sloten goed aan op week 3. We bouwden een inlogformulier en koppel
 
 
 
-## Week 3 recap (Groepsproject van start)§
+## Week 3 recap (Groepsproject van start)
 
 ### Concept en uitwerking
 
