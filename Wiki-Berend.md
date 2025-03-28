@@ -101,12 +101,10 @@ Ik ben deze week vooral met de quiz-pagina bezig geweest.  Wij waren van plan ee
 
 Deze week was geen theorie. Aan het begin van de week heb ik mee bezig gehouden met het opnieuw coderen van de archief-pagina. Origineel had ik dit samen met ChatGPT gemaakt op een manier die ik zelf niet helemaal 100% begreep. Na wat overleg heb ik toen besloten het opnieuw te doen op een logischere manier, zonder gebruik van AI. Hier heb ik in de les met Sonja over nagedacht. De uitdaging zat hem in het verzamelen van data uit vier verschillende collecties naar een webpagina. Dit is uiteindelijk gelukt door een lege array te vullen met data van een collectie. Uit welke collectie die data dan wordt gehaald wordt bepaald door een if-else statement die kijkt naar de url. De url veranderd op basis van welke categorie de gebruiker selecteerd op de archief-pagina.
 
-
-![Archief-ejs](https://github.com/user-attachments/assets/d89fc16f-b640-46f1-9667-7cbbd532902b)
-![Archief-server](https://github.com/user-attachments/assets/666e39c0-6ddc-4f21-b8eb-39cd4c0a261d)
-
+<img src="https://github.com/user-attachments/assets/666e39c0-6ddc-4f21-b8eb-39cd4c0a261d" width="400">
 <img src="https://github.com/user-attachments/assets/d89fc16f-b640-46f1-9667-7cbbd532902b" width="400">
 
+Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz-pagina. Maar vooral het denkwerk, het coderen was ik deze week nog niet echt aan toegekomen op wat kleine 'voorbereidende' dingetjes na.
 
 ### Competenties:
 * Oriënteren en begrijpen
