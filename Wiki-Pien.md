@@ -15,7 +15,7 @@ De eerste week hebben we Javascript herhaald. Hoewel we dit al eerder hadden beh
 
 We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in het begin niet soepel, maar met hulp van klasgenoten lukte het. Markdown voor aantekeningen bleek handig dankzij GitHub. Mijn focus voor week 2: _opletten, herhalen en hulp vragen_.
 
-## competenties 
+## Competenties 
 
 ### Oriënteren en begrijpen & samenwerken
 
@@ -86,7 +86,7 @@ Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
 
-## competenties  
+## Competenties  
 
 ### Conceptualiseren & Verbeelden en Oriënteren en begrijpen
 
@@ -129,7 +129,7 @@ dubbele oproepen veroorzaakten dat de server meteen begon en eindigde. We verwij
 Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functie waarbij de goede vragen ook reageren in een functie die bijvoorbeeld een xp balk laten vullen of punten geven. 
 
 
-## competenties 
+## Competenties 
 
 ### Prototypen & ontwikkeling 
 
@@ -138,7 +138,7 @@ Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functi
 **Documentatie:** Ik heb alle stappen bijgehouden in de wiki.
 
 
-## week 5 Prototypen en uitwerken
+## Week 5 Prototypen en uitwerken
 
 ## Quizpagina verder ontwikkelen
 
@@ -146,10 +146,9 @@ Deze week heb ik verder gewerkt aan de quizpagina. De database heb ik geprobeerd
 
 Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina. De vragen laden wel in de console met deze code maar verder merk ik dat ik het erg gecompliceerd vind en an het zoeken ben naar de juiste oplossing. Als Tip die ik had gekregen en wil mee blijven nemen is om klein te beginnen. 
 
-## competenties 
+## Competenties 
 
 ### Evalueren
-
 
 **Productfeedback:** Ik heb feedback gevraagd aan docenten en teamgenoten over de quizfunctionaliteit.
 
@@ -157,7 +156,8 @@ Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support 
 
 
 
-## week 6 prototype en uitwerken 
+
+## Week 6 prototype en uitwerken 
 
 **Quizfunctie**
 
@@ -187,14 +187,14 @@ In plaats van direct AI te gebruiken, keek ik een tutorial om een werkende zoekb
 
 <img src="https://github.com/user-attachments/assets/afa9dd39-f210-463d-973b-8a0dfb368823" width="400">
 
-**feedback uit week 6 die ik meeneem**
+**Feedback uit week 6 die ik meeneem**
 
 Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is efficiënter en rade onze docent aan.
 
 [listjs](https://listjs.com/docs/search-sort/)
 
 
-## competenties 
+## Competenties 
 
 ### Samen ontwerpen
 
@@ -205,13 +205,13 @@ Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is
 **Feedback:** Door de feedback over mijn werkwijze & de AI les ben ik nog meer zelf onderzoek gaan doen.
 
 
-**wat ik meeneem naar week 7:**
+**Wat ik meeneem naar week 7:**
 
 De sorteerfunctionaliteit van de archiefpagina afronden en de website optimaliseren door afbeeldingen te verkleinen. Ons team werkt nu efficiënt samen en we helpen elkaar waar nodig !
 
 
 
-## week 7 recap
+## Week 7 recap
 
 ## Experimenteren met list.js
 
@@ -225,7 +225,7 @@ Tijdens de les heb ik een hoop geëxperimenteerd met verschillende websites. Uit
 
 De console die foutmelding geeft over list.js link:
 
-<img width="226" alt="E82A991F-7630-4FB4-BD65-164BAA20A083" src="https://github.com/user-attachments/assets/b0c713a9-2b60-4f6f-9e35-b870bb73a647" />
+<img width="226" alt="E82A991F-7630-4FB4-BD65-164BAA20A083" src="https://github.com/user-attachments/assets/b0c713a9-2b60-4f6f-9e35-b870bb73a647"/>
 
 **Hulpbronnen:**
 
@@ -233,17 +233,18 @@ De console die foutmelding geeft over list.js link:
 * https://listjs.com/docs/search-sort/
 
 
-## competenties 
+## Competenties 
+
 
 ### Georganiseerd ontwerpen & samen ontwerpen
 
 **Verslaglegging:** Ik heb mijn proces goed gedocumenteerd met stappen en feedback.
 
-**Teamwork:** We hebben overlged wat de laatste taken en prioriteiten zijn van de komende week.
+**Teamwork:** We hebben overlegd wat de laatste taken en prioriteiten zijn van de komende week.
 
 ### Vakkundig ontwerpen
 
-**Standaarden:** Ik ben bewust bezig geweest met duurzame webontwikkeling in onze website.
+**Standaarden:** Ik ben bewust bezig geweest met duurzaamheid op onze website.
 
 
 
