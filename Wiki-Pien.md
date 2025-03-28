@@ -211,7 +211,7 @@ De sorteerfunctionaliteit van de archiefpagina afronden en de website optimalise
 
 
 
-## week 7
+## week 7 recap
 
 ## Experimenteren met list.js
 
@@ -227,17 +227,11 @@ De console die foutmelding geeft over list.js link:
 
 <img width="226" alt="E82A991F-7630-4FB4-BD65-164BAA20A083" src="https://github.com/user-attachments/assets/b0c713a9-2b60-4f6f-9e35-b870bb73a647" />
 
-Hulpbronnen:
+**Hulpbronnen:**
 
 * [w3 schools tip (les opdracht)](https://www.w3schools.com/jsref/jsref_sort.asp)
 * https://listjs.com/docs/search-sort/
 
-
-2de les:
-- verder gewerkt aan list.js wilde niet werken
-- Linkje onderaan html
-- check op installatie
-- value?
 
 ## competenties 
 
@@ -250,6 +244,12 @@ Hulpbronnen:
 ### Vakkundig ontwerpen
 
 **Standaarden:** Ik ben bewust bezig geweest met duurzame webontwikkeling in onze website.
+
+
+
+## week 8 recap
+
+
 
 
 
