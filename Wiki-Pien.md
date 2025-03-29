@@ -9,17 +9,19 @@ Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb
 
 ### JavaScript herhalen en oefenen
 
-De eerste week hebben we Javascript herhaald. Hoewel we dit al eerder hadden behandeld, had ik nog veel herhaling nodig. Door oefenopdrachten en doorzettingsvermogen begon ik het beter te begrijpen. Daarom heb ik een cheat sheet gemaakt en thuis extra oefeningen afgerond.
+We hebben JavaScript herhaald. Hoewel we dit al eerder hadden behandeld, had ik extra herhaling nodig. Door oefenopdrachten en doorzettingsvermogen begon ik het beter te begrijpen. Daarom heb ik een cheat sheet gemaakt en thuis extra oefeningen afgerond.
 
 ### GitHub en Markdown
 
-We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in het begin niet soepel, maar met hulp van klasgenoten lukte het. Markdown voor aantekeningen bleek handig dankzij GitHub. Mijn focus voor week 2: _opletten, herhalen en hulp vragen_.
+We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in het begin niet soepel, maar door hulp te vragen aan klasgenoten lukte het. Markdown voor aantekeningen bleek handig dankzij GitHub.
+
+**Focus voor week 2:** opletten, herhalen en hulp vragen.
 
 ## Competenties 
 
 ### Oriënteren en begrijpen & samenwerken
 
-**samenwerking:** Ik heb onderzocht hoe GitHub en Markdown helpen bij het efficiënt organiseren van code en samenwerking binnen een team.
+**samenwerking:** Onderzoek gedaan naar hoe GitHub en Markdown helpen bij samenwerking.
 
 **Herhaling:** Ik heb de basis van JavaScript opnieuw herhaald en verbeterd met oefenopdrachten.
 
@@ -28,32 +30,31 @@ We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in
 
 ### Verdieping in theorie en Node.js  
 
-Deze week herhaalden we formulieren, Node.js en .ejs templates. Dit vond ik uitdagend en had herhaling en extra uitleg nodig. YouTube-video’s hielpen me om thuis verder te oefenen.  
+Deze week verdiepte we ons in formulieren, Node.js en .ejs templates. Dit was uitdagend en had extra uitleg nodig. YouTube-video’s hielpen om thuis verder te oefenen. Het installeren van Node.js was lastig, maar door hulp te vragen & te krijgen van klasgenoten en een stukje onderzoek naar bijpassende bronnen ben ik het beter gaan begrijpen. 
 
-Het installeren van Node.js was lastig, en de command prompt voelde nieuw. Met hulp van klasgenoten, mijn cheatsheet en visuele uitleg kreeg ik het onder de knie.  
+**Bronnen:**
+
+* [The code train (javascript en node.js)](https://youtu.be/wxbQP1LMZsw?si=2max_MXBhOUmxlFj)
+* [EJS templates website](https://ejs.co/)
 
 ### Werken met .ejs en samenwerken  
 
-.ejs templates waren best meoilijk, maar ik begreep het concept wel na het volgen van de uitleg. Na wat extra oefenen lukte alles nog niet helemaal. Ik leer in mijn eigen tempo en samenwerken helpt daarbij. Hierdoor heb ik de opdracht wel kunnen afronden.  
-
-De opdrachten sloten goed aan op week 3. We bouwden een inlogformulier en koppelden het aan een database. Mijn focus blijft op **herhalen, oefenen, samenwerken en doorzetten.**
-
-**voorbeeld video die ik heb gebruikt om me extra verdiepen in node.js en java:**
-
-[The code train (javascript en node.js)](https://youtu.be/wxbQP1LMZsw?si=2max_MXBhOUmxlFj)
-
-
-## competenties 
-
-### Oriënteren en begrijpen:
-
-**Kennismaken met server draaien:** Ik heb de installatie en werking van Node.js en EJS onderzocht.
-
-**Samenwerken:** Ik heb mijn klasgenoten en docenten om hulp gevraagd & gekregen bij de het de opdracht met Node.js en het werken met EJS.
+.ejs templates waren moeilijk, maar na extra oefenen lukte het beter. Samenwerken hielp me om de opdracht af te ronden.
+We bouwden een inlogformulier en koppelden het aan een database. Omdat ik merk dat ik het lastig vind blijft mijn focus blijft op **herhalen, oefenen, samenwerken en doorzetten.**.
 
 
 
-## Week 3 recap (Groepsproject van start)
+## Competenties 
+
+### Oriënteren en begrijpen & Samenwerken
+
+**Kennismaken & onderzoekj:** Ik heb de installatie en werking van Node.js en EJS onderzocht.
+
+**Hulp & hulp vragen:** Ik heb mijn klasgenoten en docenten om hulp gevraagd & gekregen bij de het de opdracht met Node.js en het werken met EJS.
+
+
+
+## Week 3 recap _(Groepsproject van start)_
 
 ### Concept en uitwerking
 
@@ -61,13 +62,25 @@ Deze week vormden we teams en kozen democratisch voor de Formule 1 Battle & Matc
 
 ### Structuur en technische keuzes
 
-We organiseerden afbeeldingen en bestanden in een image map per functie of pagina. Technisch onderzochten we de quiz-functionaliteit en inlogmogelijkheden met JavaScript, beginnend met de simpelste oplossing. Ook werkten we aan de visuele identiteit en de high-fi homepage.
+Samen hebben we besloten om afbeeldingen en bestanden gestructureerd per pagina in te delen om overzicht te bewaren. De quiz-functionaliteit en inlogmogelijkheden zijn onderzocht met JavaScript.
 
 ### Feedback en vervolgstappen
 
-In de laatste les legden we onze werkwijze vast in de wiki en voegde ik basisregels voor de CSS toe. Bij het feedbackmoment werd geadviseerd beter te bepalen welke onderdelen we direct uitwerken. Mijn team kreeg tips over het inlogformulier, dat ze uiteindelijk werkend kregen.
+Beter bepalen welke onderdelen direct worden uitgewerkt & wat haalbaar is. Volgende week werken we efficiënter samen via GitHub-issues.
 
-Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben een duidelijk concept en bevestiging dat de quiz met JavaScript werkt. Volgende week verfijnen we de taakverdeling en koppelen we elkaar aan GitHub-issues voor een efficiëntere samenwerking.
+
+## Competenties  
+
+### Conceptualiseren & Verbeelden en Oriënteren en begrijpen
+
+**Conceptontwikkeling:** we hebben een concept bedacht, Job stories gemaakt en uitgewerkt voor de F1 Battle.
+
+**Visueel:** wij hebben wireframes, een moodboard een stijlpagina en prototypes gemaakt in Figma.
+
+(persona)?
+
+
+### Afbeeldingen
 
 **lo-fi**
 
@@ -86,13 +99,9 @@ Voor week 4 focus ik op herhalen, oefenen, samenwerken en doorzetten. We hebben 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
 
-## Competenties  
+**Persona**
 
-### Conceptualiseren & Verbeelden en Oriënteren en begrijpen
-
-**Conceptontwikkeling:** we hebben een concept bedacht, Job stories gemaakt en uitgewerkt voor de F1 Battle.
-
-**Visueel:** wij hebben wireframes gemaakt en prototypes in Figma.
+<img src="https://github.com/user-attachments/assets/23b5abd0-85e2-42ed-b8af-a2aee0114449" width="200">
 
 
 ## Week 4 recap 
@@ -103,18 +112,15 @@ We werkten met list.js voor filteren en sorteren in de frontend. Daarnaast leerd
 
 ### Quiz en database 
 
-Jaydey en ik zijn als fronted aan de quiz begonnen en hebben verder gewerkt en aan het toevoegen van de datalijst in MongoDB toe. Het ophalen van de database lukte nog niet, maar we willen dit oplossen tijdens het feedbackmoment.
+Samen met Jaydey gewerkt aan de quiz en MongoDB database. Eerst lukte het niet om de data op te halen, maar met feedback werd dit opgelost. 
 
 ### Feedback Moment Week 4
 
-Sonja hielp ons het probleem met de server op te lossen: 
-
-dubbele oproepen veroorzaakten dat de server meteen begon en eindigde. We verwijderden de dubbele code en het werkte. Met hulp van ChatGPT en teamgenoten Ruben en Berend koppelden we de database goed en gaven we functies logische namen.
+Probleem met de server opgelost: dubbele oproepen verwijderd. Met hulp van ChatGPT en teamgenoten de database gekoppeld en functies hernoemd.
 
 **Deze code stond dus dubbel in het begin van onze code _(deze hebben we weg gehaald)_**
 
 <img src="https://github.com/user-attachments/assets/4b742b0e-31fe-4cbb-ab7c-283af76b9859" width="100" height="50"/>
-
 
 **De code die wel werkt:**
 
@@ -131,11 +137,13 @@ Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functi
 
 ## Competenties 
 
-### Prototypen & ontwikkeling 
+### Prototypen & ontwikkeling & Samenwerken
 
-**Prototypeontwikkeling:** De eerste quizfunctionaliteiten zijn geïmplementeerd en getest.
+**Prototypeontwikkeling:** Eerste quizfunctionaliteiten zijn geïmplementeerd en getest.
 
 **Documentatie:** Ik heb alle stappen bijgehouden in de wiki.
+
+**Samenwerking:** Jaydey en ik kwamen samen verder met het toevoegen van de data in mongoDB dan alleen. 
 
 
 ## Week 5 Prototypen en uitwerken
