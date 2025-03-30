@@ -206,7 +206,8 @@ Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is
 
 ### Samen ontwerpen
 
-**Team:** Als ik vast liep konden mijn teamgenoten me helpen een oplossing te vinden.
+**Team & hulp ** vastgelopen issues besproken met teamgenoten & geholpen.
+**Feedback** Feedback benut voor efficiëntere code.
 
 ### Evalueren
 
@@ -244,15 +245,13 @@ De console die foutmelding geeft over list.js link:
 ## Competenties 
 
 
-### Georganiseerd ontwerpen & samen ontwerpen
+### Georganiseerd ontwerpen & samen ontwerpen &  Vakkundig ontwerpen
 
 **Verslaglegging:** Ik heb mijn proces goed gedocumenteerd met stappen en feedback.
 
 **Teamwork:** We hebben overlegd wat de laatste taken en prioriteiten zijn van de komende week.
 
-### Vakkundig ontwerpen
-
-**Standaarden:** Ik ben bewust bezig geweest met duurzaamheid op onze website.
+**Duurzaamheid:** Ik ben bewust bezig geweest met duurzaamheid op onze website.
 
 
 
