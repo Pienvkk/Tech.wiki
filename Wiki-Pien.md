@@ -206,7 +206,7 @@ Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is
 
 ### Samen ontwerpen
 
-**Team & hulp ** vastgelopen issues besproken met teamgenoten & geholpen.
+**Team & hulp** vastgelopen issues besproken met teamgenoten & geholpen.
 **Feedback** Feedback benut voor efficiëntere code.
 
 ### Evalueren
@@ -252,7 +252,6 @@ De console die foutmelding geeft over list.js link:
 **Teamwork:** We hebben overlegd wat de laatste taken en prioriteiten zijn van de komende week.
 
 **Duurzaamheid:** Ik ben bewust bezig geweest met duurzaamheid op onze website.
-
 
 
 ## week 8 recap
