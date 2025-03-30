@@ -145,10 +145,12 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 ### Schetsen:
 Pien lo-fi schermen 
 
-<img src="./style/images/schetsen/Profiel.png" alt="lofi scherm profiel" width="200">
-<img src="./style/images/schetsen/Game.png" alt="lofi scherm game" width="200">
-<img src="./style/images/schetsen/Landingpage.png" alt="lofi scherm landpage" width="200">
-<img src="./style/images/schetsen/Communityplatform.png" alt="lofi scherm community platform" width="200">
+**lo-fi**
+
+<img src="https://github.com/user-attachments/assets/f268ab07-b449-4497-8c5f-b742d027a97d" width="200" />
+<img src="https://github.com/user-attachments/assets/3bc7322b-5ca1-4ca2-b812-82507f07d604" width="200" />
+<img src="https://github.com/user-attachments/assets/c2915138-1e8e-45e4-8d32-b3428484252d" width="200" />
+<img src="https://github.com/user-attachments/assets/b3864ea0-aed4-4124-8448-52053c187e32" width="200" />
 
 
 ### Requirements list (a.d.h.v. Job stories):
