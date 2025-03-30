@@ -150,6 +150,15 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 <img src="https://github.com/user-attachments/assets/c2915138-1e8e-45e4-8d32-b3428484252d" width="200" />
 <img src="https://github.com/user-attachments/assets/b3864ea0-aed4-4124-8448-52053c187e32" width="200" />
 
+**Visie bord**
+
+<img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="400">
+
+
+**high-fi versie homepage**
+
+<img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
+
 
 ### Requirements list (a.d.h.v. Job stories):
 
