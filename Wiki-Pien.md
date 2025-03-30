@@ -158,7 +158,7 @@ Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support 
 
 ### Evalueren
 
-**Productfeedback:** Ik heb feedback gevraagd aan docenten en teamgenoten over de quizfunctionaliteit.
+**Productfeedback & hulp gevraagd:** Ik heb feedback gevraagd aan docenten en teamgenoten over de quizfunctionaliteit. Hierbij is een oplossing gegeven.
 
 **Zelfreflectie:** Ik heb kritisch gekeken naar mijn code en leerproces.
 
