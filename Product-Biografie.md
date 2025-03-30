@@ -174,3 +174,31 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 
 
 ## fase 4 Prototypen en uitwerken
+
+(interviews)
+* data base koppelen en data aanvullen
+* Inlog functie
+
+## fase 5 Prototypen en uitwerken
+
+* Quiz data base maken + opmaak website 
+* Archief pagina data ophalen
+* Community pagina
+
+## fase 6 Prototypen en uitwerken
+
+* Profiel functie
+* Opmaak website 
+* Vrienden pagina aanmaken
+* Zoek functie
+
+
+
+## fase 7 Prototypen en uitwerken
+
+* Testen met doelgroep
+* Opmaak website 
+* Archief pagina filteren en sorteren (list.js)
+
+
+
