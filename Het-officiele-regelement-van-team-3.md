@@ -34,7 +34,7 @@ Verder moesten we aantekeningen maken in Markdown. Dit was niet super ingewikkel
 
 Deze week stond in het teken van meer theorie en verdieping. We kregen een recap over formulieren, werken met Node.js. Het installeren van Node.js was in het begin nog wel een uitdaging, maar door samen te werken en te blijven experimenteren is het gelukt.
 
-### Week 3
+### Week 3 (Groepsvorming & project van start)
 
 In de eerste week hebben we de teams gevormd en zijn we begonnen met het bedenken van ons concept. We hebben verschillende ideeën opgeschreven en zijn op zoek gegaan naar geschikte databases. De beschikbaarheid van die databases, samen met brainstormen en democratisch beslissen, heeft uiteindelijk geleid tot ons concept: de Formule 1 Battle & Match-up website. We wilden allemaal iets origineels maken, dus hebben we vanaf het begin veel samengewerkt aan het ontwerp.
 
@@ -55,12 +55,16 @@ Wat we vandaag (28/2/2025) hebben gedaan:
 
 <img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="500">
 
-
 **high-fi versie homepage**
 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
+Onze stijlgids
+
+<img src="https://github.com/user-attachments/assets/9e7d2afa-99e3-44da-90a3-9a33fe8ff062" width="200">
 
 
 
 ### Week 4
+
+
