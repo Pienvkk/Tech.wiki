@@ -1,4 +1,4 @@
-# The first code bible (╯°□°）╯︵📖
+# The f1 code guide
 
 _Authors: Berend, Pien, Jaydey & Ruben (team3)_
 
