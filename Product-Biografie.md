@@ -45,7 +45,6 @@ Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte va
 <img src="https://github.com/user-attachments/assets/934c1328-e11b-4d16-85ab-db8d6ac1026b" width="500">
 
 
-
 ### Technische eisen:
 * Frontend: HTML, CSS, JavaScript
 * Backend: API (MongoDB database), NodeJS, Express, EJS
@@ -143,9 +142,8 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 ## fase 3 Prototypen en uitwerken
 
 ### Schetsen:
-Pien lo-fi schermen 
 
-**lo-fi**
+**lo-fi schermen**
 
 <img src="https://github.com/user-attachments/assets/f268ab07-b449-4497-8c5f-b742d027a97d" width="200" />
 <img src="https://github.com/user-attachments/assets/3bc7322b-5ca1-4ca2-b812-82507f07d604" width="200" />
