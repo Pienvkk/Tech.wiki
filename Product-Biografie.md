@@ -1,12 +1,29 @@
-# Project Tech - F1 Quiz Battle
-Teamleden: Reuben Reuben auf dem Brinke, Jaydey Faasen, Berend Jansen, Pien van kalkeren klas: Tech 1
+# **Project Tech - F1 Quiz Battle**  
 
-## De opdracht:
-Je ontwerpt en ontwikkelt in een team van 4 een matching website waar bezoekers een account kunnen aanmaken en content kunnen selecteren / filteren / sorteren om tot een match te komen.
-Ieder teamlid is verantwoordelijk voor een component van de website.
-Samen ben je verantwoordelijk voor het geheel.
+### **Teamleden:**  
+- **Reuben auf dem Brinke**  
+- **Jaydey Faasen**  
+- **Berend Jansen**  
+- **Pien van Kalkeren**  
+
+### **Klas:**  
+Tech 1  
+
+## **De Opdracht**  
+
+In een team van vier maak je een **matching website** waar bezoekers een account kunnen aanmaken en content kunnen **selecteren, filteren en sorteren** om tot een match te komen.  
+
+### **Teamverantwoordelijkheden:**  
+- Elk teamlid is verantwoordelijk voor een component op de website.  
+- Gezamenlijk zorgen we voor een goed functionerend en gebruiksvriendelijk eindproduct.  
+- Samenwerken en afstemmen is belangrijk om alle code & componenten op elkaar aan te laten sluiten.  
+
+### Doel:**  
+
+Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waarbij gebruikers eenvoudig de juiste match kunnen vinden op basis van de beschikbare filter- en sorteeropties.  
 
 ## Fase 1: Orienteren
+
 ### Gebruikersbelangen:
 * Gebruikers moeten content kunnen selecteren / filteren / sorteren
 * Gebruikers moeten aan elkaar gekoppeld kunnen worden
@@ -182,29 +199,80 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 
 ## fase 4 Prototypen en uitwerken
 
-(interviews)
-* data base koppelen en data aanvullen
-* Inlog functie
+Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden van de basisfunctionaliteiten.  
+
+### **Interviews & Dataverzameling**  
+- Gebruikersinterviews afgenomen om inzicht te krijgen in wensen en behoeften.  
+- Feedback verwerkt in het ontwerp.  
+
+### **Database Koppelen & Data Aanvullen**  
+- De eerste koppeling met de database gemaakt om data op te halen en op te slaan.  
+- Gegevens gecontroleerd en aangevuld voor volledigheid.  
+
+### **Inlogfunctie Implementeren**  
+- Gebruikers kunnen zich registreren en inloggen.  
+- Authenticatie getest en beveiliging geoptimaliseerd.  
+
 
 ## fase 5 Prototypen en uitwerken
 
-* Quiz data base maken + opmaak website 
-* Archief pagina data ophalen
-* Community pagina
+Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het verbeteren van de gebruikerservaring.  
+
+### **Quiz Database & Website Opmaak**  
+- Een database opgezet voor quizvragen en gebruikersscores.  
+- De eerste opzet van de quizpagina ontworpen en gestyled.  
+
+### **Archiefpagina Data Ophalen**  
+- Data uit de database ophalen en correct weergeven op de archiefpagina.  
+- Sorterings- en filtermogelijkheden toegevoegd.  
+
+### **Communitypagina Opzetten**  
+- Gebruikers kunnen met elkaar communiceren via een communitysectie.  
+- Eerste testversie online gezet en feedback verzameld.
 
 ## fase 6 Prototypen en uitwerken
 
-* Profiel functie
-* Opmaak website 
-* Vrienden pagina aanmaken
-* Zoek functie
 
+In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
 
+### **Profielfunctie Toevoegen**  
+- Gebruikers kunnen hun profiel aanpassen en gegevens opslaan.  
+- Profielpagina’s dynamisch gemaakt op basis van database-informatie.  
+
+### **Website Opmaak Verbeteren**  
+- Consistente styling toegepast over alle pagina's.  
+
+### **Vriendenpagina Aanmaken**  
+- Gebruikers kunnen andere gebruikers toevoegen als vriend.  
+- Vriendenlijst en interacties toegevoegd.  
+
+### **Zoekfunctie Implementeren**  
+- Zoekbalk toegevoegd om gebruikers en content makkelijker te vinden.  
+- Zoekresultaten geoptimaliseerd voor snelheid en nauwkeurigheid.  
 
 ## fase 7 Prototypen en uitwerken
 
-* Opmaak website 
-* Archief pagina filteren en sorteren (list.js)
+Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de duurzaamheid van de website.  
+
+### **Opmaak Website Verbeteren**  
+- De visuele stijl verder verfijnd voor een consistente en professionele uitstraling.  
+- Kleuren, lettertypen en lay-out aangepast op basis van feedback van eerdere tests.  
+
+### **Archiefpagina Filteren en Sorteren (List.js)**  
+- Implementatie van **List.js** om items op de archiefpagina beter te filteren en sorteren.  
+- Toegevoegde filteropties voor alfabetische volgorde en sortering op andere parameters.  
+- Gebruikers kunnen eenvoudiger zoeken en navigeren binnen de archiefpagina.  
+
+### **Lazy Loading voor Duurzaamheid en Betere Gebruikerservaring**  
+- **Lazy loading** geïmplementeerd om de prestaties van de website te verbeteren.  
+- Pagina’s laden nu sneller, omdat alleen zichtbare content direct wordt geladen.  
+- Dit vermindert serverbelasting en verbetert de algemene snelheid van de website.  
+
+### **Afbeeldingen Verkleinen voor Duurzaamheid**  
+- Afbeeldingsbestanden geoptimaliseerd zonder verlies van kwaliteit.  
+- Gebruik van **webp-formaat** en gecomprimeerde afbeeldingen om de laadtijd te verkorten.  
+- Positieve impact op duurzaamheid door minder dataverbruik en energieverbruik.  
+
 
 ## Fase 8: Afronding & User Test
 
