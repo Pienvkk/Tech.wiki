@@ -203,9 +203,100 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 
 ## fase 7 Prototypen en uitwerken
 
-* Testen met doelgroep
 * Opmaak website 
 * Archief pagina filteren en sorteren (list.js)
+
+## Fase 8 Afronding & User test
+
+### User Test: Website Functionaliteit & Ervaring
+
+Doel:
+
+Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de website duidelijk is.
+Deelnemers:
+
+5 gebruikers met verschillende ervaringsniveaus in websites gebruiken.
+Testscenario’s & Vragen:
+
+  **Filterfunctionaliteit**
+
+       * Kun je een lijst filteren op alfabetische volgorde?
+
+       * Zou je het fijn vinden om meerdere filters tegelijk te gebruiken? (Bijv. filteren op winst én punten)
+
+       * Wat zou je verbeteren aan de filteropties?
+
+ **Zoekfunctie**
+
+       * Typ de naam van een item in de zoekbalk. Vond je snel wat je zocht?
+
+       * Verwachtte je dat de lijst direct zou filteren terwijl je typt?
+
+       * Zou je een knop "reset filters" handig vinden?
+
+**Opmaak & Gebruiksvriendelijkheid**
+
+       * Hoe duidelijk vind je de opmaak van de website op een schaal van 1-10?
+
+       *  Zijn de titels (H1, H2) goed te onderscheiden van de gewone tekst?
+
+       *  Wat zou je verbeteren aan de visuele presentatie van de site?
+
+** Navigatie & Snelheid**
+
+       * Was het duidelijk hoe je van pagina naar pagina kon navigeren?
+
+       * Hoe vond je de laadsnelheid van de pagina’s?
+
+       * Waar liep je eventueel tegenaan tijdens het gebruik?
+
+
+### Voorbeeld gebruiker test (Edwin, 50 jaar, f1 basic fan) 
+
+  **Filterfunctionaliteit**
+
+        * "Ja, filteren op alfabet werkt."
+
+        * "Ja, filters op winst en punten zouden echt een verbetering zijn."
+
+        * "Misschien een schuifbalk of checkboxes voor meerdere filters?"
+
+**Zoekfunctie**
+
+        * "Zoekfunctie werkt prima, maar had iets sneller kunnen reageren."
+
+        * "Ik had verwacht dat de lijst live zou filteren."
+
+        * "Een reset-knop zou handig zijn, vooral bij veel filters."
+
+**Opmaak & Gebruiksvriendelijkheid**
+
+       *  "Ik geef een 8. Alles is vrij strak, maar kan visueel wat spannender."
+
+       *  "Nee, de titels zijn niet altijd even duidelijk als koppen."
+
+       *  "Misschien kleuren of iconen toevoegen bij belangrijke secties?"
+
+**Navigatie & Snelheid**
+
+       *  "Navigeren is intuïtief, ik kon alles redelijk snel vinden."
+
+        * "Snelheid is prima."
+
+        * "Misschien breadcrumbs of een vaste navigatiebalk?"
+
+
+
+### Resultaten van de User Test
+
+**1. Filteropties kunnen uitgebreider**
+
+    Momenteel kan er op alfabet gefilterde worden, maar gebruikers gaven aan dat ze graag meerdere filters tegelijk willen gebruiken & willen kunnen sorteren op o.a (winst, punten, polariteit).
+
+
+**2. Opmaak van de website is duidelijk, maar kan visueel aantrekkelijker**
+
+   Enkele testers gaven aan dat bepaalde lettertypes iets consistenter in verschil mogen zijn in de opbouw. Veel lettertype van de h1 en h2               lijkt op sommige body tekst waardoor ze niet altijd begrijpen wat het belangrijkste is. 
 
 
 
