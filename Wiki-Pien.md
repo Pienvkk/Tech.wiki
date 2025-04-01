@@ -262,16 +262,19 @@ De console die foutmelding geeft over list.js link:
 
 ### List.js (filter + zoek functie) 
 
-Maandag heb ik feedbackgevraagd (hulp) gevraagd over de foutmelding bij list.js. Omdat de link om list.js te implementeren het niet deed _(van npm)_ liep ik vast. Als tip krijg ik de link te gebruiken op de website van list.js zelf. Deze link werkte wel en de de reset van de code die ik had geschreven dus ook. 
+Maandag heb ik feedback en hulp gevraagd over een foutmelding bij **List.js**. De implementatielink via npm werkte niet, waardoor ik vastliep. Als tip kreeg ik om de link te gebruiken van de officiële List.js-website. Deze link werkte wel, en daardoor werkte de rest van mijn code ook.
 
-**onderzichte bronnen: **
+### Implementatie van List.js
+Na het proberen van verschillende links van npm en andere sites, kreeg ik hulp van ChatGPT en kon ik List.js succesvol implementeren.
 
-* https://www.npmjs.com/package/list
-* https://www.npmjs.com/package/list.js
-* https://listjs.com/overview/download/
+**onderzichte bronnen:**
+
+* [list met npm](https://www.npmjs.com/package/list)
+* [list.js met npm](https://www.npmjs.com/package/list.js)
+* [list.js op orginele website](https://listjs.com/overview/download/)
 
 
-**Hoe ik list.js geinplemnteerd had na verschillende links te proberen van npm en andere sites dus hulp van chat.gpt:**
+**Wat niet werkte om list.js aan te roepen**
 
 <img width="300" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/432125d1-9296-4337-9233-56a771e41590" />
 
