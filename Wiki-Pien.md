@@ -271,9 +271,9 @@ Maandag heb ik feedbackgevraagd (hulp) gevraagd over de foutmelding bij list.js.
 * https://listjs.com/overview/download/
 
 
-**Hoe ik list.js geinplemnteerd had na verschillende links te proberen van npm en andere sites dus hulp van chat.gpt: **
+**Hoe ik list.js geinplemnteerd had na verschillende links te proberen van npm en andere sites dus hulp van chat.gpt:**
 
-<img width="400" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/432125d1-9296-4337-9233-56a771e41590" />
+<img width="300" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/432125d1-9296-4337-9233-56a771e41590" />
 
 **Uiteindelijk werkende code:**
 
@@ -284,10 +284,6 @@ Maandag heb ik feedbackgevraagd (hulp) gevraagd over de foutmelding bij list.js.
 ### Opmaak & afronding van de website 
 
 Voor presentatie donderdag ben ik verder bezig met de ppmaak van de de pagina's af te ronden.
-
-### User test
-
-
 
 ## competenties
 
