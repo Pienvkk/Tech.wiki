@@ -77,7 +77,7 @@ Beter bepalen welke onderdelen direct worden uitgewerkt & wat haalbaar is. Volge
 
 **Visueel:** wij hebben wireframes, een moodboard een stijlpagina en prototypes gemaakt in Figma.
 
-(persona)?
+**Georganiseerd en professioneel ontwerpen:** Bovenaan de css en voor de afbeeldingen hebben we regels staan over het implementeren hiervan. Zodat de code en map van ons project overzichtelijk blijft voor iedereen. Dit betekend o.a duidelijke kopjes geven aan stukken css, mapjes, files enzovoort. 
 
 
 ### Afbeeldingen
@@ -102,6 +102,10 @@ Beter bepalen welke onderdelen direct worden uitgewerkt & wat haalbaar is. Volge
 **Persona**
 
 <img src="https://github.com/user-attachments/assets/23b5abd0-85e2-42ed-b8af-a2aee0114449" width="200">
+
+**regels bovenaan de css**
+
+<img src="https://github.com/user-attachments/assets/bb50f85b-418d-46f0-ac2e-453fa457032b" width="400">
 
 
 ## Week 4 recap 
@@ -256,7 +260,40 @@ De console die foutmelding geeft over list.js link:
 
 ## week 8 recap
 
+### List.js (filter + zoek functie) 
 
+Maandag heb ik feedbackgevraagd (hulp) gevraagd over de foutmelding bij list.js. Omdat de link om list.js te implementeren het niet deed _(van npm)_ liep ik vast. Als tip krijg ik de link te gebruiken op de website van list.js zelf. Deze link werkte wel en de de reset van de code die ik had geschreven dus ook. 
+
+**onderzichte bronnen: **
+
+* https://www.npmjs.com/package/list
+* https://www.npmjs.com/package/list.js
+* https://listjs.com/overview/download/
+
+
+**Hoe ik list.js geinplemnteerd had na verschillende links te proberen van npm en andere sites dus hulp van chat.gpt: **
+
+<img width="400" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/432125d1-9296-4337-9233-56a771e41590" />
+
+**Uiteindelijk werkende code:**
+
+<img width="400" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/bb65620a-cfbb-499a-bb65-65429e15306d" />
+
+<img width="400" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/ea1f7643-5728-4b1b-a61c-667f04172193" />
+
+### Opmaak & afronding van de website 
+
+Voor presentatie donderdag ben ik verder bezig met de ppmaak van de de pagina's af te ronden.
+
+### User test
+
+
+
+## competenties
+
+Oriënteren en begrijpen
+Prototypen
+Evalueren
 
 
 
