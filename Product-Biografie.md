@@ -3,7 +3,7 @@
 ### **Teamleden:**  
 - **Reuben auf dem Brinke**  
 - **Jaydey Faasen**  
-- **Berend Jansen**  
+- **Berend Janssen**  
 - **Pien van Kalkeren**  
 
 ### **Klas:**  
@@ -282,7 +282,7 @@ Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de
 Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de website duidelijk is.  
 
 **Deelnemers:**  
-5 gebruikers met verschillende ervaringsniveaus in websites gebruiken.  
+3 gebruikers die f1 fan zijn.  
 
 #### Testscenario’s & Vragen  
 
