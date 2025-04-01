@@ -48,7 +48,7 @@ We bouwden een inlogformulier en koppelden het aan een database. Omdat ik merk d
 
 ### Oriënteren en begrijpen & Samenwerken
 
-**Kennismaken & onderzoekj:** Ik heb de installatie en werking van Node.js en EJS onderzocht.
+**Kennismaken & onderzoek:** Ik heb de installatie en werking van Node.js en EJS onderzocht.
 
 **Hulp & hulp vragen:** Ik heb mijn klasgenoten en docenten om hulp gevraagd & gekregen bij de het de opdracht met Node.js en het werken met EJS.
 
