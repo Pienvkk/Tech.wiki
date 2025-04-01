@@ -105,7 +105,7 @@ Beter bepalen welke onderdelen direct worden uitgewerkt & wat haalbaar is. Volge
 
 **regels bovenaan de css**
 
-<img src="https://github.com/user-attachments/assets/bb50f85b-418d-46f0-ac2e-453fa457032b" width="400">
+<img src="https://github.com/user-attachments/assets/bb50f85b-418d-46f0-ac2e-453fa457032b" width="600">
 
 
 ## Week 4 recap 
