@@ -18,7 +18,7 @@ In een team van vier maak je een **matching website** waar bezoekers een account
 - Gezamenlijk zorgen we voor een goed functionerend en gebruiksvriendelijk eindproduct.  
 - Samenwerken en afstemmen is belangrijk om alle code & componenten op elkaar aan te laten sluiten.  
 
-### Doel:**  
+### Doel: 
 
 Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waarbij gebruikers eenvoudig de juiste match kunnen vinden op basis van de beschikbare filter- en sorteeropties.  
 
