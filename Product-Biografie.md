@@ -238,7 +238,6 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - Hoe vond je de laadsnelheid van de pagina’s?  
 - Waar liep je eventueel tegenaan tijdens het gebruik?  
 
----
 
 ### Voorbeeldgebruikertest: Edwin (50 jaar, F1 Basic Fan)  
 
@@ -262,7 +261,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - *"Snelheid is prima."*  
 - *"Misschien breadcrumbs of een vaste navigatiebalk?"*  
 
----
+
 
 ### **Resultaten van de User Test**  
 
