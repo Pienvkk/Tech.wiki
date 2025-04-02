@@ -39,7 +39,7 @@ Deze week hebben we uitleg gehad over swiper, tijdens de eerste les heb ik de le
 tijdens de 2e les van deze week heb ik me gericht op het maken van de carousel in onze code, dit duurde wel even omdat ik het niet helemaal begreep, maar na veel opzoeken is het uit eindelijk gelukt, en heb ik de code een klein beetje aangepast naar het idee wat we hadden. 
 
 ## week 6
-deze week ben ik aan de slag geweest met de vrienden pagina. ik heb deze aangemaakt en gestijld met css. ik heb ook naar de carousel gekeken de ik vorige week had gemaakt, tijdens de les heb ik ook met ivo gesproken over het gebruik van swiper. Hij zei dat ik swiper mocht gebruiken op de manier die ik nu heb toegepast, maar dat het ook mogelijk is om een eigen carousel te maken. Ik zit er aan te denken om mezelf uit te dagen en het zelf te proberen evt, met een tutorial of erbij.  Tijdens onze feedback gesprekken hebben we besproken waar iedereen mee bezig is geweest, er was helaas niet genoeg tijd om mijn werk te bespreken. 
+deze week ben ik aan de slag geweest met de vrienden pagina. ik heb deze aangemaakt en gestijld met css. ik heb ook naar de carousel gekeken de ik vorige week had gemaakt, tijdens de les heb ik ook met ivo gesproken over het gebruik van swiper. Hij zei dat ik swiper mocht gebruiken op de manier die ik nu heb toegepast, maar dat het ook mogelijk is om een eigen carousel te maken. Ik zit er aan te denken om mezelf uit te dagen en het zelf te proberen evt, met een tutorial of erbij.  Tijdens onze feedback gesprekken hebben we besproken waar iedereen mee bezig is geweest, er was helaas niet genoeg tijd om mijn werk te bespreken.
 
 ## week 7
 ![image](https://github.com/user-attachments/assets/758855e4-768c-43fc-91fc-dabe9d7026d9)
@@ -49,4 +49,7 @@ deze week ben ik aan de slag geweest met de vrienden pagina. ik heb deze aangema
 ![image](https://github.com/user-attachments/assets/f08b499a-96c8-4eb7-a004-2c35d55e229f)
 
 Deze week ben ik opnieuw bezig geweest met de stijling van de friends pagina, de code die ik voorgaande week had geschreven was helaas weg dus ik heb het even opnieuw gedaan. Ik heb ook meteen de filters gestijld. daarnaast heb ik ook met Pien allerlei dingen geprobeerd om met List.js en werkende sorteer functie te maken. Het was nog meer ingewikkeld dan ik orgineel had verwacht. 
+
+## week 8
+Deze week ben ik tijdens de eerste en laatste les druk bezig geweest met list.js, ik heb samen met Pien gevraagd waarom het niet werkte/wat beter kon en toen we het eenmaal gevraagd en aangepast hadden, werkte het. Ik ben daarna aan de slag gegaan om met list.js een zoekfunctie te maken op onze community pagina, het ging in het begin niet helemaal soepel omdat er telkens kleine foutjes in zaten, maar uiteindelijk is het gelukt. Ik kwam er toen wel achter dat niet alle divs goed stonden op onze ejs pagina, dus ik heb de stijling van de community pagina opnieuw moeten doen en aanpassen, omdat ik alle divs had verplaatst. 
 
