@@ -4,20 +4,20 @@ Op deze pagina zal ik (Berend) bijhouden wat ik elke week uitgespookt heb. Mijn 
 
 ## Competenties:
 
-* Oriënteren en begrijpen:
+*** Oriënteren en begrijpen:**
 
-Gebruikersbelangen:
+_Gebruikersbelangen:_
 
-Technische analyse:
+_Technische analyse:_
 
 
-* Conceptualiseren & verbeelden:
+*** Conceptualiseren & verbeelden:**
 
-Conceptontwikkeling:
+_Conceptontwikkeling:_
 
-Visueel communiceren:
+_Visueel communiceren:_
 
-Stijlgids:
+_Stijlgids:_
 
 * Prototypen
 * Evalueren
