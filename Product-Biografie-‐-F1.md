@@ -339,3 +339,6 @@ Momenteel kan er op alfabet gefilterd worden, maar gebruikers gaven aan dat ze g
 #### **2. Opmaak van de website is duidelijk, maar kan visueel aantrekkelijker**  
 Enkele testers gaven aan dat bepaalde lettertypes iets consistenter mogen zijn in de opbouw. Veel lettertypes van de H1 en H2 lijken op sommige body-tekst, waardoor het niet altijd duidelijk is wat het belangrijkste is.  
 
+
+## Laatste feedback & toekomstige uitbreiding (bij meer tijd) 
+
