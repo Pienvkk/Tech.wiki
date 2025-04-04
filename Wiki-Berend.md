@@ -27,27 +27,33 @@ _Prototypeontwikkeling:_
 _Documentatie:_
 
 
-* **Evalueren**
+* **Evalueren:**
 
 _Productfeedback:_
 
-* **Samen ontwerpen**
+* **Samen ontwerpen:**
 
 _Feedback op teamrol:_
 
 _Hulp vragen:_
 
-* **Georganiseerd ontwerpen**
+* **Georganiseerd ontwerpen:**
 
+_Projectplanning:_
 
+_Verslaglegging:_
 
-* **Professioneel ontwerpen**
+* **Professioneel ontwerpen:**
 
+_Zelfreflectie:_
 
+_Verantwoordelijkheid nemen:_
 
-* **Vakkundig ontwerpen**
+_Presenteren:_
 
+* **Vakkundig ontwerpen:**
 
+_Standaarden:_
 
 ## Week 1
 _(Dit is achteraf geschreven in week 3)_
