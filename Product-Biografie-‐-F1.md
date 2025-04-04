@@ -342,3 +342,15 @@ Enkele testers gaven aan dat bepaalde lettertypes iets consistenter mogen zijn i
 
 ## Laatste feedback & toekomstige uitbreiding (bij meer tijd) 
 
+
+### Feedback van klasgenoten 
+
+* Origineel concept en idee van de matching website 
+* Goed dat er veel verschillende functies uitgewerkt
+
+
+### Toekomstige uitbreiding (bij meer tijd)
+
+1. Met zelf toegevoegde data extra profiel, archief, & community pagina filters en functies toevoegen 
+2. Meer vragen generen op de quizpagina 
+
