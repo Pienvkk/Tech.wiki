@@ -4,14 +4,14 @@ Op deze pagina zal ik (Berend) bijhouden wat ik elke week uitgespookt heb. Mijn 
 
 ## Competenties:
 
-**Oriënteren en begrijpen:**
+* **Oriënteren en begrijpen:**
 
 _Gebruikersbelangen:_
 
 _Technische analyse:_
 
 
-**Conceptualiseren & verbeelden:**
+* **Conceptualiseren & verbeelden:**
 
 _Conceptontwikkeling:_
 
@@ -20,18 +20,34 @@ _Visueel communiceren:_
 _Stijlgids:_
 
 
-**Prototypen**
+* **Prototypen:**
 
-_Prototypeontwikkeling_
+_Prototypeontwikkeling:_
 
-_Documentatie_
+_Documentatie:_
 
 
-* Evalueren
-* Samen ontwerpen
-* Georganiseerd ontwerpen
-* Professioneel ontwerpen
-* Vakkundig ontwerpen
+* **Evalueren**
+
+_Productfeedback:_
+
+* **Samen ontwerpen**
+
+_Feedback op teamrol:_
+
+_Hulp vragen:_
+
+* **Georganiseerd ontwerpen**
+
+
+
+* **Professioneel ontwerpen**
+
+
+
+* **Vakkundig ontwerpen**
+
+
 
 ## Week 1
 _(Dit is achteraf geschreven in week 3)_
