@@ -2,8 +2,7 @@
 
 ## Welkom!
 
-Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Het draaide afgelopen weken niet alleen om code ook de competenties die je als CMD-codeerder _de king of the crown _ maken, komen aan bod—en die zijn niet alleen een aanwinst voor jezelf, maar ook voor het team. Alle competenties zijn stap voor stap per week verwerkt. Natuurlijk is het proces met coderen up & down en deze roadyrip heb ik vastgelegd. Ben jij benieuwd hoe wij onze F1 battle instant hebben opgezet met onze andere skills? Lees dan snel verder!
-
+Welkom bij mijn _legendarische_ codedagboek! Alles wat ik de afgelopen weken heb gedaan, staat hier in dit verslag. Het draaide afgelopen weken niet alleen om code ook de competenties die je als CMD-codeerder _the ultimate designer_ maken, Natuurlijk is het proces met coderen ups & downs en deze emotionele roller coaster heb ik vastgelegd. Ben je benieuw naar mijn proces? lees dan snel verder!
 
 ## Week 1 recap 
 
