@@ -14,6 +14,7 @@ Over formule 1 heb ik mij verder niet echt in moeten lezen aangezien ik hier al 
 
 _Technische analyse:_
 
+Gedurende de weken voordat we in groepsverband moesten beginnen aan onze eigen site heb ik geprobeerd zo goed en veel mogelijk van de huiswerkoprachten te maken. 
 
 * **Conceptualiseren & verbeelden:**
 
