@@ -19,12 +19,14 @@ We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in
 
 ## Competenties 
 
-### Oriënteren en begrijpen & samenwerken
+**Oriënteren en Begrijpen**
+Het verdiepen in Node.js en EJS door aanvullende bronnen te raadplegen en oefening, wat leidde tot een beter begrip van de technologieën.
 
-**samenwerking:** Onderzoek gedaan naar hoe GitHub en Markdown helpen bij samenwerking.
+**Samenwerken**
+Samenwerken met klasgenoten bij het bouwen van een inlogformulier en het koppelen van de database.
 
-**Herhaling:** Ik heb de basis van JavaScript opnieuw herhaald en verbeterd met oefenopdrachten.
-
+**Herhalen & Oefenen**
+Doorzettingsvermogen in het blijven oefenen en herhalen van Node.js en EJS om de concepten beter te begrijpen.
 
 ## Week 2 recap
 
@@ -71,14 +73,16 @@ Beter bepalen welke onderdelen direct worden uitgewerkt & wat haalbaar is. Volge
 
 ## Competenties  
 
-### Conceptualiseren & Verbeelden en Oriënteren en begrijpen
+**Conceptualiseren & Verbeelden**
+Het ontwikkelen van het concept voor de F1 Battle & Match-up website, inclusief het maken van job stories, wireframes, moodboards, stijlpagina’s en prototypes in Figma.
 
-**Conceptontwikkeling:** we hebben een concept bedacht, Job stories gemaakt en uitgewerkt voor de F1 Battle.
+**Oriënteren en Begrijpen**
+Onderzoek naar de doelgroep, technische keuzes zoals JavaScript voor quizfunctionaliteit, en het structureren van afbeeldingen en bestanden.
+**Georganiseerd ontwerpen**
+Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te houden in on sporject en het werkbaar te houden voor ons team.
 
-**Visueel:** wij hebben wireframes, een moodboard een stijlpagina en prototypes gemaakt in Figma.
-
-**Georganiseerd en professioneel ontwerpen:** Bovenaan de css en voor de afbeeldingen hebben we regels staan over het implementeren hiervan. Zodat de code en map van ons project overzichtelijk blijft voor iedereen. Dit betekend o.a duidelijke kopjes geven aan stukken css, mapjes, files enzovoort. 
-
+**Professioneel ontwerpen**
+Het bewaken van professionele standaarden bij het ontwerpen, zoals het consistent benoemen van mappen, files en CSS-secties om de leesbaarheid van de code te waarborgen.
 
 ### Afbeeldingen
 
@@ -118,7 +122,7 @@ We werkten met list.js voor filteren en sorteren in de frontend. Daarnaast leerd
 
 Samen met Jaydey gewerkt aan de quiz en MongoDB database. Eerst lukte het niet om de data op te halen, maar met feedback werd dit opgelost. 
 
-### Feedback Moment Week 4
+### Feedback & verbetering 
 
 Probleem met de server opgelost: dubbele oproepen verwijderd. Met hulp van ChatGPT en teamgenoten de database gekoppeld en functies hernoemd.
 
@@ -141,31 +145,40 @@ Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functi
 
 ## Competenties 
 
-### Prototypen & ontwikkeling & Samenwerken
+**prototypen**
+De eerste quizfunctionaliteiten zijn ontwikkeld, getest en geoptimaliseerd.
 
-**Prototypeontwikkeling:** Eerste quizfunctionaliteiten zijn geïmplementeerd en getest.
+**Samenwerken**
+Samen met Jaydey heb ik de data in MongoDB toegevoegd en verdere stappen gezet in de quizontwikkeling.
 
-**Documentatie:** Ik heb alle stappen bijgehouden in de wiki.
+**Evalueren**
+Problemen met de server en dubbele oproepen zijn opgelost na evaluatie van de code en feedback van teamgenoten.
 
-**Samenwerking:** Jaydey en ik kwamen samen verder met het toevoegen van de data in mongoDB dan alleen. 
+**Documentatie**
+Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 
-## Week 5 Prototypen en uitwerken
+## Week 5 recap
 
-## Quizpagina verder ontwikkelen
+##  Werken aan de Quizpagina en CSS
 
-Deze week heb ik verder gewerkt aan de quizpagina. De database heb ik geprobeerd te koppelen aan de quizpagina. Eerst wilde de pagina helemaal niet meer laden maar later is de pagina wel gaan laden. De vragen worden nog niet gegenereerd. Hier ga ik nog feedback op vragen om hopelijk dit wel werkend te krijgen. Hieronder staan een paar voorbeelden van code waar ik tegenaan ben gelopen en wat ik op dit moment heb. 
+Deze week heb ik verder gewerkt aan de quizpagina en geprobeerd de database te koppelen. De pagina laadde eerst niet, maar later begon hij wel te laden. De vragen worden echter nog niet gegenereerd. Ik ga hier feedback op vragen om dit werkend te krijgen. Verder heb ik de CSS verbeterd, zoals op de Help & Support-pagina. Ook heb ik de variabelen voor de css wat bijgewerkt voor een georganiseerde css. 
 
-Ook heb ik verder gewerkt aan de CSS van de website. Zoals op de help & support pagina. De vragen laden wel in de console met deze code maar verder merk ik dat ik het erg gecompliceerd vind en an het zoeken ben naar de juiste oplossing. Als Tip die ik had gekregen en wil mee blijven nemen is om klein te beginnen. 
+### Verdere Verbeteringen
+
+De vragen worden wel nog in de console weergegeven, maar ik merk dat het een beetje gecompliceerd wordt. Ik ben nu op zoek naar de juiste oplossing. Een tip die ik mee wil nemen is om klein te beginnen.
+
 
 ## Competenties 
 
-### Evalueren
+**Evalueren**
+Het vragen van feedback over de quizfunctionaliteit en het kritisch reflecteren op mijn eigen code.
 
-**Productfeedback & hulp gevraagd:** Ik heb feedback gevraagd aan docenten en teamgenoten over de quizfunctionaliteit. Hierbij is een oplossing gegeven.
+**Prototypen**
+Het verder ontwikkelen van de quizpagina en het experimenteren met de database om de quiz goed te laten functioneren.
 
-**Zelfreflectie:** Ik heb kritisch gekeken naar mijn code en leerproces.
-
+**Samen ontwerpen**
+Het bespreken van mijn voortgang met docenten en teamgenoten.
 
 
 
@@ -208,20 +221,17 @@ Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is
 
 ## Competenties 
 
-### Samen ontwerpen
+**Samen ontwerpen**
+Het bespreken van issues met teamgenoten en het verwerken van feedback voor verbeterde code toont een goede samenwerking en communicatie.
 
-**Team & hulp** vastgelopen issues besproken met teamgenoten & geholpen.
-**Feedback** Feedback benut voor efficiëntere code.
+**Evalueren**
+Het ontvangen van feedback over je werkwijze en de AI-les, en het vervolgens zelfstandig verder onderzoeken van oplossingen.
 
-### Evalueren
+**Georganiseerd ontwerpen**
+Het implementeren van lazy loading en het verkleinen van afbeeldingen voor duurzaamheid geeft aan dat je gestructureerd werkt aan het optimaliseren van de website.
 
-**Feedback:** Door de feedback over mijn werkwijze & de AI les ben ik nog meer zelf onderzoek gaan doen.
-
-
-**Wat ik meeneem naar week 7:**
-
-De sorteerfunctionaliteit van de archiefpagina afronden en de website optimaliseren door afbeeldingen te verkleinen. Ons team werkt nu efficiënt samen en we helpen elkaar waar nodig !
-
+**Prototypen**
+Het uitwerken van de zoek-, filter- en sorteerfunctie via EJS templates, en het verder onderzoeken van List.js als mogelijke oplossing.
 
 
 ## Week 7 recap
@@ -248,14 +258,14 @@ De console die foutmelding geeft over list.js link:
 
 ## Competenties 
 
+**Georganiseerd ontwerpen**
+Het documenteren van mijn proces met stappen en het bijhouden van feedback.
 
-### Georganiseerd ontwerpen & samen ontwerpen &  Vakkundig ontwerpen
+**Samen ontwerpen**
+Ik hebt overlegd met teamleden over taken en prioriteiten, dat zorgde voor een goede samenwerking.
 
-**Verslaglegging:** Ik heb mijn proces goed gedocumenteerd met stappen en feedback.
-
-**Teamwork:** We hebben overlegd wat de laatste taken en prioriteiten zijn van de komende week.
-
-**Duurzaamheid:** Ik ben bewust bezig geweest met duurzaamheid op onze website.
+**Vakkundig ontwerpen**
+Het zoeken naar alternatieve oplossingen voor technische problemen en het bewust bezig zijn met duurzaamheid op de website.
 
 
 ## week 8 recap
@@ -286,31 +296,36 @@ Na het proberen van verschillende links van npm en andere sites, kreeg ik hulp v
 
 ### Opmaak & afronding van de website 
 
-Voor presentatie donderdag ben ik verder bezig met de ppmaak van de de pagina's af te ronden.
+
+### Toekomstige Uitbreidingen (bij meer tijd)
+
+**Data en Filters**
+
+* Meer data toevoegen aan de database.
+
+* Uitgebreidere filtermogelijkheden voor de archief pagina en community pagina.
+
+**Extra Functionaliteiten**
+
+* Uitbreiding van onderdelen zoals “Trending” en “Beste”.
+
+* Verbetering van de profielpagina met werkende volgersfunctie.
+
+* Vriendsuggesties op basis van extra toegevoegde data.
 
 ## competenties
 
-Oriënteren en begrijpen
-Prototypen
-Evalueren
+**Oriënteren en begrijpen**
+Foutmeldingen analyseren en de juiste oplossing vinden door verschillende bronnen te raadplegen.
 
+**Prototypen**
+Experimenteren met verschillende oplossingen en het testen van code om een werkend prototype te creëren.
 
+**Evalueren**
+Kritisch beoordelen van verschillende methoden en oplossingen om de beste keuze te maken.
 
+**Georganiseerd ontwerpen**
+Gestructureerd werken met gedocumenteerde stappen en methodes voor de code.
 
-Ontwerpen
-Code
-Onderzoek
-Feedback die je hebt gevraagd en ontvangen
-Etc.
-
-
-
-
-_ 1. Oriënteren en begrijpen_
- _2. Conceptualiseren & verbeelden_
- _3. Prototypen_
- _4. Evalueren_
- _5. Samen ontwerpen_
- _6. Georganiseerd ontwerpen_
- _7. Professioneel ontwerpen_
- _8. Vakkundig ontwerpen_
+**Vakkundig ontwerpen**
+T toepassen om functionele en gebruiksvriendelijke ontwerpen te creëren.
