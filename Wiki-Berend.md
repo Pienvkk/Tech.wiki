@@ -8,6 +8,10 @@ Op deze pagina zal ik (Berend) bijhouden wat ik elke week uitgespookt heb. Mijn 
 
 _Gebruikersbelangen:_
 
+Toen wij eenmaal ons onderwerp gekozen hadden zijn wij ons gaan orienteren op de mogelijke wensen en behoeften van toekomstige gebruikers. Hiervoor hebben wij een heleboel job stories uitgedacht, en op basis van deze job stories hebben wij een requirements list gemaakt. Op basis hiervan hebben we dan weer gepland uit welke 'componenten' de website uiteindelijk zal moeten bestaan. 
+
+Over formule 1 heb ik mij verder niet echt in moeten lezen aangezien ik hier al best lang naar kijk. Maar om een meerdere inzichten te krijgen hebben wij nog een aantal interviews afgelegd met wat mensen waarvan wij weten dat ze regelmatig naar Formule 1 kijken. Deze interviews zijn, net als de job stories en requirements list, in de productbiografie te vinden.
+
 _Technische analyse:_
 
 
