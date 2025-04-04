@@ -5,10 +5,17 @@ Op deze pagina zal ik (Berend) bijhouden wat ik elke week uitgespookt heb. Mijn 
 ## Competenties:
 
 * Oriënteren en begrijpen:
-Wij zijn begonnen met het bedenken van een aantal ideeen waarvan wij dachten dat het leuke projecten zouden kunnen worden. Uiteindelijk zijn we belandt op een F1 fan/quiz website. Wij denken dat hierbij genoeg front- & backend komt kijken om onze tijd met dit project nuttig en uitdagend te vullen. Om goed na te denken over wat voor functies we allemaal op de site willen hebben we heel wat job stories gemaakt en vanuit hier nagedacht over de belangrijkste aspecten.
+Gebruikersbelangen:
+
+Technische analyse:
+
 
 * Conceptualiseren & verbeelden:
-Toen we eenmaal een duidelijk beeld hadden van wat voor site wij wilden gaan maken zijn we na gaan denken over de look & feel en hebben we wat schetsen en vervolgens ook wireframes en designs richting de hi-fi gemaakt. 
+Conceptontwikkeling:
+
+Visueel communiceren:
+
+Stijlgids:
 
 * Prototypen
 * Evalueren
