@@ -312,7 +312,7 @@ Na het proberen van verschillende links van npm en andere sites, kreeg ik hulp v
 
 * Vriendsuggesties op basis van extra toegevoegde data.
 
-## competenties
+## Competenties
 
 **Oriënteren en begrijpen**
 Foutmeldingen analyseren en de juiste oplossing vinden door verschillende bronnen te raadplegen.
@@ -327,4 +327,4 @@ Kritisch beoordelen van verschillende methoden en oplossingen om de beste keuze 
 Gestructureerd werken met gedocumenteerde stappen en methodes voor de code.
 
 **Vakkundig ontwerpen**
-T toepassen om functionele en gebruiksvriendelijke ontwerpen te creëren.
+Het toepassen om functionele en gebruiksvriendelijke ontwerpen te creëren.
