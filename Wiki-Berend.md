@@ -20,12 +20,15 @@ Gedurende de weken voordat we in groepsverband moesten beginnen aan onze eigen s
 
 _Conceptontwikkeling:_
 
-Ons definitieve concept hebben wij gebaseerd op ons originele idee in combinatie met de bevindingen uit het onderzoek naar de gebruikersbelangen. 
+Ons definitieve concept hebben wij gebaseerd op ons originele idee, de quiz, in combinatie met de bevindingen uit het onderzoek naar de gebruikersbelangen. Op basis van die belangen hebben wij besloten de website niet alleen voor de quiz-functie te maken maar er meer een sociaal platform van te maken. Hierdoor waren er veel meer verschillende componenten om aan te werken, maar dus ook meer variatie in de code die geschreven moest worden en meer kans voor ieder teamlid om aan verschillende dingen te werken.
 
 _Visueel communiceren:_
 
+Voorafgaand aan het programmeren hebben we heel wat lo-, me- & hi-fi designs gemaakt. Eerst op papier, daarna in Figma als wireframes en vervolgens meer in detail uitgewerkte hi-fi's. Met deze hi-fi ontwerpen als referenties zijn wij daarna begonnen met coderen.
+
 _Stijlgids:_
 
+Onze uitgangspunten voor de stijl van de website zijn vooraf besproken met het groepje en beknopt vastgelegd in de productbiografie. Wij hebben ons voornamelijk gehouden aan de al bestaande huisstijl van Formule 1, maar het natuurlijk een beetje ons eigen gemaakt. Tijdens de projectweken heeft vooral het front-end duo de leiding genomen op het gebied van visuele beslissingen, maar regelmatig in overleg met het back-end duo.
 
 * **Prototypen:**
 
