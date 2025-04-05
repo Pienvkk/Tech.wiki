@@ -14,11 +14,13 @@ Over formule 1 heb ik mij verder niet echt in moeten lezen aangezien ik hier al 
 
 _Technische analyse:_
 
-Gedurende de weken voordat we in groepsverband moesten beginnen aan onze eigen site heb ik geprobeerd zo goed en veel mogelijk van de huiswerkoprachten te maken. 
+Gedurende de weken voordat we in groepsverband moesten beginnen aan onze eigen site heb ik geprobeerd zo goed en veel mogelijk van de huiswerkoprachten te maken. Vrij snel was al duidelijk dat we gedurende dit project met verschillende JavaScript libraries zouden kunnen gaan werken om ons leven wat makkelijker te maken, hier is van te voren dus ook een beetje onderzoek gedaan, maar het meeste natuurlijk gedurende het project zelf.
 
 * **Conceptualiseren & verbeelden:**
 
 _Conceptontwikkeling:_
+
+Ons definitieve concept hebben wij gebaseerd op ons originele idee in combinatie met de bevindingen uit het onderzoek naar de gebruikersbelangen. 
 
 _Visueel communiceren:_
 
