@@ -104,7 +104,7 @@ Het meenemen van een professioneel ontwerp proces, zoals het consistent benoemen
 
 <img src="https://github.com/user-attachments/assets/23b5abd0-85e2-42ed-b8af-a2aee0114449" width="200">
 
-**regels bovenaan de css**
+**Regels bovenaan de css**
 
 <img src="https://github.com/user-attachments/assets/bb50f85b-418d-46f0-ac2e-453fa457032b" width="600">
 
@@ -138,7 +138,7 @@ Probleem met de server opgelost: dubbele oproepen verwijderd. Met hulp van ChatG
 
 ## Competenties 
 
-**prototypen**
+**Prototypen**
 De eerste quizfunctionaliteiten zijn ontwikkeld, getest en geoptimaliseerd.
 
 **Samenwerken**
@@ -322,13 +322,11 @@ Foutmeldingen analyseren en de juiste oplossing vinden door verschillende bronne
 Experimenteren met verschillende oplossingen en het testen van code om een werkend prototype te creëren.
 
 **Evalueren**
-Kritisch beoordelen van verschillende methode, oplossingen en het meenemen van feedback momenten om de beste keuze te maken.
+Het beoordelen van verschillende methode, oplossingen en het meenemen van feedback momenten om de beste keuze te maken.
 
 **Georganiseerd ontwerpen**
-Gestructureerd werken met gedocumenteerde stappen en methodes voor de code.
+Gestructureerd werken met gedocumenteerde stappen en methodes voor onze code om het werkbaar te houden voor iedereen in ons team. Ook alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 **Vakkundig ontwerpen**
-Het toepassen om functionele en gebruiksvriendelijke ontwerpen te creëren.
+Het toepassen van ontwerp regels, design principes en gebruikersonderzoek om gebruiksvriendelijke ontwerpen te creëren.
 
-**Documentatie**
-Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
