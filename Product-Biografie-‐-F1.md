@@ -15,14 +15,12 @@ Tech 1
 
 In een team van vier maak je een **matching website** waar bezoekers een account kunnen aanmaken en content kunnen **selecteren, filteren en sorteren** om tot een match te komen.  
 
-<br>
 
 ### **Teamverantwoordelijkheden:**  
 - Elk teamlid is verantwoordelijk voor een component op de website.  
 - Gezamenlijk zorgen we voor een goed functionerend en gebruiksvriendelijk eindproduct.  
 - Samenwerken en afstemmen is belangrijk om alle code & componenten op elkaar aan te laten sluiten.  
 
-<br>
 
 ### Doel: 
 
