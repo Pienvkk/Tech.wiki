@@ -6,12 +6,10 @@
 - **Berend Janssen**  
 - **Pien van Kalkeren**  
 
-<br>
 
 ### **Klas:**  
 Tech 1  
 
-<br>
 
 ## **De Opdracht**  
 
@@ -214,6 +212,8 @@ Daar heb ik persoonlijk niet zo veel interesse in.
 
 <img src="https://github.com/user-attachments/assets/934c1328-e11b-4d16-85ab-db8d6ac1026b" width="500">
 
+<br>
+
 ## Schermontwerpen
 
 [Figma link naar al ons werk](https://www.figma.com/design/Bu1jMKT8zMgfg5HB3hnv4W/Tech?node-id=0-1&t=qcWLpRgwiNeM3449-1)
@@ -242,6 +242,7 @@ Daar heb ik persoonlijk niet zo veel interesse in.
 
 <img src="https://github.com/user-attachments/assets/7788d77a-c142-4715-9736-007c85aa2b27" width="200">
 
+<br>
 
 ### Requirements list (a.d.h.v. Job stories):
 
@@ -260,10 +261,7 @@ Daar heb ik persoonlijk niet zo veel interesse in.
 
 * Analyse van races of hoogtepunten
 
-
-
-
-
+<br>
 
 ### Componenten matching website:
 * Account aanmaken -> voorkeuren instellen
@@ -272,6 +270,8 @@ Daar heb ik persoonlijk niet zo veel interesse in.
 * Data archief 
 * Quiz (op basis van voorkeuren / level ?)
 * Community posts maken
+
+<br>
 
 ### Verdeling componenten per teamlid:
 Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend. 
@@ -282,6 +282,7 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 * Reuben: Inloggen, voorkeuren instellen, community posts
 * Berend: Inloggen, account aanmaken, data archief
 
+<br>
 
 # fase 3: Prototypen
 ## Prototype deel 1:
