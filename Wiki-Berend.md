@@ -34,24 +34,37 @@ Onze uitgangspunten voor de stijl van de website zijn vooraf besproken met het g
 
 _Prototypeontwikkeling:_
 
+
+
 _Documentatie:_
 
+Qua documentatie hebben wij meerdere plekken waarop van alles beschreven staat. In de readme hebben wij een korte toelichting over de website en allerlei informatie voor mensen die het graag zelf willen proberen of met de code aan de slag zouden willen. In de wiki hebben wij een gezamenlijke pagina en ieder teamlid een eigen individuele pagina. Op de gezamenlijke pagina is de productbiografie bijgehouden. Hier hebben wij geprobeerd zo goed mogelijk het volledige proces vast te leggen. Op de individuele pagina's heeft ieder teamlid specifieker bijgehouden wat zijn/haar werkzaamheden zijn geweest iedere week.
 
 * **Evalueren:**
 
 _Productfeedback:_
 
+Voor het evalueren van ons product hebben wij wat user tests uitgevoerd en daarnaast goed zelf met een kritische blik naar ons werk gekeken. Dit is allemaal terug te vinden in de productbiografie en in mijn persoonlijke reflectie in het stukje "Professioneel ontwerpen".
+
 * **Samen ontwerpen:**
 
 _Feedback op teamrol:_
 
+Ik heb mijn best gedaan 
+
 _Hulp vragen:_
+
+De eerste paar weken nadat we zijn gaan samenwerken in teamverband heb ik achteraf gezien misschien weinig vragen gesteld. Het voelde alsof het allemaal een beetje zelfstandig moest gebeuren, maar naarmate we weer wat langer bezig waren ben ik juist weer meer gaan vragen tijdens de les. Vooral om op ideeën te komen van hoe ik sommige problemen misschien op kan lossen zonder per se een specifiek antwoord te krijgen.
 
 * **Georganiseerd ontwerpen:**
 
 _Projectplanning:_
 
+Wij hebben gewerkt in GitHub en hebben het voor mijn gevoel best netjes gehouden met het werken in branches en regelmatig comitten en conflicten oplossen. Ook door regelmatig te mergen hebben we geen enorme merge conflicten gehad, alleen nadat ik bezig was geweest met de definitieve versie van de quiz had ik best een tijdje niet gemerged, dus dat was het grootste conflict naar mijn mening, maar dat is ook opgelost zonder al te veel problemen.
+
 _Verslaglegging:_
+
+De verslaglegging is gebeurd in de wiki in GitHub met Markdown. Hierin hebben we het gehele project bijgehouden, verdeeld in de verschillende doorloopte fases. We hebben ons best gedaan het visueel zo aantrekkelijk mogelijk te houden, maar dit was natuurlijk gelimiteerd door de mogelijkheden binnen Markdown.
 
 * **Professioneel ontwerpen:**
 
