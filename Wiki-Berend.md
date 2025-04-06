@@ -34,7 +34,7 @@ Onze uitgangspunten voor de stijl van de website zijn vooraf besproken met het g
 
 _Prototypeontwikkeling:_
 
-
+Ons uiteindelijke prototype is wat mij betreft goed gelukt. Er is zeker ruimte voor verbetering en uitbreiding bij de meeste functies, maar ik vind dat wij gezien onze kennis aan het begin van dit vak iets moois neergezet hebben. In mijn persoonlijke wiki heb ik geprobeerd iedere week mijn werkzaamheden bij te houden. Ik moet zeggen dat dit zo nu en dan niet is gebeurt en daarom achteraf geschreven is, hierdoor kan het zijn dat de beschrijvingen wat minder gedetailleerd zijn, maar als het goed is geeft de volledige persoonlijke wiki een goed beeld van wat ik allemaal uitgespookt heb.
 
 _Documentatie:_
 
