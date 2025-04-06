@@ -50,7 +50,7 @@ Voor het evalueren van ons product hebben wij wat user tests uitgevoerd en daarn
 
 _Feedback op teamrol:_
 
-Ik heb mijn best gedaan 
+Ik heb mijn best gedaan mijn teamgenoten dit project zo goed mogelijk te helpen, en daarnaast ook om de sfeer zo goed mogelijk te houden en er voor te zorgen dat ook niemand te veel doet.
 
 _Hulp vragen:_
 
@@ -69,6 +69,10 @@ De verslaglegging is gebeurd in de wiki in GitHub met Markdown. Hierin hebben we
 * **Professioneel ontwerpen:**
 
 _Zelfreflectie:_
+
+Ik ben opzich blij met het werk dat ik dit blok geleverd heb en het eindproduct wat daar uit is gekomen dit vak. Hiervoor wist ik helemaal niks over back-end coderen, en ik heb nu het gevoel dat ik me al wel een beetje kan redden (met hulp van het internet dan uiteraard). De website die wij gemaakt hebben is voorzien van veel verschillende onderdelen en daarom dus ook best wat diverse code. Natuurlijk heb ik hier niet alles van getypt, maar ik heb wel mijn best gedaan ook alles wat ik niet zelf gemaakt heb zo goed mogelijk te begrijpen.
+
+Waar ik dus vooral trots op ben is de quiz. Het was best uitdagend maar ook heel leuk om vijf vragen te bedenken die allemaal hun eigen logica nodig hadden en van verschillende plekken in de database informatie pakte om voor iedere gebruiken een unieke quiz te kunnen genereren. Natuurlijk is dit misschien niet de beste manier om dit aan te pakken als we veel meer vragen hadden willen hebben, dan hadden we zeer waarschijnlijk een algoritme hadden moeten maken om veel meer verschillende gepersonaliseerde vragen te kunnen stellen, maar omdat wij toch van plan waren er maar een paar te doen vond ik het juist leuk op deze manier en ik heb nu wel het gevoel dat ik echt weet wat ik aan het doen ben als het aankomt op werken met databases op een website. 
 
 _Verantwoordelijkheid nemen:_
 
