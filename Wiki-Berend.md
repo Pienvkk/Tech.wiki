@@ -167,3 +167,14 @@ Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz
 <br>
 
 ## Week 8
+
+Deze week was er ook niet echt theorie. Deze laatste week heb ik mij voornamelijk bezig gehouden met de quiz-pagina. Voor een echte website was een soort algoritme dat vragen kan genereren beter geweest, maar voor onze site hebben we uiteindelijk besloten zelf vijf vragen te maken. Deze worden voor iedere gebruiker gepersonaliseerd op basis van de opgegeven informatie bij de userPreferences. Omdat iedere vraag om verschillende data vroeg en verschillende logische mogelijke antwoorden nodig had, moest voor iedere vraag dus een uniek stukje code worden geschreven. 
+
+<img src="https://github.com/user-attachments/assets/eef2f921-accc-42fb-869a-9c70bcacef21" width="400">
+<img src="https://github.com/user-attachments/assets/d96650fd-adf0-4403-8a51-c61958ff9995" width="400">
+<img src="https://github.com/user-attachments/assets/02892ca5-f24b-4d9b-b253-e2fced9bb7da" width="400">
+<img src="https://github.com/user-attachments/assets/eba33610-8551-4800-9601-d4ba0a5b05ed" width="400">
+<img src="https://github.com/user-attachments/assets/b6e6b352-bb89-4c93-b812-040fd87254fb" width="400">
+<img src="https://github.com/user-attachments/assets/7cc47a05-f9b3-4486-ba21-9294d1408357" width="400">
+<img src="" width="400">
+
