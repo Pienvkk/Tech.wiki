@@ -225,7 +225,7 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 * Berend: Inloggen, account aanmaken, data archief
 
 
-## fase 4 Interviews, database en inlogfunctie
+# fase 3: Prototypen
 
 Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden van de basisfunctionaliteiten.  
 
