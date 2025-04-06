@@ -384,8 +384,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - *"Een reset-knop zou handig zijn, vooral bij veel filters."*  
 
 #### **Opmaak & Gebruiksvriendelijkheid**  
-- *"Ik geef een 8. Alles is vrij strak, maar kan visueel wat spannender."*  
-- *"Nee, de titels zijn niet altijd even duidelijk als koppen."*  
+- *"Ik geef een 8. Alles is vrij strak, maar kan visueel wat spannender."*   
 - *"Misschien kleuren of iconen toevoegen bij belangrijke secties?"*  
 
 #### **Navigatie & Snelheid**  
@@ -414,14 +413,37 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 
 <br>
 
-### **Resultaten van de User Test**  
+### Samenvatting User Tests – F1 Quiz Website
+#### 1. Filterfunctionaliteit kan krachtiger en flexibeler
 
-#### **1. Filteropties kunnen uitgebreider**  
-Momenteel kan er op alfabet gefilterd worden, maar gebruikers gaven aan dat ze graag meerdere filters tegelijk willen gebruiken & willen kunnen sorteren op o.a. winst, punten en polariteit.  
+Gebruikers zijn tevreden dat er op alfabet gefilterd kan worden, maar ervaren dit als een basisoptie. Er is duidelijke behoefte aan uitgebreidere - filtering:
+- Meerdere filters tegelijk (bijv. winst én punten) worden als essentieel gezien.
+- Suggesties zijn o.a. het gebruik van checkboxes, sliders of dropdowns voor combinatiefilters.
+- Er is vraag naar filters op extra categorieën, zoals team, motorleverancier of seizoensstatistieken.
 
-#### **2. Opmaak van de website is duidelijk, maar kan visueel aantrekkelijker**  
-Enkele testers gaven aan dat bepaalde lettertypes iets consistenter mogen zijn in de opbouw. Veel lettertypes van de H1 en H2 lijken op sommige body-tekst, waardoor het niet altijd duidelijk is wat het belangrijkste is.  
+#### 2. Zoekfunctie voldoet, maar mist realtime interactie
 
+De zoekfunctie wordt als functioneel beschouwd, maar gebruikers verwachtten een dynamischer gedrag:
+- Live filtering tijdens het typen wordt als vanzelfsprekend ervaren door jongere gebruikers.
+- Suggestie: voeg autocomplete of slimme suggesties toe om sneller resultaten te tonen.
+- Een "Reset filters"-knop wordt als zeer wenselijk genoemd, vooral bij complexe filterinstellingen.
+
+#### 3. Opmaak is duidelijk, maar visueel nog te verbeteren
+
+De algemene indruk van de website is positief qua structuur, maar er zijn visuele verbeterpunten:
+- De opmaak scoort gemiddeld een 8-9, maar mist soms visuele hiërarchie.
+- Gebruikers stellen meer kleurcontrast, iconen of grafische weergaven (zoals statistiek-grafieken) voor om data aantrekkelijker te presenteren.
+
+#### 4. Navigatie is intuïtief, snelheid is goed
+
+De basisnavigatie van de site wordt als logisch ervaren:
+- Navigeren tussen pagina’s gaat soepel; gebruikers vinden snel wat ze zoeken.
+- Laadtijden zijn prima, al treedt bij veel filtergebruik soms lichte vertraging op.
+
+#### Extra wensen zijn onder andere:
+- Breadcrumbs of een vaste navigatiebalk
+- Snelle toegang tot specifieke coureurs of seizoenen
+- Overzicht van actieve filters bovenaan de pagina voor duidelijkheid
 
 ### Feedback van klasgenoten 
 
