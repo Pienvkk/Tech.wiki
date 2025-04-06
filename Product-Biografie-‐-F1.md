@@ -471,10 +471,14 @@ De basisnavigatie van de site wordt als logisch ervaren:
 - Snelle toegang tot specifieke coureurs of seizoenen
 - Overzicht van actieve filters bovenaan de pagina voor duidelijkheid
 
+
+
 ### Feedback van klasgenoten 
 
 * Origineel concept en idee van de matching website 
 * Goed dat er veel verschillende functies uitgewerkt
+
+
 
 ### Toekomstige uitbreiding (bij meer tijd)
 
