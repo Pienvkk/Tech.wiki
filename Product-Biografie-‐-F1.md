@@ -158,6 +158,8 @@ Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte va
 
 ## Schermontwerpen
 
+[Figma link naar al ons werk](https://www.figma.com/design/Bu1jMKT8zMgfg5HB3hnv4W/Tech?node-id=0-1&t=qcWLpRgwiNeM3449-1)
+
 ### Schetsen:
 
 <img src="https://github.com/user-attachments/assets/fb453e92-993d-4242-b02b-3f71b1115752" width="200" />
@@ -298,7 +300,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - Wat zou je verbeteren aan de filteropties?  
 
 #### **Zoekfunctie**  
-- Typ de naam van een item in de zoekbalk. Vond je snel wat je zocht?  
+- Type de naam van een item in de zoekbalk. Vond je snel wat je zocht?  
 - Verwachtte je dat de lijst direct zou filteren terwijl je typt?  
 - Zou je een knop "reset filters" handig vinden?  
 
@@ -313,7 +315,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - Waar liep je eventueel tegenaan tijdens het gebruik?  
 
 
-### Voorbeeldgebruikertest: Edwin (50 jaar, F1 Basic Fan)  
+### Voorbeeldgebruikertest: Edwin (50 jaar, _F1 Basic Fan_)  
 
 #### **Filterfunctionaliteit**  
 - *"Ja, filteren op alfabet werkt."*  
@@ -350,7 +352,6 @@ Enkele testers gaven aan dat bepaalde lettertypes iets consistenter mogen zijn i
 
 * Origineel concept en idee van de matching website 
 * Goed dat er veel verschillende functies uitgewerkt
-
 
 ### Toekomstige uitbreiding (bij meer tijd)
 
