@@ -34,10 +34,10 @@ Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waar
 * Backend: API (MongoDB database), NodeJS, Express, EJS
 
 ## Fase 2: Conceptualiseren
-### Brainstorm verschillende concepten / ondewerpen voor onze matching website:
+### Brainstorm verschillende concepten / ontwerpen voor onze matching website:
 * Matching website sport-evenementen
 * Matching website voetbal-wedstrijden
-* Matching website touristen (samen reizen?)
+* Matching website touristen 
 * Matching website locatie vissen
 * Matching website vakantiebestemmingen
 * Matching website concerten
@@ -46,8 +46,8 @@ Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waar
 * Matching website Formule 1 quiz vs vrienden
 * Matching website fitness (workouts/vooruitgang?)
 * Matching website live sport updates
-* Matching website Pokemon persoonlijkheids test
-Wij hebben gestemd op onze favorieten en zijn uitgekomen op de Matching website voor Formule 1 fans
+* Matching website Pokemon persoonlijkheid test
+**Wij hebben gestemd op onze favorieten en zijn uitgekomen op de Matching website voor Formule 1 fans**
 
 ### Wat is de doelgroep?
 16-45 jaar, aangezien deze groep doorgaans actief is op sociale media en geïnteresseerd is in digitale platforms.
@@ -160,12 +160,19 @@ Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte va
 
 ### Schetsen:
 
+<img src="https://github.com/user-attachments/assets/fb453e92-993d-4242-b02b-3f71b1115752" width="200" />
+<img src="https://github.com/user-attachments/assets/f0709f20-a79d-40ad-8c78-084fe4185988" width="200" />
+<img src="https://github.com/user-attachments/assets/95046e95-1cdb-4a8a-b200-315058c1b2a6" width="200" />
+<img src="https://github.com/user-attachments/assets/c17a3ffa-c279-41f9-8169-effd99746912" width="200" />
+
 **lo-fi schermen**
 
 <img src="https://github.com/user-attachments/assets/f268ab07-b449-4497-8c5f-b742d027a97d" width="200" />
 <img src="https://github.com/user-attachments/assets/3bc7322b-5ca1-4ca2-b812-82507f07d604" width="200" />
 <img src="https://github.com/user-attachments/assets/c2915138-1e8e-45e4-8d32-b3428484252d" width="200" />
 <img src="https://github.com/user-attachments/assets/b3864ea0-aed4-4124-8448-52053c187e32" width="200" />
+<img src="https://github.com/user-attachments/assets/952952bc-f186-4d93-9c8d-2dc1528eacca" width="200" />
+<img src="https://github.com/user-attachments/assets/bb118b30-87e3-46c3-b978-6c388d7dba30" width="200" />
 
 **Visie bord**
 
@@ -258,7 +265,7 @@ Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de
 - Kleuren, lettertypen en lay-out aangepast op basis van feedback van eerdere tests.  
 
 ### **Archiefpagina Filteren en Sorteren (List.js)**  
-- Implementatie van **List.js** om items op de archiefpagina beter te filteren en sorteren.  
+- Het toevoegen van **List.js** om items op de archiefpagina beter te filteren en sorteren.  
 - Toegevoegde filteropties voor alfabetische volgorde en sortering op andere parameters.  
 - Gebruikers kunnen eenvoudiger zoeken en navigeren binnen de archiefpagina.  
 
