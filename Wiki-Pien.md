@@ -19,7 +19,7 @@ We kregen een introductie in GitHub en het koppelen van ons account. Dit ging in
 ## Competenties 
 
 **Oriënteren en Begrijpen**
-Het verdiepen in Node.js en EJS door aanvullende bronnen te raadplegen en oefening, wat leidde tot een beter begrip van de technologieën.
+Het verdiepen in Node.js en EJS door aanvullende bronnen te raadplegen en oefening. De gebruikersbelangen staan in onze productbiografie. Dit hebben we opgeschreven aan de hand van Job stories en vervolgens deze weer opgedeeld in een requirements list. 
 
 **Samenwerken**
 Samenwerken met klasgenoten bij het bouwen van een inlogformulier en het koppelen van de database.
@@ -76,7 +76,10 @@ Het ontwikkelen van het concept voor de F1 Battle & Match-up website, inclusief 
 Onderzoek naar de doelgroep, technische keuzes zoals JavaScript voor quizfunctionaliteit, en het structureren van afbeeldingen en bestanden.
 
 **Georganiseerd ontwerpen**
-Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te creëren door bijvoorbeeld het toevoegen van _(commentaar titels bij stukken css, en variabelen te maken)_ in ons project en het werkbaar te houden voor ons team. Ook heb ik alle stappen in het proces goed gedocumenteerd en bijgehouden in de wiki.
+Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te creëren door bijvoorbeeld het toevoegen van _(commentaar titels bij stukken css, en variabelen te maken)_ in ons project en het werkbaar te houden voor ons team. 
+
+**Documentatie** 
+Alle stappen in het proces goed gedocumenteerd en bijgehouden in de wiki.
 
 **Professioneel ontwerpen**
 Het meenemen van een professioneel ontwerp proces, zoals het consistent benoemen van mappen, files en CSS-secties om de leesbaarheid van de code te waarborgen.
@@ -261,11 +264,13 @@ De console die foutmelding geeft over list.js link:
 Het documenteren van mijn proces met stappen en het bijhouden van feedback.
 
 **Samen ontwerpen**
-Ik hebt overlegd met teamleden over taken en prioriteiten, dat zorgde voor een goede samenwerking.
+Ik hebt overlegd met teamleden over taken en prioriteiten voor de laatste week, dat zorgde voor een goede samenwerking.
 
 **Vakkundig ontwerpen**
 Het zoeken naar alternatieve oplossingen voor technische problemen en het bewust bezig zijn met duurzaamheid op de website.
 
+**prototype** 
+Ik heb alle stappen in het proces goed gedocumenteerd en bijgehouden in de wiki. List.js ben ik begonnen met het verwerken in de website. Als dit werkt scheelt het ons veel extra code. 
 
 
 ## week 8 recap
@@ -294,8 +299,6 @@ Na het proberen van verschillende links van npm en andere sites, kreeg ik hulp v
 
 <img width="400" alt="9FC763A6-3157-45D4-8FB7-47CB53DC5115" src="https://github.com/user-attachments/assets/ea1f7643-5728-4b1b-a61c-667f04172193" />
 
-### Opmaak & afronding van de website 
-
 
 ### Toekomstige Uitbreidingen (bij meer tijd)
 
@@ -313,6 +316,7 @@ Na het proberen van verschillende links van npm en andere sites, kreeg ik hulp v
 
 * Vriendsuggesties op basis van extra toegevoegde data.
 
+
 ## Competenties
 
 **Oriënteren en begrijpen**
@@ -329,4 +333,12 @@ Gestructureerd werken met gedocumenteerde stappen en methodes voor onze code om 
 
 **Vakkundig ontwerpen**
 Het toepassen van ontwerp regels, design principes en gebruikersonderzoek om gebruiksvriendelijke ontwerpen te creëren.
+
+## reflectie 
+
+Afgelopen weken heb ik veel nieuwe theorie geleerd. Waar ik het meest trots op ben is dat het me is gelukt met list.js werkende filter, sorteer en zoekfunctionaliteit te creëren op onze archief pagina. Verder heb ik een data aan de database toegevoegd als eerste test voor quiz pagina. uiteindelijke heb ik deze in de console kunnen laten zien. Dit waren beiden momenten waarop ik ook vooral zelf op zoek was gegaan naar bronnen online om de oplossingen zelf te zoeken en met de code te experimenteren. Dit was bevestiging dat ik zeker op het laatst met de filters goed kon begrijpen desondanks ik het in het begin best pittig vind.
+
+Waar ik vooral tegen aan liep en heb geleerd is dat zelf onderzoek doen en hulp vragen je goed kunnen helpen om verder te komen in een project met code zonder AI te gebruiken. AI heb ik de laatste weken gebruikt op andere manieren zoals passende bronnen, tutorials of gewoon een kleine check als je alles hebt geprobeerd. 
+
+Ten slotte heb ik geprobeerd voor waar ik het meest passie voor heb op het gebied van ontwerp en goed in ben veel te doen tijdens het project. Zo kon ik ook waar ik juist wat beter in was laten zien. Zoals: persona maken, interview afnemen, gestructureerd werken, productbiografie maken, wireframes en ontwerp. Dit proces was ook nog is handig effectief en sneller te kunnen werken omdat we allemaal goed wisten wat de stijl, indeling en het idee was van ons concept en de website zelf. Als ik de volgende keer iets anders zou mogen doen is tegen mezelf zeggen in de 1e 2 weken dat ik niet te snel AI gebruik als ik vast loop, er zijn meerdere wegen naar Rome! 
 
