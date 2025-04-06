@@ -298,6 +298,7 @@ Tijdens dit deel lag de focus op het koppelen van de database en het uitbreiden 
 - Gebruikers kunnen zich registreren en inloggen.  
 - Authenticatie getest en beveiliging geoptimaliseerd.  
 
+<br>
 
 ## Prototype deel 2:
 Dit deel stond in het teken van het uitbreiden van de functionaliteiten en het verbeteren van de gebruikerservaring.  
@@ -313,6 +314,8 @@ Dit deel stond in het teken van het uitbreiden van de functionaliteiten en het v
 ### **Communitypagina Opzetten**  
 - Gebruikers kunnen met elkaar communiceren via een communitysectie.  
 - Eerste testversie online gezet en feedback verzameld.
+
+<br>
 
 ## Prototype deel 3:
 In dit deel zijn profiel gerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
@@ -331,6 +334,8 @@ In dit deel zijn profiel gerelateerde functies ontwikkeld en de zoek- en vriende
 ### **Zoekfunctie Implementeren**  
 - Zoekbalk toegevoegd om gebruikers en content makkelijker te vinden.  
 - Zoekresultaten geoptimaliseerd voor snelheid en nauwkeurigheid.  
+
+<br>
 
 ## Prototype deel 4:
 Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de duurzaamheid van de website + het maken van de definitieve quiz-functie.  
@@ -362,6 +367,7 @@ Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de
 - Gebruik van **webp-formaat** en gecomprimeerde afbeeldingen om de laadtijd te verkorten.  
 - Positieve impact op duurzaamheid door minder dataverbruik en energieverbruik.  
 
+<br>
 
 # Fase 4: Evalueren
 ## Afronding & User Test
@@ -372,7 +378,7 @@ Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de
 Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de website duidelijk is.  
 
 **Deelnemers:**  
-3 gebruikers die f1 fan zijn.  
+2 gebruikers die f1 fan zijn.  
 
 #### Testscenario’s & Vragen  
 
@@ -396,6 +402,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - Hoe vond je de laadsnelheid van de pagina’s?  
 - Waar liep je eventueel tegenaan tijdens het gebruik?  
 
+<br>
 
 ### Gebruikerstest 1: Edwin (50 jaar, _Casual F1 Fan_)  
 
@@ -471,14 +478,14 @@ De basisnavigatie van de site wordt als logisch ervaren:
 - Snelle toegang tot specifieke coureurs of seizoenen
 - Overzicht van actieve filters bovenaan de pagina voor duidelijkheid
 
-
+<br>
 
 ### Feedback van klasgenoten 
 
 * Origineel concept en idee van de matching website 
 * Goed dat er veel verschillende functies uitgewerkt
 
-
+<br>
 
 ### Toekomstige uitbreiding (bij meer tijd)
 
