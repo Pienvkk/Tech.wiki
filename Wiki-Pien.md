@@ -44,14 +44,11 @@ Deze week verdiepte we ons in formulieren, Node.js en .ejs templates. Dit was ui
 We bouwden een inlogformulier en koppelden het aan een database. Omdat ik merk dat ik het lastig vind blijft mijn focus blijft op **herhalen, oefenen, samenwerken en doorzetten.**.
 
 
-
 ## Competenties 
 
-### Oriënteren en begrijpen & Samenwerken
+**Onderzoek:** Ik heb de installatie en werking van Node.js en EJS onderzocht.
 
-**Kennismaken & onderzoek:** Ik heb de installatie en werking van Node.js en EJS onderzocht.
-
-**Hulp & hulp vragen:** Ik heb mijn klasgenoten en docenten om hulp gevraagd & gekregen bij de het de opdracht met Node.js en het werken met EJS.
+**hulp vragen:** Ik heb mijn klasgenoten en docenten om hulp gevraagd & gekregen bij de het de opdracht met Node.js en het werken met EJS. Zo ben ik verder gekomen en kon ik het ook beter begrijpen.
 
 
 
@@ -63,7 +60,7 @@ Deze week vormden we teams en kozen democratisch voor de Formule 1 Battle & Matc
 
 ### Structuur en technische keuzes
 
-Samen hebben we besloten om afbeeldingen en bestanden gestructureerd per pagina in te delen om overzicht te bewaren. De quiz-functionaliteit en inlogmogelijkheden zijn onderzocht met JavaScript.
+Samen hebben we besloten om afbeeldingen en bestanden gestructureerd per pagina in te delen om overzicht te bewaren. De quiz-functionaliteit en inlog mogelijkheden zijn onderzocht met JavaScript.
 
 ### Feedback en vervolgstappen
 
@@ -79,7 +76,7 @@ Het ontwikkelen van het concept voor de F1 Battle & Match-up website, inclusief 
 Onderzoek naar de doelgroep, technische keuzes zoals JavaScript voor quizfunctionaliteit, en het structureren van afbeeldingen en bestanden.
 
 **Georganiseerd ontwerpen**
-Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te creëren door bijvoorbeeld het toevoegen van _(commentaar titels bij stukken css, en variabelen te maken)_ in ons project en het werkbaar te houden voor ons team.
+Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te creëren door bijvoorbeeld het toevoegen van _(commentaar titels bij stukken css, en variabelen te maken)_ in ons project en het werkbaar te houden voor ons team. Ook heb ik alle stappen in het proces goed gedocumenteerd en bijgehouden in de wiki.
 
 **Professioneel ontwerpen**
 Het meenemen van een professioneel ontwerp proces, zoals het consistent benoemen van mappen, files en CSS-secties om de leesbaarheid van de code te waarborgen.
@@ -145,12 +142,12 @@ Probleem met de server opgelost: dubbele oproepen verwijderd. Met hulp van ChatG
 De eerste quizfunctionaliteiten zijn ontwikkeld, getest en geoptimaliseerd.
 
 **Samenwerken**
-Samen met Jaydey heb ik de data in MongoDB toegevoegd en verdere stappen gezet in de quizontwikkeling.
+Samen met Jaydey heb ik de data in MongoDB toegevoegd en verdere stappen gezet in de quizontwikkeling. Door samen te werken kwamen we verder en konden we de code ook beter begrijpen. 
 
 **Evalueren**
 Problemen met de server en dubbele oproepen zijn opgelost na evaluatie van de code en feedback van de docent & hulp van teamgenoten.
 
-**Documentatie**
+**Georganiseerd ontwerpen**
 Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 
@@ -168,15 +165,19 @@ De vragen worden wel nog in de console weergegeven, maar ik merk dat het een bee
 ## Competenties 
 
 **Evalueren**
-Het vragen van feedback over de quizfunctionaliteit en het kritisch reflecteren op mijn eigen code.
+Het vragen van feedback over de quizfunctionaliteit en het kritisch reflecteren op mijn eigen code. Heeft me laten nadenken over betere vervolgstappen in mijn proces zoals kleine stappen nemen. 
+
+**feedback van teamgenoten** 
+Mijn teamgenoten viel het ook op dat ik moeite heb met code voor het eerst goed te begrijpen. Als tip gaven ze dus ook mee om klein te beginnen als ik aan het werk ga als ik een functionaliteit wil laten werken en het dan uit te breiden als deze stappen werken. 
+
 
 **Prototypen**
 Het verder ontwikkelen van de quizpagina en het experimenteren met de database om de quiz goed te laten functioneren.
 
 **Samen ontwerpen**
-Het bespreken van mijn voortgang met docenten en teamgenoten.
+De quiz functionaliteit ben ik begonnen met uitwerken met behulp van teamgenoot berend, uiteindelijk was het een grote backend rol & dus heeft hij dit verder overgenomen en ben ik verder gegaan met het filteren en sorteren. Dit hebben we overlegd en samen besloten. 
 
-**Documentatie**
+**Georganiseerd ontwerpen**
 Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 
@@ -193,10 +194,9 @@ Deze week heb ik me verdiept in de zoek-, filter- en sorteerfunctie op de archie
 
 **Zoekfunctie**
 
-In plaats van direct AI te gebruiken, keek ik een tutorial om een werkende zoekbalk te maken. Dit hielp me om de theorie achter de code beter te begrijpen.
+In plaats te snel AI te gebruiken als de code niet werkt en je geen passende bron kan vinden, keek ik een tutorial om een werkende zoekbalk te maken. Dit hielp me om de theorie achter de code beter te begrijpen. On een andere manier te vinden om iets te laten werken in mijn code. 
 
 [youtube toturial zoekbalk](https://www.youtube.com/watch?v=TlP5WIxVirU)
-
 
 ## Lazy loading & MB verkleinen voor duurzaamheid
 
@@ -224,16 +224,14 @@ Voor de filter en sorteer functie zouden we ook list.js kunnen gebruiken. Dit is
 Het bespreken van issues met teamgenoten en het verwerken van feedback voor verbeterde code toont een goede samenwerking en communicatie.
 
 **Evalueren**
-Het ontvangen van feedback over je werkwijze en de AI-les, en het vervolgens zelfstandig verder onderzoeken van oplossingen.
+Het ontvangen van feedback over de werkwijze en de AI-les, en het vervolgens zelfstandig verder onderzoeken van oplossingen is een moment van evaluatie geweest en. zelf reflectie. Uit de les hebben we gehaald in ons ingedeelde groepje was als je er afhankelijk van word dan snap je de code niet en kan je beter eerst zelf onderzoek doen.
 
 **Georganiseerd ontwerpen**
-Het implementeren van lazy loading en het verkleinen van afbeeldingen voor duurzaamheid geeft aan dat je gestructureerd werkt aan het optimaliseren van de website.
+Het implementeren van lazy loading en het verkleinen van afbeeldingen voor duurzaamheid geeft aan dat je gestructureerd werkt aan het optimaliseren van de website en gebruikerservaring. Ook heb ik alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 **Prototypen**
 Het uitwerken van de zoek-, filter- en sorteerfunctie via EJS templates, en het verder onderzoeken van List.js als mogelijke oplossing.
 
-**Documentatie**
-Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 ## Week 7 recap
 
@@ -268,8 +266,6 @@ Ik hebt overlegd met teamleden over taken en prioriteiten, dat zorgde voor een g
 **Vakkundig ontwerpen**
 Het zoeken naar alternatieve oplossingen voor technische problemen en het bewust bezig zijn met duurzaamheid op de website.
 
-**Documentatie**
-Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 
 ## week 8 recap
