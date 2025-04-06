@@ -91,6 +91,8 @@ We kregen deze week ook een kleine introductie betreft werken met Github. Dit wa
 
 Tot slot moesten we vanaf deze week aantekeningen maken door middel van MarkDown. Dit stelde ook niet veel voor, in Github hoef je geeneens zelf de juiste teken in te typen, ze staan gewoon klaar in een GUI.
 
+<br>
+
 ## Week 2
 _(Dit is achteraf geschreven in week 3)_
 
@@ -99,6 +101,8 @@ Week 2 bestond uit wat meer theorie over hoe alles nou precies werkt, een recap 
 Ik heb het gevoel dat de theorie ondertussen wel een beetje binnen aan het komen is, maar dit zal alleen maar beter worden naarmate we in het project vorderen. Hoe je een net formuliertje op moest stellen wist ik ook nog wel.
 
 Het installeren van nodje.js en alles wat daarbij kwam kijken was wel een avontuur. Ik had nog nooit echt dingen gedaan in de command prompt / powershell behalve testen of mijn wifi het wel deed. Ik kan mij herinneren dat ik hier en daar wel even achter mijn oor aan het krabben was maar over het algemeen is de installatie wel soepeltjes verlopen. Ondertussen heb ik wel het idee dat ik enigszins weet wat ik aan het doen ben. Tot slot vond ik het werken met .ejs templates erg fijn, misschien zelfs wel fijner dan normale HTML. Ik heb altijd het idee dat ik best snel het overzicht verlies met alle verschillende secties in HTML-paginas die allemaal wel of niet vaker terugkomen op andere paginas, maar op deze manier met templates kan je het eigenlijk alleen maar overzichtelijk doen.
+
+<br>
 
 ## Week 3
 
@@ -110,12 +114,16 @@ Het aanmaken van een gezamenlijke repository is ook best goed verlopen. Uitvogel
 
 Deze week ben ik voor het eerst een beetje begonnen met echt backend coderen. Ik vind het voor nu best ingewikkeld, dat komt vooral omdat ik nog niet echt weet wat alles doet en wat allemaal mogelijk is, maar vooral ook leuk! Het aanmaken van de server en het installeren van alle nodige dingen voor de gezamenlijke website in PowerShell verliep erg soepel. Vanaf hier zijn we in de tweede les verder gegaan. Nadat Reuben de database had aangemaakt hebben we in de les samen het inloggen aan de praat weten te krijgen. Later heb ik ook toe kunnen voegen dat je via de website een account aan kan maken en dat die dan ook automatisch in de database terecht komt. Dit is uiteraard allemaal terug te zien in de commit-geschiedenis.   
 
+<br>
+
 ## Week 4
 Deze week ging de eerste les over het organiseren van lijsten door middel van list.js. Hierbij kwam een uitleg die goed te volgen was, gevolgd door vier oefenopdrachten. Deze gingen over layouts aanpassen, filteren, zoeken en sorteren. Dit heb ik in een eerder project al wel een klein beetje toegepast dus ging het gelukkig niet al te lastig, dat gezegd hebbende heb ik wel een half uur lopen zoeken naar een overbodige punt (.) wat een beetje tegenviel. In ons groepje gaat het frontend duo zich vooral bezig houden met het zoek / filter / sorteer aspect van de pagina's waarop dat nodig gaat zijn, maar alsnog is het handig om te weten, ook om een beetje te helpen als dat nodig gaat zijn.
 
 De tweede les bevatte niet al te veel theorie. Er was een korte uitleg over security en hoe je daarvoor kon zorgen op jouw webserver. Vervolgens is er ook nog een beetje verteld over linters, session en mutler. Session waren wij al een beetje bekend mee omdat we dit zelf al onderzocht hadden voor het inloggen bij aangemaakte accounts. Linters was ik nog niet bekend mee maar klinkt erg nuttig! Mutler hebben we die les nog proberen toe te passen omdat we toen toevallig bezig waren met de community pagina, en hiervoor moeten gebruikers foto's kunnen uploaden.
 
 Deze week ben ik vooral bezig geweest met de 'archief-pagina'. Hierop willen wij de belangrijkste informatie van vier categorieën (coureurs, teams, circuits en kampioenschappen) beschikbaar stellen voor gebruikers en hun hierin laten zoeken, filteren en sorteren. Dus de relevante data vanuit de database oproepen en netjes in een lijst op de webpagina tonen. Dit is gelukt.
+
+<br>
 
 ## Week 5
 Deze week was qua theorie vooral herhaling met een paar nieuwe onderwerpen. De herhaling ging met name over code-onderwerpen uit vorige vakken als keyframe animaties en responsive design met vh, vw, % en rem + media queries. De nieuwe onderwerpen waren geen verplichtte dingen, maar wel handige optionale functionaliteiten als drag & drop, multer voor afbeeldingen opslaan, sessions (maar die hadden we al een tijdje geimplementeerd) en handige libraries als swiper voor carousellen.
@@ -124,12 +132,16 @@ Ik ben deze week vooral verder gegaan met de archiefpagina. In de database die w
 
 Waar ik het meeste tijd aan heb besteed deze week was het netter maken van onze bestaande code en het begrijpen van stukjes code die ik nog niet helemaal doorhad. Voorheen hadden we bijvoorbeeld voor iedere pagina meerdere routes in de server.js waardoor pagina's ook meerdere keren gerenderd werden. Ook hadden we bijvoorbeeld dat in iedere functie voor iedere pagina telkens opnieuw constantes aangemaakt werden voor het koppelen van de gebruikers. Dit soort dingen zijn nu allemaal een stuk efficienter gemaakt door het aanmaken van globale functies. 
 
+<br>
+
 ## Week 6
 Deze week hebben we een gesprek gehad over het gebruiken van AI voor coderen, en dat het allemaal nog erg onduidelijk is hoe we daarmee om moeten / mogen gaan. Mijn eigen conclusie hieruit was dat je best AI mag gebruiken, maar niet om code voor je te laten schrijven en dat vervolgens 1 op 1 kopieren. Ik vind het zelf fijn om te gebruiken wanneer ik niet weet hoe ik zou moeten beginnen, of als ik ergens op vastloop, zodat AI me dan uit kan leggen hoe het precies werkt en hoe ik het zelf toe zou kunnen passen. 
 
 Verder hebben we het een beetje over performance gehad. Dus hoe je je website zo efficient mogelijk kan laten draaien. Het antwoord hierop is gewoon door alles zo klein mogelijk te houden. Dus geen overbodig grote afbeeldingen, code comprimeren, etc.
 
 Ik ben deze week vooral met de quiz-pagina bezig geweest.  Wij waren van plan eerst een zeer simpele versie van de quiz te maken om later op uit te breiden. Hier is Pien mee begonnen en hier ben ik uiteindelijk mee gaan helpen. Dit hebben we toen samen aan de praat gekregen. Hierna ben ik begonnen met de uitbreiding op de quiz-functie. Hiervoor heb ik wat aanpassingen gemaakt in de user-database en de user-preferences pagina zodat uiteindelijk vragen gegenereerd kunnen gaan worden op basis van deze voorkeuren.  
+
+<br>
 
 ## Week 7
 
@@ -141,5 +153,7 @@ Deze week was geen theorie. Aan het begin van de week heb ik mee bezig gehouden 
 In de les is nog uitleg gegeven over het finaliseren van het project en het aanpakken van de evaluatie. Het prototype moet als zip, de productbiografie als pdf of ook gewoon als tekstbestandje in een zip. Verder moeten ieder teamlid een reflectieverslag schrijven en inleveren waaruit blijkt wat dat teamlid voor werkzaamheden heeft uitgevoerd gezien vanuit de CMD-competenties.
 
 Later in de week ben ik weer verder gegaan met de uitgebreide versie van de quiz-pagina. 
+
+<br>
 
 ## Week 8
