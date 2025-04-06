@@ -77,11 +77,12 @@ Het ontwikkelen van het concept voor de F1 Battle & Match-up website, inclusief 
 
 **Oriënteren en Begrijpen**
 Onderzoek naar de doelgroep, technische keuzes zoals JavaScript voor quizfunctionaliteit, en het structureren van afbeeldingen en bestanden.
+
 **Georganiseerd ontwerpen**
-Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te houden in on sporject en het werkbaar te houden voor ons team.
+Het toevoegen van duidelijke regels voor het CSS-bestand om structuur overzicht te creëren door bijvoorbeeld het toevoegen van _(commentaar titels bij stukken css, en variabelen te maken)_ in ons project en het werkbaar te houden voor ons team.
 
 **Professioneel ontwerpen**
-Het bewaken van professionele standaarden bij het ontwerpen, zoals het consistent benoemen van mappen, files en CSS-secties om de leesbaarheid van de code te waarborgen.
+Het meenemen van een professioneel ontwerp proces, zoals het consistent benoemen van mappen, files en CSS-secties om de leesbaarheid van de code te waarborgen.
 
 ### Afbeeldingen
 
@@ -137,10 +138,6 @@ Probleem met de server opgelost: dubbele oproepen verwijderd. Met hulp van ChatG
 
 <img src="https://github.com/user-attachments/assets/84334802-e601-4135-9158-fc27a2ec5df0" width="500" height="300"/>
 
-### Wat we meenemen naar volgende week 
-
-Volgende week willen we dus de vragen daadwerkelijk laten varieren in een functie waarbij de goede vragen ook reageren in een functie die bijvoorbeeld een xp balk laten vullen of punten geven. 
-
 
 ## Competenties 
 
@@ -151,7 +148,7 @@ De eerste quizfunctionaliteiten zijn ontwikkeld, getest en geoptimaliseerd.
 Samen met Jaydey heb ik de data in MongoDB toegevoegd en verdere stappen gezet in de quizontwikkeling.
 
 **Evalueren**
-Problemen met de server en dubbele oproepen zijn opgelost na evaluatie van de code en feedback van teamgenoten.
+Problemen met de server en dubbele oproepen zijn opgelost na evaluatie van de code en feedback van de docent & hulp van teamgenoten.
 
 **Documentatie**
 Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
@@ -178,6 +175,9 @@ Het verder ontwikkelen van de quizpagina en het experimenteren met de database o
 
 **Samen ontwerpen**
 Het bespreken van mijn voortgang met docenten en teamgenoten.
+
+**Documentatie**
+Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 
 
@@ -232,6 +232,8 @@ Het implementeren van lazy loading en het verkleinen van afbeeldingen voor duurz
 **Prototypen**
 Het uitwerken van de zoek-, filter- en sorteerfunctie via EJS templates, en het verder onderzoeken van List.js als mogelijke oplossing.
 
+**Documentatie**
+Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 ## Week 7 recap
 
@@ -265,6 +267,9 @@ Ik hebt overlegd met teamleden over taken en prioriteiten, dat zorgde voor een g
 
 **Vakkundig ontwerpen**
 Het zoeken naar alternatieve oplossingen voor technische problemen en het bewust bezig zijn met duurzaamheid op de website.
+
+**Documentatie**
+Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
 
 
 ## week 8 recap
@@ -321,10 +326,13 @@ Foutmeldingen analyseren en de juiste oplossing vinden door verschillende bronne
 Experimenteren met verschillende oplossingen en het testen van code om een werkend prototype te creëren.
 
 **Evalueren**
-Kritisch beoordelen van verschillende methoden en oplossingen om de beste keuze te maken.
+Kritisch beoordelen van verschillende methode, oplossingen en het meenemen van feedback momenten om de beste keuze te maken.
 
 **Georganiseerd ontwerpen**
 Gestructureerd werken met gedocumenteerde stappen en methodes voor de code.
 
 **Vakkundig ontwerpen**
 Het toepassen om functionele en gebruiksvriendelijke ontwerpen te creëren.
+
+**Documentatie**
+Alle stappen in het proces zijn goed gedocumenteerd en bijgehouden in de wiki.
