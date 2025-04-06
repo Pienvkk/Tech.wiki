@@ -226,7 +226,6 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 
 
 # fase 3: Prototypen
-
 Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden van de basisfunctionaliteiten.  
 
 ### **Interviews & Dataverzameling**  
@@ -242,8 +241,7 @@ Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden
 - Authenticatie getest en beveiliging geoptimaliseerd.  
 
 
-## fase 5 Uitbreiden functionaliteit en verbeteren gebruikerservaring 
-
+## Prototype deel 2:
 Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het verbeteren van de gebruikerservaring.  
 
 ### **Quiz Database & Website Opmaak**  
@@ -258,8 +256,7 @@ Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het 
 - Gebruikers kunnen met elkaar communiceren via een communitysectie.  
 - Eerste testversie online gezet en feedback verzameld.
 
-## fase 6 Profiel en vriendensysteem
-
+## Prototype deel 3:
 In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
 
 ### **Profielfunctie Toevoegen**  
@@ -277,8 +274,7 @@ In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriende
 - Zoekbalk toegevoegd om gebruikers en content makkelijker te vinden.  
 - Zoekresultaten geoptimaliseerd voor snelheid en nauwkeurigheid.  
 
-## fase 7 Optimalisatie en duurzaamheid op de website 
-
+## Prototype deel 4:
 Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de duurzaamheid van de website.  
 
 ### **Opmaak Website Verbeteren**  
@@ -301,7 +297,8 @@ Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de
 - Positieve impact op duurzaamheid door minder dataverbruik en energieverbruik.  
 
 
-## Fase 8: Afronding & User Test
+# Fase 4: Evalueren
+## Afronding & User Test
 
 ### User Test: Website Functionaliteit & Ervaring
 
@@ -334,7 +331,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - Waar liep je eventueel tegenaan tijdens het gebruik?  
 
 
-### Voorbeeldgebruikertest: Edwin (50 jaar, _F1 Basic Fan_)  
+### Voorbeeldgebruikertest: Edwin (50 jaar, _Casual F1 Fan_)  
 
 #### **Filterfunctionaliteit**  
 - *"Ja, filteren op alfabet werkt."*  
