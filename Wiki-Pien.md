@@ -334,7 +334,7 @@ Gestructureerd werken met gedocumenteerde stappen en methodes voor onze code om 
 **Vakkundig ontwerpen**
 Het toepassen van ontwerp regels, design principes en gebruikersonderzoek om gebruiksvriendelijke ontwerpen te creëren.
 
-## reflectie 
+## Reflectie 
 
 Afgelopen weken heb ik veel nieuwe theorie geleerd. Waar ik het meest trots op ben is dat het me is gelukt met list.js werkende filter, sorteer en zoekfunctionaliteit te creëren op onze archief pagina. Verder heb ik een data aan de database toegevoegd als eerste test voor quiz pagina. uiteindelijke heb ik deze in de console kunnen laten zien. Dit waren beiden momenten waarop ik ook vooral zelf op zoek was gegaan naar bronnen online om de oplossingen zelf te zoeken en met de code te experimenteren. Dit was bevestiging dat ik zeker op het laatst met de filters goed kon begrijpen desondanks ik het in het begin best pittig vind.
 
