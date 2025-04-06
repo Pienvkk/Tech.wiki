@@ -29,39 +29,6 @@ Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waar
 * Gebruikers moeten aan elkaar gekoppeld kunnen worden
 * Gebruikers moeten content te zien krijgen op basis van hun voorkeuren
 
-### Fase 1: Gebruikersonderzoek
-
-_**Interview 1 - Jip 19 jaar oud - De Casual Fan**_
-
-**1.⁠ ⁠Wat spreekt je het meeste aan in een Formule 1-community?**
-De gezelligheid en de vibe van andere fans. Het is leuk om met mensen te praten over de laatste race of geruchten.
-
-**2.⁠ ⁠Wat zijn voor jou de belangrijkste functies van een Formule 1-website?**
-Nieuws, race-informatie en af en toe wat leuke achtergrondverhalen over de coureurs.
-
-**3.⁠ ⁠Hoe zou je de ideale manier beschrijven om met andere Formule 1-fans te communiceren?**
-Gewoon lekker via social media, reacties op posts of via een simpele chat. Het moet makkelijk zijn!
-
-**4.⁠ ⁠Welke specifieke voorkeuren zou je willen instellen in je profiel?**
-Misschien gewoon mijn favoriete team en coureur, en de races die ik niet wil missen.
-
-**5.⁠ ⁠Wat is voor jou de belangrijkste reden om een Formule 1-fan te volgen?**
-Ik volg vooral voor de spanning van de races en de rivaliteit tussen de coureurs.
-
-**6.⁠ ⁠Hoe zie je de interactie met andere gebruikers?**
-Meestal gewoon leuke gesprekken, soms wat felle discussies, maar alles is altijd goed bedoeld.
-
-**7.⁠ ⁠Hoe aantrekkelijk zou je het vinden om een Formule 1-quiz te spelen tegen andere fans?**
-Zeker leuk! Vooral als het lekker kort en makkelijk is.
-
-**8.⁠ ⁠Zou je het leuk vinden om jouw quiz-resultaten te vergelijken met anderen op een leaderboard?**
-Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte van andere fans.
-
-**Persona (f1 community)**
-
-<img src="https://github.com/user-attachments/assets/934c1328-e11b-4d16-85ab-db8d6ac1026b" width="500">
-
-
 ### Technische eisen:
 * Frontend: HTML, CSS, JavaScript
 * Backend: API (MongoDB database), NodeJS, Express, EJS
@@ -156,7 +123,40 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 
 * Wanneer ik wil discussiëren met anderen over recente Formule 1 gebeurtenissen wil ik dit kunnen doen met mensen die op het zelfde kennis niveau zitten als ik.
 
-## fase 3 Prototypen en uitwerken
+
+### Gebruikersonderzoek
+
+_**Interview 1 - Jip 19 jaar oud - De Casual Fan**_
+
+**1.⁠ ⁠Wat spreekt je het meeste aan in een Formule 1-community?**
+De gezelligheid en de vibe van andere fans. Het is leuk om met mensen te praten over de laatste race of geruchten.
+
+**2.⁠ ⁠Wat zijn voor jou de belangrijkste functies van een Formule 1-website?**
+Nieuws, race-informatie en af en toe wat leuke achtergrondverhalen over de coureurs.
+
+**3.⁠ ⁠Hoe zou je de ideale manier beschrijven om met andere Formule 1-fans te communiceren?**
+Gewoon lekker via social media, reacties op posts of via een simpele chat. Het moet makkelijk zijn!
+
+**4.⁠ ⁠Welke specifieke voorkeuren zou je willen instellen in je profiel?**
+Misschien gewoon mijn favoriete team en coureur, en de races die ik niet wil missen.
+
+**5.⁠ ⁠Wat is voor jou de belangrijkste reden om een Formule 1-fan te volgen?**
+Ik volg vooral voor de spanning van de races en de rivaliteit tussen de coureurs.
+
+**6.⁠ ⁠Hoe zie je de interactie met andere gebruikers?**
+Meestal gewoon leuke gesprekken, soms wat felle discussies, maar alles is altijd goed bedoeld.
+
+**7.⁠ ⁠Hoe aantrekkelijk zou je het vinden om een Formule 1-quiz te spelen tegen andere fans?**
+Zeker leuk! Vooral als het lekker kort en makkelijk is.
+
+**8.⁠ ⁠Zou je het leuk vinden om jouw quiz-resultaten te vergelijken met anderen op een leaderboard?**
+Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte van andere fans.
+
+**Persona (f1 community)**
+
+<img src="https://github.com/user-attachments/assets/934c1328-e11b-4d16-85ab-db8d6ac1026b" width="500">
+
+## Schermontwerpen
 
 ### Schetsen:
 
@@ -170,7 +170,6 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 **Visie bord**
 
 <img src="https://github.com/user-attachments/assets/2f684d50-b778-4e4d-9c8f-f43346652777" width="400">
-
 
 **high-fi versie homepage**
 
@@ -197,7 +196,7 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 * Berend: Inloggen, account aanmaken, data archief
 
 
-## fase 4 Prototypen en uitwerken
+## fase 4 Interviews, database en inlogfunctie
 
 Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden van de basisfunctionaliteiten.  
 
@@ -214,7 +213,7 @@ Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden
 - Authenticatie getest en beveiliging geoptimaliseerd.  
 
 
-## fase 5 Prototypen en uitwerken
+## fase 5 Uitbreiden functionaliteit en verbeteren gebruikerservaring 
 
 Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het verbeteren van de gebruikerservaring.  
 
@@ -230,7 +229,7 @@ Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het 
 - Gebruikers kunnen met elkaar communiceren via een communitysectie.  
 - Eerste testversie online gezet en feedback verzameld.
 
-## fase 6 Prototypen en uitwerken
+## fase 6 Profiel en vriendensysteem
 
 
 In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
@@ -250,7 +249,7 @@ In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriende
 - Zoekbalk toegevoegd om gebruikers en content makkelijker te vinden.  
 - Zoekresultaten geoptimaliseerd voor snelheid en nauwkeurigheid.  
 
-## fase 7 Prototypen en uitwerken
+## fase 7 Optimalisatie en duurzaamheid op de website 
 
 Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de duurzaamheid van de website.  
 
@@ -338,9 +337,6 @@ Momenteel kan er op alfabet gefilterd worden, maar gebruikers gaven aan dat ze g
 
 #### **2. Opmaak van de website is duidelijk, maar kan visueel aantrekkelijker**  
 Enkele testers gaven aan dat bepaalde lettertypes iets consistenter mogen zijn in de opbouw. Veel lettertypes van de H1 en H2 lijken op sommige body-tekst, waardoor het niet altijd duidelijk is wat het belangrijkste is.  
-
-
-## Laatste feedback & toekomstige uitbreiding (bij meer tijd) 
 
 
 ### Feedback van klasgenoten 
