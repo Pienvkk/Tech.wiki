@@ -187,6 +187,26 @@ Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte va
 
 ### Requirements list (a.d.h.v. Job stories):
 
+**Must Have**
+
+* Statistieken en informatie over coureurs & teams
+* Raceresultaten & samenvattingen
+* Overzichtelijke vergelijkingen
+
+**Should Have**
+
+* Live race-weekend features
+* Polls en stemmogelijkheden
+
+**Could Have**
+
+* Analyse van races of hoogtepunten
+
+
+
+
+
+
 ### Componenten matching website:
 * Account aanmaken -> voorkeuren instellen
 * Inloggen
@@ -239,7 +259,6 @@ Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het 
 - Eerste testversie online gezet en feedback verzameld.
 
 ## fase 6 Profiel en vriendensysteem
-
 
 In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
 
@@ -336,7 +355,6 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - *"Navigeren is intuïtief, ik kon alles redelijk snel vinden."*  
 - *"Snelheid is prima."*  
 - *"Misschien breadcrumbs of een vaste navigatiebalk?"*  
-
 
 
 ### **Resultaten van de User Test**  
