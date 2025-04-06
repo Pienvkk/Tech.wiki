@@ -78,6 +78,10 @@ _Presenteren:_
 
 _Standaarden:_
 
+Aan het begin van het project, direct na het samenstellen van de groepjes, hebben wij het een en ander besproken op het gebied van 'regels' rond het coderen. Bijvoorbeeld het gebruik van camelCase, commentaar in de code, etc. de regelgeving hiervan hebben wij genoteerd in 'het officiele regelement van team 3'. Daarnaast hebben we aan het begin ook onze bestanden netjes opgezet om het makkelijker overzichtelijk te houden, bijvoorbeeld het van tevoren aanmaken van alle ejs-templates, het indelen van de style.css op logische volgorde, etc.
+
+<br>
+
 ## Week 1
 _(Dit is achteraf geschreven in week 3)_
 
