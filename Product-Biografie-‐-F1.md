@@ -226,7 +226,8 @@ Jaydey & Pien doen vooral frontend en Reuben & Berend doen vooral backend.
 
 
 # fase 3: Prototypen
-Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden van de basisfunctionaliteiten.  
+## Prototype deel 1:
+Tijdens dit deel lag de focus op het koppelen van de database en het uitbreiden van de basisfunctionaliteiten.  
 
 ### **Interviews & Dataverzameling**  
 - Gebruikersinterviews afgenomen om inzicht te krijgen in wensen en behoeften.  
@@ -242,9 +243,9 @@ Tijdens deze fase lag de focus op het koppelen van de database en het uitbreiden
 
 
 ## Prototype deel 2:
-Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het verbeteren van de gebruikerservaring.  
+Dit deel stond in het teken van het uitbreiden van de functionaliteiten en het verbeteren van de gebruikerservaring.  
 
-### **Quiz Database & Website Opmaak**  
+### **Eerste versie Quiz & Website Opmaak**  
 - Een database opgezet voor quizvragen en gebruikersscores.  
 - De eerste opzet van de quizpagina ontworpen en gestyled.  
 
@@ -257,7 +258,7 @@ Deze fase stond in het teken van het uitbreiden van de functionaliteiten en het 
 - Eerste testversie online gezet en feedback verzameld.
 
 ## Prototype deel 3:
-In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
+In dit deel zijn profiel gerelateerde functies ontwikkeld en de zoek- en vriendensystemen geïmplementeerd.  
 
 ### **Profielfunctie Toevoegen**  
 - Gebruikers kunnen hun profiel aanpassen en gegevens opslaan.  
@@ -275,13 +276,21 @@ In deze fase zijn profielgerelateerde functies ontwikkeld en de zoek- en vriende
 - Zoekresultaten geoptimaliseerd voor snelheid en nauwkeurigheid.  
 
 ## Prototype deel 4:
-Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de duurzaamheid van de website.  
+Deze fase richtte zich op optimalisaties voor zowel de gebruikerservaring als de duurzaamheid van de website + het maken van de definitieve quiz-functie.  
+
+### **Deifnitieve gepersonaliseerde quiz**
+- Vragen en antwoorden met placeholders in de database.
+- Deze tonen op webpagina en placeholders vervangen op basis van informatie uit user preferences.
+- Vijf vragen in totaal, iedere vraag gebruikt unieke code en logica om realistische mogelijke antwoorden als opties te geven naast de correcte antwoorden.
+- Correcte antwoorden worden in een array opgeslagen zodat de user's antwoorden hiermee vergeleken kunnen worden bij het submitten van de quiz.
+- Iedere user die de quiz doet krijg het aantal punten toegevoegd aan het bijbehorende account en wordt automatisch toegevoegd aan de leaderboard op de homepagina.
 
 ### **Opmaak Website Verbeteren**  
 - De visuele stijl verder verfijnd voor een consistente en professionele uitstraling.  
 - Kleuren, lettertypen en lay-out aangepast op basis van feedback van eerdere tests.  
 
-### **Archiefpagina Filteren en Sorteren (List.js)**  
+### **Archiefpagina Filteren en Sorteren (List.js)** 
+- Opnieuw coderen van archiefpagina voor nettere code waar makkelijker mee te werken is. 
 - Het toevoegen van **List.js** om items op de archiefpagina beter te filteren en sorteren.  
 - Toegevoegde filteropties voor alfabetische volgorde en sortering op andere parameters.  
 - Gebruikers kunnen eenvoudiger zoeken en navigeren binnen de archiefpagina.  
