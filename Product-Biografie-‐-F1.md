@@ -140,7 +140,7 @@ Gewoon lekker via social media, reacties op posts of via een simpele chat. Het m
 **4.⁠ ⁠Welke specifieke voorkeuren zou je willen instellen in je profiel?**
 Misschien gewoon mijn favoriete team en coureur, en de races die ik niet wil missen.
 
-**5.⁠ ⁠Wat is voor jou de belangrijkste reden om een Formule 1-fan te volgen?**
+**5.⁠ ⁠Wat vind jij het leukst aan Formule 1?**
 Ik volg vooral voor de spanning van de races en de rivaliteit tussen de coureurs.
 
 **6.⁠ ⁠Hoe zie je de interactie met andere gebruikers?**
@@ -151,6 +151,36 @@ Zeker leuk! Vooral als het lekker kort en makkelijk is.
 
 **8.⁠ ⁠Zou je het leuk vinden om jouw quiz-resultaten te vergelijken met anderen op een leaderboard?**
 Ja, dat zou ik wel tof vinden. Even kijken hoe ik het heb gedaan ten opzichte van andere fans.
+
+<br>
+
+_**Interview 2 - Frank, 60 jaar oud - De Stat nerd**_
+
+**1.⁠ ⁠Wat spreekt je het meeste aan in een Formule 1-community?**
+Het feit dat er zo veel technische mensen bijeenkomen over een onderwerp. Er valt veel van elkaar te leren en iedereen is op zoek naar nieuwe kennis.
+
+**2.⁠ ⁠Wat zijn voor jou de belangrijkste functies van een Formule 1-website?**
+Statistieken & analyses
+
+**3.⁠ ⁠Hoe zou je de ideale manier beschrijven om met andere Formule 1-fans te communiceren?**
+Misschien iets als forum posts of gewoon persoonlijke berichten?
+
+**4.⁠ ⁠Welke specifieke voorkeuren zou je willen instellen in je profiel?**
+Waar ik interesse in heb. Van welke teams of coureurs ik graag updates zou willen ontvangen.
+
+**5.⁠ ⁠Wat vind jij het leukst aan Formule 1?**
+Dat er zo veel geniale mensen bijeenkomen om met huidige technologie een zo snel mogelijke machine op het circuit te zetten. En natuurlijk dat twintig van de beste coureurs in de wereld deze machines zo snel mogelijk over dat circuit proberen te bewegen.
+
+**6.⁠ ⁠Hoe zie je de interactie met andere gebruikers?**
+Die kunnen wel interessant zijn. Ik zie het als mogelijkheden om nieuwe kennis op te doen of om mijn kennis te delen met anderen.
+
+**7.⁠ ⁠Hoe aantrekkelijk zou je het vinden om een Formule 1-quiz te spelen tegen andere fans?**
+Dat kan wel leuk zijn. Ik zou niet snel proberen zo veel mogelijk punten op te bouwen om bijvoorbeeld prijzen te winnen. Maar zo nu en dan, om voor de lol even mijn kennis te testen, zou ik zeker een F1 quizje doen. Vooral als die een beetje gepersonaliseerd is.
+
+**8.⁠ ⁠Zou je het leuk vinden om jouw quiz-resultaten te vergelijken met anderen op een leaderboard?**
+Daar heb ik persoonlijk niet zo veel interesse in.
+
+<br>
 
 **Persona (f1 community)**
 
