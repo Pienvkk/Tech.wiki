@@ -6,21 +6,31 @@
 - **Berend Janssen**  
 - **Pien van Kalkeren**  
 
+<br>
+
 ### **Klas:**  
 Tech 1  
+
+<br>
 
 ## **De Opdracht**  
 
 In een team van vier maak je een **matching website** waar bezoekers een account kunnen aanmaken en content kunnen **selecteren, filteren en sorteren** om tot een match te komen.  
+
+<br>
 
 ### **Teamverantwoordelijkheden:**  
 - Elk teamlid is verantwoordelijk voor een component op de website.  
 - Gezamenlijk zorgen we voor een goed functionerend en gebruiksvriendelijk eindproduct.  
 - Samenwerken en afstemmen is belangrijk om alle code & componenten op elkaar aan te laten sluiten.  
 
+<br>
+
 ### Doel: 
 
 Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waarbij gebruikers eenvoudig de juiste match kunnen vinden op basis van de beschikbare filter- en sorteeropties.  
+
+<br>
 
 ## Fase 1: Orienteren
 
@@ -32,6 +42,8 @@ Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waar
 ### Technische eisen:
 * Frontend: HTML, CSS, JavaScript
 * Backend: API (MongoDB database), NodeJS, Express, EJS
+
+<br>
 
 ## Fase 2: Conceptualiseren
 ### Brainstorm verschillende concepten / ontwerpen voor onze matching website:
@@ -49,8 +61,12 @@ Het doel is een **intuitieve en efficiënte webapplicatie** te ontwikkelen, waar
 * Matching website Pokemon persoonlijkheid test
 **Wij hebben gestemd op onze favorieten en zijn uitgekomen op de Matching website voor Formule 1 fans**
 
+<br>
+
 ### Wat is de doelgroep?
 16-45 jaar, aangezien deze groep doorgaans actief is op sociale media en geïnteresseerd is in digitale platforms.
+
+<br>
 
 ### Intresse(s):
 Formule 1
@@ -60,6 +76,8 @@ Racing teams
 Circuits
 Race-statistieken
 
+<br>
+
 ### Interacties:
 * Registratie/Account aanmaken: Gebruikers moeten een profiel aanmaken waarin ze hun voorkeuren kunnen aangeven (favoriete coureurs, teams, races).
 * Koppelen van voorkeuren: Gebruikers kunnen voorkeuren instellen, zoals favoriete coureurs, teams, of specifieke circuits, en de website matcht ze met andere gebruikers die vergelijkbare voorkeuren hebben.
@@ -67,14 +85,22 @@ Race-statistieken
 * Berichten en Discussies: Gebruikers kunnen berichten sturen of discussiëren met anderen over bepaalde races of coureurs. 
 * Leaderboard: Er kan een leaderboard zijn waar gebruikers kunnen zien hoe goed hun voorspellingen of match-making keuzes zijn in vergelijking met anderen.
 
+<br>
+
 ### Hoe is de look en feel?
 De look en feel van de website moet snel, energiek, en professioneel aanvoelen, passend bij de dynamiek van Formule 1.
+
+<br>
 
 ### Design: 
 Strakke, moderne lay-out met veel visuele elementen zoals beelden van coureurs, auto’s, en racecircuits. Kleurenschema: Gebruik van een dynamisch kleurenpalet, geïnspireerd door F1 (bijv. zwart, wit, rood, en metallic tinten).
 
+<br>
+
 ### Ons gekozen concept:
 De website stelt gebruikers in staat om Formule 1-coureurs met elkaar te vergelijken, hun voorkeuren aan te geven, en ze te matchen met andere fans die vergelijkbare interesses delen. Gebruikers kunnen bijvoorbeeld een specifieke coureur selecteren en zien wie hun favoriete coureur is, maar ook andere fans vinden die dezelfde coureur als favoriet hebben. Bovendien kunnen ze hun meningen delen en discussiepunten op basis van prestaties, historische gegevens en voorspellingen van toekomstige races.
+
+<br>
 
 ### Job Stories:
 vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
@@ -123,6 +149,7 @@ vb wanneer (situatie) ik wil (motivatie) zodat ik kan (verwachte uitkomst)
 
 * Wanneer ik wil discussiëren met anderen over recente Formule 1 gebeurtenissen wil ik dit kunnen doen met mensen die op het zelfde kennis niveau zitten als ik.
 
+<br>
 
 ### Gebruikersonderzoek
 
