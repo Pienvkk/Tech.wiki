@@ -371,7 +371,7 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - Waar liep je eventueel tegenaan tijdens het gebruik?  
 
 
-### Voorbeeldgebruikertest: Edwin (50 jaar, _Casual F1 Fan_)  
+### Gebruikerstest 1: Edwin (50 jaar, _Casual F1 Fan_)  
 
 #### **Filterfunctionaliteit**  
 - *"Ja, filteren op alfabet werkt."*  
@@ -393,6 +393,26 @@ Testen of de filter- en zoekfunctionaliteit goed werkt en of de opmaak van de we
 - *"Snelheid is prima."*  
 - *"Misschien breadcrumbs of een vaste navigatiebalk?"*  
 
+<br>
+
+### Gebruikerstest 2: Christiaan (22 jaar, _Advanced F1 fan_)  
+#### **Filterfunctionaliteit**
+- "Ja, filteren op alfabetische volgorde is handig, maar ik zou ook graag filteren op team of motorleverancier kunnen doen."
+- "Ja, meerdere filters tegelijk gebruiken is een must voor mij, vooral filteren op snelheid en positie in het klassement."
+- "Een dropdown-menu met meer geavanceerde filters, zoals seizoensgebonden statistieken, zou top zijn."
+
+#### **Zoekfunctie**
+- "De zoekfunctie werkt prima, maar ik had liever een soort suggestie- of autocompletefunctie gehad voor snel zoeken."
+
+#### **Opmaak & Gebruiksvriendelijkheid**
+- "Ik geef een 9. De site ziet er goed uit, maar ik zou wat meer kleurcontrast willen, vooral voor de statistieken."
+- "Het zou fijn zijn om meer iconen of grafieken te zien bij de data, zoals een snelheidsgrafiek of een winst-verlies ratio."
+
+#### **Navigatie & Snelheid**
+- "Navigatie is redelijk duidelijk, maar ik zou graag snel naar specifieke seizoenen of coureurs kunnen springen via een snelkoppeling."
+- "Misschien is het handig om een overzicht van alle filters bovenaan de pagina te tonen, zodat je snel kunt zien wat je hebt ingesteld."
+
+<br>
 
 ### **Resultaten van de User Test**  
 
@@ -411,5 +431,5 @@ Enkele testers gaven aan dat bepaalde lettertypes iets consistenter mogen zijn i
 ### Toekomstige uitbreiding (bij meer tijd)
 
 1. Met zelf toegevoegde data extra profiel, archief, & community pagina filters en functies toevoegen 
-2. Meer vragen generen op de quizpagina 
+2. Hoe wij het maken van de gepersonaliseerde vragen nu aangepakt hebben is goed voor het kleine aantal vragen dat we hebben. Als we de quiz verder uit hadden willen breiden met veel meer diversiteit in de vragen, hadden we dit zeer waarschijnlijk op een andere manier moeten doen. Hoe we het nu gedaan hebben, met unieke logica en code voor iedere vraag en de bijbehorende antwoorden, is niet echt realistisch op een grotere schaal.
 
