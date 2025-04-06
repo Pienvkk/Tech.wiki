@@ -72,7 +72,11 @@ _Zelfreflectie:_
 
 _Verantwoordelijkheid nemen:_
 
+Aan het begin van het project moesten we kiezen uit werken aan de front- of back-end. Ik had hier gekozen voor back-end, dus dit was samen met Reuben voornamelijk onze verantwoordelijkheid. Ik heb (samen met Reuben) gedurende het hele project hard gewerkt aan het maken van alle componenten die wij in gedachte hadden, het product waar we uiteindelijk mee zijn geeindigt is dan ook iets waar we zeker best trots op zijn. Tijdens het project hebben we ook regelmatig oude code opnieuw bekeken en verbeterd. Tot slot hebben we natuurlijk ook regelmatig overlegd met het front-end duo en daar af en toe wat hulp verleend.
+
 _Presenteren:_
+
+De eindpresentatie moet natuurlijk nog gebeuren, maar kijkend naar de oefenpresentatie en hoe het was om de website te laten zien en uit te leggen aan mensen die er minder of juist helemaal niks mee te maken hebben, kan ik denk ik wel zeggen dat het presenteren tot nu toe wel goed is gegaan en hopleijk voor de eindpresentatie dus ook wel goed zal komen.
 
 * **Vakkundig ontwerpen:**
 
