@@ -176,9 +176,13 @@ Deze week was er ook niet echt theorie. Deze laatste week heb ik mij voornamelij
 <img src="https://github.com/user-attachments/assets/eba33610-8551-4800-9601-d4ba0a5b05ed" width="400">
 <img src="https://github.com/user-attachments/assets/b6e6b352-bb89-4c93-b812-040fd87254fb" width="400">
 
+<br>
+
 Het controleren van de correcte antwoorden bleek ook nog een probleem te zijn. Origineel was het idee de placeholder antwoorden in volgorde te vervangen en aan te geven dat het eerste antwoord altijd de juiste was, en daarna pas de antwoorden te husselen. Dit werkte niet helemaal, dus heb ik iets anders gedaan na even te overleggen met Ivo. Door de juiste antwoorden in de functie een constante te maken en deze op te slaan in een array kunnen de antwoorden gecontroleerd worden zonder überhaupt naar de database meer te kijken. Hierna konden de antwoorden van de gebruiker gemakkelijk vergeleken worden met de array van correcte antwoorden.
 
 <img src="https://github.com/user-attachments/assets/7cc47a05-f9b3-4486-ba21-9294d1408357" width="400">
+
+<br>
 
 Nadat de quiz eindelijk compleet was moesten er nog heel wat kleine dingen gebeuren, vooral na de merge van mijn quiz-branch met de main. Toen dit allemaal opgelost was en er nog een beetje aan de vormgeving gedaan was, verklaarde wij het project afgesloten.
 
